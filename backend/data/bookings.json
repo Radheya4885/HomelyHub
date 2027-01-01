@@ -1,5 +1,54 @@
 [
   {
+    "_id": "3cbd8a601d0887560b9477ae",
+    "property": "90626e52820c9c4e7c2c67fd",
+    "user": "660000000000000000000001",
+    "price": 6045000,
+    "fromDate": "2027-01-01",
+    "toDate": "2029-03-17",
+    "guests": 1,
+    "numberOfnights": 806,
+    "orderId": "order_53fb6c1a5fde",
+    "paymentMethod": "LinkPe UPI",
+    "utrNumber": "",
+    "upiId": "homelyhub@upi",
+    "paymentStatus": "pending_verification",
+    "paid": true,
+    "propertySnapshot": {
+      "propertyName": "Marine Drive Skyline Suite",
+      "address": {
+        "area": "Nariman Point",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "pincode": 400021
+      },
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=1200&q=80",
+          "public_id": "seed_6_1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?auto=format&fit=crop&w=1200&q=80",
+          "public_id": "seed_6_2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+          "public_id": "seed_6_3"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=1200&q=80",
+          "public_id": "seed_6_4"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1486304873000-235643847519?auto=format&fit=crop&w=1200&q=80",
+          "public_id": "seed_6_5"
+        }
+      ],
+      "price": 7500
+    },
+    "createdAt": "2027-01-01T14:17:04.285Z"
+  },
+  {
     "_id": "a099514f7fcab8c081f0474a",
     "property": "479f5a9bbd648f932dee7b41",
     "user": "660000000000000000000001",

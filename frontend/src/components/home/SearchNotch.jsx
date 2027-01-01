@@ -158,7 +158,7 @@ const SearchNotch = () => {
       })
     );
     dispatch(getAllProperties());
-    if (location.pathname !== "/stays") navigate("/stays");
+    if (location.pathname !== "/") navigate("/");
   };
 
   const openSegment = (seg) => {

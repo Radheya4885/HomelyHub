@@ -1,15 +1,14 @@
 import React, { Suspense, lazy, useEffect } from "react";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { useDispatch } from "react-redux";
 import { Toaster } from "react-hot-toast";
 import Header from "./components/home/Header";
 import Footer from "./components/home/Footer";
-import LandingPage from "./components/home/LandingPage";
+import PropertyList from "./components/home/PropertyList";
 import LoadingSpinner from "./components/LoadingSpinner";
 import { currentUser } from "./store/User/user-action";
 
-// Route-level code splitting keeps the landing page bundle lean and fast
-const PropertyList = lazy(() => import("./components/home/PropertyList"));
+// Route-level code splitting keeps the marketplace bundle lean and fast
 const PropertyDetails = lazy(() =>
   import("./components/propertyDetails/PropertyDetails")
 );
@@ -46,8 +45,8 @@ function App() {
         <div className="hh-shell-body">
           <Suspense fallback={<LoadingSpinner label="Loading page..." />}>
             <Routes>
-              <Route path="/" element={<LandingPage />} />
-              <Route path="/stays" element={<PropertyList />} />
+              <Route path="/" element={<PropertyList />} />
+              <Route path="/stays" element={<Navigate to="/" replace />} />
               <Route path="/propertylist/:id" element={<PropertyDetails />} />
               <Route path="/login" element={<Login />} />
               <Route path="/signup" element={<Signup />} />

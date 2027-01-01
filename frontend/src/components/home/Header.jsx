@@ -40,13 +40,14 @@ const Header = () => {
 
   const handleBrandClick = () => {
     dispatch(propertyAction.resetSearchParams());
+    dispatch(getAllProperties());
   };
 
   const handleTabClick = (propertyType) => {
     dispatch(propertyAction.updateSearchParams({ propertyType, page: 1 }));
     dispatch(getAllProperties());
-    if (location.pathname !== "/stays") {
-      navigate("/stays");
+    if (location.pathname !== "/") {
+      navigate("/");
     }
   };
 
@@ -57,7 +58,7 @@ const Header = () => {
     navigate("/");
   };
 
-  const activeType = location.pathname === "/stays" ? searchParams.propertyType || "" : null;
+  const activeType = location.pathname === "/" ? searchParams.propertyType || "" : null;
 
   return (
     <header className="hh-header hh-header-airbnb">
@@ -72,10 +73,7 @@ const Header = () => {
 
         <nav className="hh-center-tabs" aria-label="Browse categories">
           {TOP_TABS.map((tab) => {
-            const isActive =
-              activeType !== null
-                ? activeType === tab.key
-                : tab.key === "" && location.pathname === "/";
+            const isActive = activeType !== null && activeType === tab.key;
             return (
               <button
                 key={tab.label}
@@ -148,7 +146,7 @@ const Header = () => {
               {!isAuthenticated ? (
                 <>
                   <Link
-                    to="/stays"
+                    to="/"
                     className="hh-dropdown-item"
                     onClick={() => setMenuOpen(false)}
                   >
@@ -188,7 +186,7 @@ const Header = () => {
                     <span>{user?.email}</span>
                   </div>
                   <Link
-                    to="/stays"
+                    to="/"
                     className="hh-dropdown-item"
                     onClick={() => setMenuOpen(false)}
                   >
