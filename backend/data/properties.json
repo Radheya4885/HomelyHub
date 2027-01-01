@@ -1,0 +1,3967 @@
+[
+  {
+    "_id": "e31d3a96b7c1dc2afe96508d",
+    "propertyName": "Sunlit Sea-View Villa",
+    "description": "Wake up to the sound of waves in this breezy coastal villa featuring wide verandas, a private plunge pool, and fast Wi-Fi for remote work.",
+    "propertyType": "House",
+    "roomType": "Entire Home",
+    "extraInfo": "Check-in after 2:00 PM. Quiet hours after 10:30 PM. Pets welcome with prior notice.",
+    "address": {
+      "area": "Anjuna Beach Road",
+      "city": "Goa",
+      "state": "Goa",
+      "pincode": 403509
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Pool",
+        "icon": "pool"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      },
+      {
+        "name": "Free Parking",
+        "icon": "garage_home"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 6,
+    "price": 6800,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_1_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_1_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_1_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_1_4"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_1_5"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2027-01-01T04:07:30.040Z"
+  },
+  {
+    "_id": "479f5a9bbd648f932dee7b41",
+    "propertyName": "Himalayan Cedar Cabin",
+    "description": "A cozy timber cabin nestled among pine forests with sweeping valley views, wood interiors, and peaceful mountain mornings.",
+    "propertyType": "Guest House",
+    "roomType": "Entire Home",
+    "extraInfo": "Ideal for couples and writers. Extra blankets and heater provided.",
+    "address": {
+      "area": "Old Manali",
+      "city": "Manali",
+      "state": "Himachal Pradesh",
+      "pincode": 175131
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      },
+      {
+        "name": "Free Parking",
+        "icon": "garage_home"
+      }
+    ],
+    "checkInTime": "13:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 4,
+    "price": 4200,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_2_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1542718610-a1d656d1884c?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_2_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_2_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_2_4"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_2_5"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2027-01-01T04:07:30.040Z"
+  },
+  {
+    "_id": "6df2b2e388ac953e710bcbe3",
+    "propertyName": "Royal Courtyard Heritage Stay",
+    "description": "Hand-painted arches, sunlit sandstone courtyards, and modern comforts just minutes from the historic palaces and vibrant bazaars of Jaipur.",
+    "propertyType": "Hotel",
+    "roomType": "Room",
+    "extraInfo": "Complimentary morning masala chai on the rooftop terrace.",
+    "address": {
+      "area": "C-Scheme",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "pincode": 302001
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      },
+      {
+        "name": "Pool",
+        "icon": "pool"
+      },
+      {
+        "name": "Free Parking",
+        "icon": "garage_home"
+      }
+    ],
+    "checkInTime": "12:00",
+    "checkOutTime": "10:30",
+    "maximumGuest": 3,
+    "price": 3900,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_3_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_3_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_3_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_3_4"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_3_5"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2027-01-01T04:07:30.040Z"
+  },
+  {
+    "_id": "d724e8a1a0a4ffecb891b49a",
+    "propertyName": "Minimalist Indiranagar Loft",
+    "description": "Bright, airy design apartment walking distance from cafes, breweries, and the metro. Dedicated workspace and sunlit balcony.",
+    "propertyType": "Flat",
+    "roomType": "Entire Home",
+    "extraInfo": "No smoking indoors. Self check-in via smart lock.",
+    "address": {
+      "area": "100 Feet Road, Indiranagar",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "pincode": 560038
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Washing Machine",
+        "icon": "local_laundry_service"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 2,
+    "price": 3200,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_4_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_4_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_4_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_4_4"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_4_5"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2027-01-01T04:07:30.040Z"
+  },
+  {
+    "_id": "38f871a7fd10bfea275d8f5e",
+    "propertyName": "Backwater Palm Retreat",
+    "description": "Serene waterfront house framed by coconut palms. Enjoy traditional Kerala architecture, shaded hammocks, and gentle evening breezes.",
+    "propertyType": "House",
+    "roomType": "Entire Home",
+    "extraInfo": "Kayak rental and home-cooked breakfast available on request.",
+    "address": {
+      "area": "Alleppey Boat Jetty",
+      "city": "Alappuzha",
+      "state": "Kerala",
+      "pincode": 688011
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      },
+      {
+        "name": "Free Parking",
+        "icon": "garage_home"
+      },
+      {
+        "name": "Washing Machine",
+        "icon": "local_laundry_service"
+      }
+    ],
+    "checkInTime": "13:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 5,
+    "price": 5400,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1602002418082-a4443e081dd1?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_4"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_5"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2027-01-01T04:07:30.040Z"
+  },
+  {
+    "_id": "90626e52820c9c4e7c2c67fd",
+    "propertyName": "Marine Drive Skyline Suite",
+    "description": "Elevated high-floor apartment overlooking the Arabian Sea with floor-to-ceiling windows, plush bedding, and seamless access to South Mumbai.",
+    "propertyType": "Flat",
+    "roomType": "Room",
+    "extraInfo": "Valid government ID required at check-in.",
+    "address": {
+      "area": "Nariman Point",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": 400021
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      },
+      {
+        "name": "Washing Machine",
+        "icon": "local_laundry_service"
+      }
+    ],
+    "checkInTime": "15:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 2,
+    "price": 7500,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_6_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_6_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_6_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_6_4"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1486304873000-235643847519?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_6_5"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2027-01-01T04:07:30.040Z"
+  },
+  {
+    "_id": "83eb66981883caf995493a7b",
+    "propertyName": "Lakeview Haveli Suite",
+    "description": "Enjoy a memorable stay at Lakeview Haveli Suite in Lal Ghat, Udaipur. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Hotel",
+    "roomType": "Room",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Lal Ghat",
+      "city": "Udaipur",
+      "state": "Rajasthan",
+      "pincode": 313001
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Free Parking",
+        "icon": "garage_home"
+      },
+      {
+        "name": "Washing Machine",
+        "icon": "local_laundry_service"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 2,
+    "price": 5200,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1542718610-a1d656d1884c?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2027-01-01T04:57:27.426Z"
+  },
+  {
+    "_id": "458605845e822b35b4c87c19",
+    "propertyName": "Ganges Morning Terrace",
+    "description": "Enjoy a memorable stay at Ganges Morning Terrace in Tapovan, Rishikesh. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Guest House",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Tapovan",
+      "city": "Rishikesh",
+      "state": "Uttarakhand",
+      "pincode": 249192
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      },
+      {
+        "name": "Pool",
+        "icon": "pool"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "13:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 4,
+    "price": 3400,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_8_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_8_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_8_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_8_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_8_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2027-01-01T03:57:27.430Z"
+  },
+  {
+    "_id": "0399f538839de454413fd27f",
+    "propertyName": "Deodar Ridge Bungalow",
+    "description": "Enjoy a memorable stay at Deodar Ridge Bungalow in Mashobra, Shimla. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "House",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Mashobra",
+      "city": "Shimla",
+      "state": "Himachal Pradesh",
+      "pincode": 171007
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 6,
+    "price": 6100,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_11_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_11_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_11_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_11_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_11_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2027-01-01T02:57:27.430Z"
+  },
+  {
+    "_id": "4742b57b7157460e1db0dee6",
+    "propertyName": "Misty Tea Garden Cottage",
+    "description": "Enjoy a memorable stay at Misty Tea Garden Cottage in Lebong, Darjeeling. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Guest House",
+    "roomType": "Room",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Lebong",
+      "city": "Darjeeling",
+      "state": "West Bengal",
+      "pincode": 734105
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Free Parking",
+        "icon": "garage_home"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "13:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 3,
+    "price": 3700,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_14_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_14_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_14_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_14_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_14_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2027-01-01T01:57:27.430Z"
+  },
+  {
+    "_id": "f2ff29195729ddd5d5e0f513",
+    "propertyName": "Nilgiri Glasshouse",
+    "description": "Enjoy a memorable stay at Nilgiri Glasshouse in Fernhill, Ooty. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "House",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Fernhill",
+      "city": "Ooty",
+      "state": "Tamil Nadu",
+      "pincode": 643004
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Washing Machine",
+        "icon": "local_laundry_service"
+      },
+      {
+        "name": "Pool",
+        "icon": "pool"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 5,
+    "price": 5800,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_17_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_17_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_17_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1602002418082-a4443e081dd1?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_17_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_17_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2027-01-01T00:57:27.430Z"
+  },
+  {
+    "_id": "51bfa4b698d98a0a62ae34ba",
+    "propertyName": "Coffee Estate Retreat",
+    "description": "Enjoy a memorable stay at Coffee Estate Retreat in Madikeri, Coorg. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "House",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Madikeri",
+      "city": "Coorg",
+      "state": "Karnataka",
+      "pincode": 571201
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "13:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 6,
+    "price": 6400,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1602002418082-a4443e081dd1?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_20_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_20_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_20_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_20_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_20_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-31T23:57:27.430Z"
+  },
+  {
+    "_id": "6aa1afea11db234d1cbf2346",
+    "propertyName": "French Quarter Courtyard",
+    "description": "Enjoy a memorable stay at French Quarter Courtyard in White Town, Puducherry. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Guest House",
+    "roomType": "Room",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "White Town",
+      "city": "Puducherry",
+      "state": "Puducherry",
+      "pincode": 605001
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Free Parking",
+        "icon": "garage_home"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 2,
+    "price": 4100,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_23_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_23_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_23_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_23_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_23_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-31T22:57:27.430Z"
+  },
+  {
+    "_id": "3685f2c0d797c9ff3dc45f20",
+    "propertyName": "Heritage Ghat Residence",
+    "description": "Enjoy a memorable stay at Heritage Ghat Residence in Assi Ghat, Varanasi. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Guest House",
+    "roomType": "Room",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Assi Ghat",
+      "city": "Varanasi",
+      "state": "Uttar Pradesh",
+      "pincode": 221005
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      },
+      {
+        "name": "Pool",
+        "icon": "pool"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "13:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 3,
+    "price": 2900,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_26_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_26_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_26_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1486304873000-235643847519?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_26_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_26_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-31T21:57:27.431Z"
+  },
+  {
+    "_id": "d99dea83df04638e5709b6cd",
+    "propertyName": "Park Street Penthouse",
+    "description": "Enjoy a memorable stay at Park Street Penthouse in Park Street, Kolkata. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Flat",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Park Street",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "pincode": 700016
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Washing Machine",
+        "icon": "local_laundry_service"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 4,
+    "price": 4600,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1486304873000-235643847519?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_29_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_29_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_29_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_29_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_29_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-31T20:57:27.431Z"
+  },
+  {
+    "_id": "7b185c4a6cd859a771407869",
+    "propertyName": "Jubilee Hills Pool Villa",
+    "description": "Enjoy a memorable stay at Jubilee Hills Pool Villa in Jubilee Hills, Hyderabad. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "House",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Jubilee Hills",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "pincode": 500033
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Free Parking",
+        "icon": "garage_home"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "13:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 8,
+    "price": 8900,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_2_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_2_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_2_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_2_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1542718610-a1d656d1884c?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_2_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-31T19:57:27.431Z"
+  },
+  {
+    "_id": "d325bfc713b8895c9acca6a6",
+    "propertyName": "ECR Beachfront Bungalow",
+    "description": "Enjoy a memorable stay at ECR Beachfront Bungalow in East Coast Road, Chennai. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "House",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "East Coast Road",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "pincode": 600115
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Pool",
+        "icon": "pool"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 6,
+    "price": 7200,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1542718610-a1d656d1884c?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-31T18:57:27.431Z"
+  },
+  {
+    "_id": "da03b779f7d5c55681f23331",
+    "propertyName": "Koregaon Garden Flat",
+    "description": "Enjoy a memorable stay at Koregaon Garden Flat in Koregaon Park, Pune. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Flat",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Koregaon Park",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": 411001
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "13:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 3,
+    "price": 3500,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_8_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_8_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_8_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_8_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_8_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-31T17:57:27.431Z"
+  },
+  {
+    "_id": "9c9bf674b2c11832c67e8fe3",
+    "propertyName": "Dal Lake Cedar House",
+    "description": "Enjoy a memorable stay at Dal Lake Cedar House in Boulevard Road, Srinagar. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Guest House",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Boulevard Road",
+      "city": "Srinagar",
+      "state": "Jammu & Kashmir",
+      "pincode": 190001
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Free Parking",
+        "icon": "garage_home"
+      },
+      {
+        "name": "Washing Machine",
+        "icon": "local_laundry_service"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 4,
+    "price": 5900,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_11_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_11_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_11_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_11_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_11_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-31T16:57:27.431Z"
+  },
+  {
+    "_id": "aa6b2d8c6b59c5249a7299b2",
+    "propertyName": "Golden City Courtyard",
+    "description": "Enjoy a memorable stay at Golden City Courtyard in Ranjit Avenue, Amritsar. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Hotel",
+    "roomType": "Room",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Ranjit Avenue",
+      "city": "Amritsar",
+      "state": "Punjab",
+      "pincode": 143001
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      },
+      {
+        "name": "Pool",
+        "icon": "pool"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "13:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 2,
+    "price": 3300,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_14_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_14_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_14_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_14_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_14_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-31T15:57:27.431Z"
+  },
+  {
+    "_id": "8df99928d67807b056246550",
+    "propertyName": "Coral Reef Beach Hut",
+    "description": "Enjoy a memorable stay at Coral Reef Beach Hut in Radhanagar, Havelock. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "House",
+    "roomType": "Room",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Radhanagar",
+      "city": "Havelock",
+      "state": "Andaman & Nicobar",
+      "pincode": 744211
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 2,
+    "price": 6700,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_17_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_17_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_17_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1602002418082-a4443e081dd1?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_17_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_17_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-31T14:57:27.431Z"
+  },
+  {
+    "_id": "ad6c7e3c59294f427166a202",
+    "propertyName": "Royal Palace View Flat",
+    "description": "Enjoy a memorable stay at Royal Palace View Flat in Vijayanagar, Mysuru. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Flat",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Vijayanagar",
+      "city": "Mysuru",
+      "state": "Karnataka",
+      "pincode": 570017
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Free Parking",
+        "icon": "garage_home"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "13:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 4,
+    "price": 2800,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1602002418082-a4443e081dd1?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_20_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_20_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_20_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_20_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_20_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-31T13:57:27.431Z"
+  },
+  {
+    "_id": "e5dd43a35576d56bd01dd7c4",
+    "propertyName": "Misty Valley Infinity Villa",
+    "description": "Enjoy a memorable stay at Misty Valley Infinity Villa in Khandala, Lonavala. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "House",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Khandala",
+      "city": "Lonavala",
+      "state": "Maharashtra",
+      "pincode": 410301
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Washing Machine",
+        "icon": "local_laundry_service"
+      },
+      {
+        "name": "Pool",
+        "icon": "pool"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 8,
+    "price": 9500,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_23_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_23_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_23_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_23_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_23_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-31T12:57:27.431Z"
+  },
+  {
+    "_id": "f9ba4505f1ef6ad990b58406",
+    "propertyName": "Cloud Nine Tea Villa",
+    "description": "Enjoy a memorable stay at Cloud Nine Tea Villa in Devikulam, Munnar. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "House",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Devikulam",
+      "city": "Munnar",
+      "state": "Kerala",
+      "pincode": 685613
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "13:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 5,
+    "price": 5300,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_26_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_26_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_26_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1486304873000-235643847519?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_26_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_26_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-31T11:57:27.431Z"
+  },
+  {
+    "_id": "027339a9a982d1475b7caade",
+    "propertyName": "Blue City Rooftop Haven",
+    "description": "Enjoy a memorable stay at Blue City Rooftop Haven in Navchokiya, Jodhpur. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Guest House",
+    "roomType": "Room",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Navchokiya",
+      "city": "Jodhpur",
+      "state": "Rajasthan",
+      "pincode": 342001
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Free Parking",
+        "icon": "garage_home"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 2,
+    "price": 3600,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1486304873000-235643847519?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_29_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_29_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_29_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_29_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_29_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-31T10:57:27.431Z"
+  },
+  {
+    "_id": "7ac15a30925f6186a114ebc6",
+    "propertyName": "Boulder Ridge Eco Stay",
+    "description": "Enjoy a memorable stay at Boulder Ridge Eco Stay in Virupapur Gaddi, Hampi. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Guest House",
+    "roomType": "Room",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Virupapur Gaddi",
+      "city": "Hampi",
+      "state": "Karnataka",
+      "pincode": 583239
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      },
+      {
+        "name": "Pool",
+        "icon": "pool"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "13:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 3,
+    "price": 2700,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_2_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_2_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_2_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_2_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1542718610-a1d656d1884c?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_2_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-31T09:57:27.431Z"
+  },
+  {
+    "_id": "d06f2a338b79be15cb1b29d8",
+    "propertyName": "Fort Kochi Colonial Loft",
+    "description": "Enjoy a memorable stay at Fort Kochi Colonial Loft in Fort Kochi, Kochi. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Flat",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Fort Kochi",
+      "city": "Kochi",
+      "state": "Kerala",
+      "pincode": 682001
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Washing Machine",
+        "icon": "local_laundry_service"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 4,
+    "price": 4400,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1542718610-a1d656d1884c?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-31T08:57:27.431Z"
+  },
+  {
+    "_id": "d7c412fc58dc6c6bfd857bed",
+    "propertyName": "Strawberry Hill Chalet",
+    "description": "Enjoy a memorable stay at Strawberry Hill Chalet in Panchgani, Mahabaleshwar. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "House",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Panchgani",
+      "city": "Mahabaleshwar",
+      "state": "Maharashtra",
+      "pincode": 412805
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Free Parking",
+        "icon": "garage_home"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "13:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 6,
+    "price": 6200,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_8_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_8_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_8_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_8_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_8_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-31T07:57:27.431Z"
+  },
+  {
+    "_id": "c104d75b15b7d29fa0b7e49b",
+    "propertyName": "Mall Road Pine Studio",
+    "description": "Enjoy a memorable stay at Mall Road Pine Studio in Landour, Mussoorie. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Flat",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Landour",
+      "city": "Mussoorie",
+      "state": "Uttarakhand",
+      "pincode": 248179
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Pool",
+        "icon": "pool"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 2,
+    "price": 4300,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_11_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_11_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_11_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_11_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_11_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-31T06:57:27.431Z"
+  },
+  {
+    "_id": "2c2197981c806a6db49726f6",
+    "propertyName": "Naini Lake Boutique Stay",
+    "description": "Enjoy a memorable stay at Naini Lake Boutique Stay in Mallital, Nainital. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Hotel",
+    "roomType": "Room",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Mallital",
+      "city": "Nainital",
+      "state": "Uttarakhand",
+      "pincode": 263001
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "13:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 3,
+    "price": 4000,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_14_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_14_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_14_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_14_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_14_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-31T05:57:27.431Z"
+  },
+  {
+    "_id": "4c16ab06da5d173d9747ca2e",
+    "propertyName": "Cliffside Sunset Studio",
+    "description": "Enjoy a memorable stay at Cliffside Sunset Studio in North Cliff, Varkala. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Flat",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "North Cliff",
+      "city": "Varkala",
+      "state": "Kerala",
+      "pincode": 695141
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Free Parking",
+        "icon": "garage_home"
+      },
+      {
+        "name": "Washing Machine",
+        "icon": "local_laundry_service"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 2,
+    "price": 3800,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_17_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_17_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_17_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1602002418082-a4443e081dd1?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_17_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_17_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-31T04:57:27.431Z"
+  },
+  {
+    "_id": "fc0416419aa0a3dc5516caf3",
+    "propertyName": "Palm Cove Beach Cottage",
+    "description": "Enjoy a memorable stay at Palm Cove Beach Cottage in Kudle Beach, Gokarna. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "House",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Kudle Beach",
+      "city": "Gokarna",
+      "state": "Karnataka",
+      "pincode": 581326
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      },
+      {
+        "name": "Pool",
+        "icon": "pool"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "13:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 4,
+    "price": 4100,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1602002418082-a4443e081dd1?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_20_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_20_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_20_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_20_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_20_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-31T03:57:27.431Z"
+  },
+  {
+    "_id": "62b8ca8d06fbf74e16fada25",
+    "propertyName": "Indus Valley Retreat",
+    "description": "Enjoy a memorable stay at Indus Valley Retreat in Changspa, Leh. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Guest House",
+    "roomType": "Room",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Changspa",
+      "city": "Leh",
+      "state": "Ladakh",
+      "pincode": 194101
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 3,
+    "price": 4900,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_23_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_23_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_23_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_23_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_23_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-31T02:57:27.431Z"
+  },
+  {
+    "_id": "a86afc1819f935fc296cb5e6",
+    "propertyName": "Desert Mirage Camp Suite",
+    "description": "Enjoy a memorable stay at Desert Mirage Camp Suite in Sam Sand Dunes, Jaisalmer. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Hotel",
+    "roomType": "Room",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Sam Sand Dunes",
+      "city": "Jaisalmer",
+      "state": "Rajasthan",
+      "pincode": 345001
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Free Parking",
+        "icon": "garage_home"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "13:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 2,
+    "price": 5600,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_26_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_26_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_26_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1486304873000-235643847519?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_26_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_26_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-31T01:57:27.431Z"
+  },
+  {
+    "_id": "335bec91ef43757d2be8d9da",
+    "propertyName": "Vineyard View Estate",
+    "description": "Enjoy a memorable stay at Vineyard View Estate in Gangapur Road, Nashik. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "House",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Gangapur Road",
+      "city": "Nashik",
+      "state": "Maharashtra",
+      "pincode": 422222
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Washing Machine",
+        "icon": "local_laundry_service"
+      },
+      {
+        "name": "Pool",
+        "icon": "pool"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 6,
+    "price": 6900,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1486304873000-235643847519?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_29_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_29_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_29_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_29_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_29_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-31T00:57:27.431Z"
+  },
+  {
+    "_id": "79c5ac8920b4ddc8b8135214",
+    "propertyName": "Pinewood Waterfall Cabin",
+    "description": "Enjoy a memorable stay at Pinewood Waterfall Cabin in Laitumkhrah, Shillong. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Guest House",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Laitumkhrah",
+      "city": "Shillong",
+      "state": "Meghalaya",
+      "pincode": 793003
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "13:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 4,
+    "price": 3900,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_2_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_2_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_2_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_2_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1542718610-a1d656d1884c?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_2_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-30T23:57:27.431Z"
+  },
+  {
+    "_id": "d88c22b9aa894803a61b3a89",
+    "propertyName": "Baga Lantern Loft",
+    "description": "Enjoy a memorable stay at Baga Lantern Loft in Baga, Goa. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Flat",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Baga",
+      "city": "Goa",
+      "state": "Goa",
+      "pincode": 403516
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Free Parking",
+        "icon": "garage_home"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 3,
+    "price": 4700,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1542718610-a1d656d1884c?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-30T22:57:27.431Z"
+  },
+  {
+    "_id": "e214dffb721119876e981579",
+    "propertyName": "Assagao Boho Villa",
+    "description": "Enjoy a memorable stay at Assagao Boho Villa in Assagao, Goa. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "House",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Assagao",
+      "city": "Goa",
+      "state": "Goa",
+      "pincode": 403507
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      },
+      {
+        "name": "Pool",
+        "icon": "pool"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "13:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 6,
+    "price": 8400,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_8_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_8_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_8_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_8_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_8_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-30T21:57:27.431Z"
+  },
+  {
+    "_id": "b27c7884b6e6d0816e886100",
+    "propertyName": "Candolim Poolside Condo",
+    "description": "Enjoy a memorable stay at Candolim Poolside Condo in Candolim, Goa. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Flat",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Candolim",
+      "city": "Goa",
+      "state": "Goa",
+      "pincode": 403515
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Washing Machine",
+        "icon": "local_laundry_service"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 4,
+    "price": 5100,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_11_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_11_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_11_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_11_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_11_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-30T20:57:27.431Z"
+  },
+  {
+    "_id": "ce13b56a3a7499820366702b",
+    "propertyName": "Solang Snow Cabin",
+    "description": "Enjoy a memorable stay at Solang Snow Cabin in Solang Valley, Manali. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "House",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Solang Valley",
+      "city": "Manali",
+      "state": "Himachal Pradesh",
+      "pincode": 175103
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Free Parking",
+        "icon": "garage_home"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "13:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 4,
+    "price": 5500,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_14_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_14_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_14_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_14_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_14_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-30T19:57:27.431Z"
+  },
+  {
+    "_id": "b65303b43b94a4a159bf0bca",
+    "propertyName": "Kullu Orchard Homestay",
+    "description": "Enjoy a memorable stay at Kullu Orchard Homestay in Naggar, Kullu. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Guest House",
+    "roomType": "Room",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Naggar",
+      "city": "Kullu",
+      "state": "Himachal Pradesh",
+      "pincode": 175130
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Pool",
+        "icon": "pool"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 2,
+    "price": 2600,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_17_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_17_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_17_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1602002418082-a4443e081dd1?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_17_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_17_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-30T18:57:27.431Z"
+  },
+  {
+    "_id": "d8fe44476df356e9698e76da",
+    "propertyName": "Pink City Boutique Suite",
+    "description": "Enjoy a memorable stay at Pink City Boutique Suite in Bani Park, Jaipur. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Hotel",
+    "roomType": "Room",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Bani Park",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "pincode": 302016
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "13:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 3,
+    "price": 4200,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1602002418082-a4443e081dd1?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_20_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_20_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_20_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_20_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_20_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-30T17:57:27.431Z"
+  },
+  {
+    "_id": "5f656a16e04be259cfa18f91",
+    "propertyName": "Amer Hilltop Haveli",
+    "description": "Enjoy a memorable stay at Amer Hilltop Haveli in Amer Road, Jaipur. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "House",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Amer Road",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "pincode": 302028
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Free Parking",
+        "icon": "garage_home"
+      },
+      {
+        "name": "Washing Machine",
+        "icon": "local_laundry_service"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 6,
+    "price": 7800,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_23_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_23_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_23_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_23_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_23_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-30T16:57:27.431Z"
+  },
+  {
+    "_id": "963dd23b7425280954422c7e",
+    "propertyName": "Whitefield Executive Flat",
+    "description": "Enjoy a memorable stay at Whitefield Executive Flat in Whitefield, Bengaluru. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Flat",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Whitefield",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "pincode": 560066
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      },
+      {
+        "name": "Pool",
+        "icon": "pool"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "13:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 3,
+    "price": 3100,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_26_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_26_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_26_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1486304873000-235643847519?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_26_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_26_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-30T15:57:27.431Z"
+  },
+  {
+    "_id": "cca29a569e9fddda362f55ac",
+    "propertyName": "Koramangala Terrace Studio",
+    "description": "Enjoy a memorable stay at Koramangala Terrace Studio in Koramangala, Bengaluru. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Flat",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Koramangala",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "pincode": 560034
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 2,
+    "price": 3400,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1486304873000-235643847519?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_29_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_29_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_29_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_29_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_29_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-30T14:57:27.431Z"
+  },
+  {
+    "_id": "e845f9c22cdf15ca99ffdedf",
+    "propertyName": "Bandra Art Deco Loft",
+    "description": "Enjoy a memorable stay at Bandra Art Deco Loft in Bandra West, Mumbai. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Flat",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Bandra West",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": 400050
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Free Parking",
+        "icon": "garage_home"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "13:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 3,
+    "price": 6600,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_2_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_2_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_2_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_2_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1542718610-a1d656d1884c?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_2_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-30T13:57:27.431Z"
+  },
+  {
+    "_id": "a631d5ef28d2d333de2da7fe",
+    "propertyName": "Colaba Harbor Suite",
+    "description": "Enjoy a memorable stay at Colaba Harbor Suite in Colaba, Mumbai. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Hotel",
+    "roomType": "Room",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Colaba",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": 400001
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Washing Machine",
+        "icon": "local_laundry_service"
+      },
+      {
+        "name": "Pool",
+        "icon": "pool"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 2,
+    "price": 7900,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1542718610-a1d656d1884c?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-30T12:57:27.431Z"
+  },
+  {
+    "_id": "6768cfc40d0cc532d55d41d8",
+    "propertyName": "Juhu Sea Breeze Condo",
+    "description": "Enjoy a memorable stay at Juhu Sea Breeze Condo in Juhu, Mumbai. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Flat",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Juhu",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": 400049
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "13:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 4,
+    "price": 7100,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_8_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_8_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_8_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_8_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_8_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-30T11:57:27.431Z"
+  },
+  {
+    "_id": "e988fde560cfd8315bd1079d",
+    "propertyName": "Kovalam Ocean Terrace",
+    "description": "Enjoy a memorable stay at Kovalam Ocean Terrace in Kovalam, Thiruvananthapuram. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Hotel",
+    "roomType": "Room",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Kovalam",
+      "city": "Thiruvananthapuram",
+      "state": "Kerala",
+      "pincode": 695527
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Free Parking",
+        "icon": "garage_home"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 2,
+    "price": 5400,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_11_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_11_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_11_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_11_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_11_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-30T10:57:27.432Z"
+  },
+  {
+    "_id": "7bff18b5ccebf4dc1e3ea5d2",
+    "propertyName": "Wayanad Bamboo Treehouse",
+    "description": "Enjoy a memorable stay at Wayanad Bamboo Treehouse in Vythiri, Wayanad. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "House",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Vythiri",
+      "city": "Wayanad",
+      "state": "Kerala",
+      "pincode": 673576
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      },
+      {
+        "name": "Pool",
+        "icon": "pool"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "13:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 4,
+    "price": 5700,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_14_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_14_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_14_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_14_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_14_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-30T09:57:27.432Z"
+  },
+  {
+    "_id": "75e39af244ec700e55332d02",
+    "propertyName": "Kumarakom Lagoon Villa",
+    "description": "Enjoy a memorable stay at Kumarakom Lagoon Villa in Vembanad, Kumarakom. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "House",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Vembanad",
+      "city": "Kumarakom",
+      "state": "Kerala",
+      "pincode": 686563
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Washing Machine",
+        "icon": "local_laundry_service"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 6,
+    "price": 8200,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_17_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_17_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_17_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1602002418082-a4443e081dd1?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_17_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_17_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-30T08:57:27.432Z"
+  },
+  {
+    "_id": "cc40c907701e2b5f85052499",
+    "propertyName": "Pushkar Oasis Courtyard",
+    "description": "Enjoy a memorable stay at Pushkar Oasis Courtyard in Varaha Ghat, Pushkar. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Guest House",
+    "roomType": "Room",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Varaha Ghat",
+      "city": "Pushkar",
+      "state": "Rajasthan",
+      "pincode": 305022
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Free Parking",
+        "icon": "garage_home"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "13:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 3,
+    "price": 2800,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1602002418082-a4443e081dd1?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_20_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_20_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_20_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_20_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_20_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-30T07:57:27.432Z"
+  },
+  {
+    "_id": "25eabac777d5cb61b6249009",
+    "propertyName": "Ranthambore Safari Lodge",
+    "description": "Enjoy a memorable stay at Ranthambore Safari Lodge in Ranthambore, Sawai Madhopur. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Hotel",
+    "roomType": "Room",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Ranthambore",
+      "city": "Sawai Madhopur",
+      "state": "Rajasthan",
+      "pincode": 322001
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Pool",
+        "icon": "pool"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 4,
+    "price": 6300,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_23_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_23_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_23_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_23_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_23_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-30T06:57:27.432Z"
+  },
+  {
+    "_id": "3a6caaa4e41b8e76feb7836e",
+    "propertyName": "Kasauli Pineview Cottage",
+    "description": "Enjoy a memorable stay at Kasauli Pineview Cottage in Upper Mall, Kasauli. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "House",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Upper Mall",
+      "city": "Kasauli",
+      "state": "Himachal Pradesh",
+      "pincode": 173204
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "13:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 5,
+    "price": 4800,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_26_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_26_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_26_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1486304873000-235643847519?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_26_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_26_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-30T05:57:27.432Z"
+  },
+  {
+    "_id": "4d3b17d2d10c06e29fc445b8",
+    "propertyName": "Dharamshala Zen Retreat",
+    "description": "Enjoy a memorable stay at Dharamshala Zen Retreat in McLeod Ganj, Dharamshala. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Guest House",
+    "roomType": "Room",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "McLeod Ganj",
+      "city": "Dharamshala",
+      "state": "Himachal Pradesh",
+      "pincode": 176219
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Free Parking",
+        "icon": "garage_home"
+      },
+      {
+        "name": "Washing Machine",
+        "icon": "local_laundry_service"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 2,
+    "price": 3100,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1486304873000-235643847519?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_29_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_29_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_29_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_29_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_29_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-30T04:57:27.432Z"
+  },
+  {
+    "_id": "4201fd062ecb9549395631ad",
+    "propertyName": "Gangtok Himalayan Suite",
+    "description": "Enjoy a memorable stay at Gangtok Himalayan Suite in MG Marg, Gangtok. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Hotel",
+    "roomType": "Room",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "MG Marg",
+      "city": "Gangtok",
+      "state": "Sikkim",
+      "pincode": 737101
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      },
+      {
+        "name": "Pool",
+        "icon": "pool"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "13:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 3,
+    "price": 4500,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_2_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_2_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_2_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_2_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1542718610-a1d656d1884c?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_2_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-30T03:57:27.432Z"
+  },
+  {
+    "_id": "47d0a12bba6a66db80e1a40d",
+    "propertyName": "Khajuraho Heritage Villa",
+    "description": "Enjoy a memorable stay at Khajuraho Heritage Villa in Sevagram, Khajuraho. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "House",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Sevagram",
+      "city": "Khajuraho",
+      "state": "Madhya Pradesh",
+      "pincode": 471606
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 4,
+    "price": 3600,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1542718610-a1d656d1884c?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_5_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-30T02:57:27.432Z"
+  },
+  {
+    "_id": "49fe3c99f6d1cbaffa1b1f14",
+    "propertyName": "Bhopal Lakefront Apartment",
+    "description": "Enjoy a memorable stay at Bhopal Lakefront Apartment in Shyamla Hills, Bhopal. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Flat",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Shyamla Hills",
+      "city": "Bhopal",
+      "state": "Madhya Pradesh",
+      "pincode": 462002
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Free Parking",
+        "icon": "garage_home"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "13:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 4,
+    "price": 3200,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_8_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_8_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_8_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_8_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_8_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-30T01:57:27.432Z"
+  },
+  {
+    "_id": "c74a072a65c828b5d96ce7c6",
+    "propertyName": "Auroville Quiet Studio",
+    "description": "Enjoy a memorable stay at Auroville Quiet Studio in Auroville, Puducherry. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Flat",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Auroville",
+      "city": "Puducherry",
+      "state": "Puducherry",
+      "pincode": 605101
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Washing Machine",
+        "icon": "local_laundry_service"
+      },
+      {
+        "name": "Pool",
+        "icon": "pool"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 2,
+    "price": 3500,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_11_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_11_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_11_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_11_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_11_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-30T00:57:27.432Z"
+  },
+  {
+    "_id": "18b75b129869ecc86f08aabf",
+    "propertyName": "Mahabalipuram Shore House",
+    "description": "Enjoy a memorable stay at Mahabalipuram Shore House in Beach Road, Mahabalipuram. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "House",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Beach Road",
+      "city": "Mahabalipuram",
+      "state": "Tamil Nadu",
+      "pincode": 603104
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "13:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 6,
+    "price": 5900,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_14_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_14_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_14_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_14_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_14_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-29T23:57:27.432Z"
+  },
+  {
+    "_id": "7dd4f5afbcf8e0282713ebac",
+    "propertyName": "Kodaikanal Mist Bungalow",
+    "description": "Enjoy a memorable stay at Kodaikanal Mist Bungalow in Coaker's Walk, Kodaikanal. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "House",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Coaker's Walk",
+      "city": "Kodaikanal",
+      "state": "Tamil Nadu",
+      "pincode": 624101
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Free Parking",
+        "icon": "garage_home"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 5,
+    "price": 4600,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_17_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_17_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_17_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1602002418082-a4443e081dd1?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_17_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_17_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-29T22:57:27.432Z"
+  },
+  {
+    "_id": "ba69d72dece2f7a0cae7c038",
+    "propertyName": "Chikmagalur Hill Villa",
+    "description": "Enjoy a memorable stay at Chikmagalur Hill Villa in Mullayanagiri, Chikmagalur. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "House",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Mullayanagiri",
+      "city": "Chikmagalur",
+      "state": "Karnataka",
+      "pincode": 577101
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      },
+      {
+        "name": "Pool",
+        "icon": "pool"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "13:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 6,
+    "price": 5200,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1602002418082-a4443e081dd1?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_20_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_20_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_20_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_20_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_20_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-29T21:57:27.432Z"
+  },
+  {
+    "_id": "f01bdd1a9ec4b83251bccb2a",
+    "propertyName": "Alibaug Palm Pool House",
+    "description": "Enjoy a memorable stay at Alibaug Palm Pool House in Kihim, Alibaug. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "House",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Kihim",
+      "city": "Alibaug",
+      "state": "Maharashtra",
+      "pincode": 402201
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Washing Machine",
+        "icon": "local_laundry_service"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 8,
+    "price": 9200,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_23_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_23_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_23_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_23_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_23_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-29T20:57:27.436Z"
+  },
+  {
+    "_id": "93870515dda8dedfdb4e52bc",
+    "propertyName": "Hauz Khas Designer Flat",
+    "description": "Enjoy a memorable stay at Hauz Khas Designer Flat in Hauz Khas, New Delhi. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "Flat",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Hauz Khas",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "pincode": 110016
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Free Parking",
+        "icon": "garage_home"
+      },
+      {
+        "name": "Tv",
+        "icon": "tv"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "13:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 4,
+    "price": 5800,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_26_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_26_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_26_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1486304873000-235643847519?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_26_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_26_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-29T19:57:27.436Z"
+  },
+  {
+    "_id": "de8406b19463e475c01078d1",
+    "propertyName": "Chandigarh Courtyard Home",
+    "description": "Enjoy a memorable stay at Chandigarh Courtyard Home in Sector 10, Chandigarh. Designed for comfort with sunlit spaces, fast Wi-Fi, and easy access to local cafés and sights.",
+    "propertyType": "House",
+    "roomType": "Entire Home",
+    "extraInfo": "Valid government ID required at check-in. Quiet hours after 10:30 PM.",
+    "address": {
+      "area": "Sector 10",
+      "city": "Chandigarh",
+      "state": "Chandigarh",
+      "pincode": 160011
+    },
+    "amenities": [
+      {
+        "name": "Wifi",
+        "icon": "wifi"
+      },
+      {
+        "name": "Kitchen",
+        "icon": "kitchen"
+      },
+      {
+        "name": "Pool",
+        "icon": "pool"
+      },
+      {
+        "name": "Ac",
+        "icon": "air"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "11:00",
+    "maximumGuest": 5,
+    "price": 4400,
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1486304873000-235643847519?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_29_0"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_29_1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_29_2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_29_3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80",
+        "public_id": "seed_29_4"
+      }
+    ],
+    "userId": "660000000000000000000001",
+    "currentBookings": [],
+    "createdAt": "2026-12-29T18:57:27.436Z"
+  }
+]

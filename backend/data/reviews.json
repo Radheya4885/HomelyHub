@@ -1,0 +1,1502 @@
+[
+  {
+    "_id": "8b3b55541d3c064520b6bae8",
+    "property": "e31d3a96b7c1dc2afe96508d",
+    "user": "seed_reviewer_0_0",
+    "userName": "Ananya Verma",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Ananya%20Verma&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Spotless interiors, fast Wi-Fi, and such a peaceful atmosphere. The check-in was effortless and the views looked even better than the photos!",
+    "createdAt": "2026-12-26T04:33:40.539Z"
+  },
+  {
+    "_id": "98854d1bff5d1f2d29589ea1",
+    "property": "e31d3a96b7c1dc2afe96508d",
+    "user": "seed_reviewer_0_1",
+    "userName": "Rohan Mehta",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Rohan%20Mehta&backgroundColor=0f766e",
+    "rating": 4,
+    "comment": "Great location and very responsive host. Would happily stay here again on my next trip.",
+    "createdAt": "2026-12-14T04:33:40.539Z"
+  },
+  {
+    "_id": "a3d0ddb3fd098d7b77b0c76e",
+    "property": "479f5a9bbd648f932dee7b41",
+    "user": "seed_reviewer_1_0",
+    "userName": "Rohan Mehta",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Rohan%20Mehta&backgroundColor=e11d48",
+    "rating": 4,
+    "comment": "Great location and very responsive host. Would happily stay here again on my next trip.",
+    "createdAt": "2026-12-12T04:33:40.539Z"
+  },
+  {
+    "_id": "e73ecc2d77762987ff28f64c",
+    "property": "479f5a9bbd648f932dee7b41",
+    "user": "seed_reviewer_1_1",
+    "userName": "Priya Nair",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Priya%20Nair&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Thoughtfully designed space with everything we needed for a relaxing weekend getaway. Highly recommended!",
+    "createdAt": "2026-12-19T04:33:40.539Z"
+  },
+  {
+    "_id": "46ad1f7f92a8f92246a3cece",
+    "property": "6df2b2e388ac953e710bcbe3",
+    "user": "seed_reviewer_2_0",
+    "userName": "Priya Nair",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Priya%20Nair&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Thoughtfully designed space with everything we needed for a relaxing weekend getaway. Highly recommended!",
+    "createdAt": "2026-12-17T04:33:40.539Z"
+  },
+  {
+    "_id": "4223a6e7ac5541f699097f14",
+    "property": "6df2b2e388ac953e710bcbe3",
+    "user": "seed_reviewer_2_1",
+    "userName": "Ananya Verma",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Ananya%20Verma&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Spotless interiors, fast Wi-Fi, and such a peaceful atmosphere. The check-in was effortless and the views looked even better than the photos!",
+    "createdAt": "2026-12-22T04:33:40.539Z"
+  },
+  {
+    "_id": "314f0ee91af09b363cf2aee4",
+    "property": "d724e8a1a0a4ffecb891b49a",
+    "user": "seed_reviewer_3_0",
+    "userName": "Ananya Verma",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Ananya%20Verma&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Spotless interiors, fast Wi-Fi, and such a peaceful atmosphere. The check-in was effortless and the views looked even better than the photos!",
+    "createdAt": "2026-12-20T04:33:40.539Z"
+  },
+  {
+    "_id": "ace64502888ee5fe019b40fd",
+    "property": "d724e8a1a0a4ffecb891b49a",
+    "user": "seed_reviewer_3_1",
+    "userName": "Rohan Mehta",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Rohan%20Mehta&backgroundColor=0f766e",
+    "rating": 4,
+    "comment": "Great location and very responsive host. Would happily stay here again on my next trip.",
+    "createdAt": "2026-12-08T04:33:40.539Z"
+  },
+  {
+    "_id": "8dc5d655ac4abc2e0ede73fa",
+    "property": "38f871a7fd10bfea275d8f5e",
+    "user": "seed_reviewer_4_0",
+    "userName": "Rohan Mehta",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Rohan%20Mehta&backgroundColor=e11d48",
+    "rating": 4,
+    "comment": "Great location and very responsive host. Would happily stay here again on my next trip.",
+    "createdAt": "2026-12-06T04:33:40.539Z"
+  },
+  {
+    "_id": "372a8a041b3a532b5012dfc9",
+    "property": "38f871a7fd10bfea275d8f5e",
+    "user": "seed_reviewer_4_1",
+    "userName": "Priya Nair",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Priya%20Nair&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Thoughtfully designed space with everything we needed for a relaxing weekend getaway. Highly recommended!",
+    "createdAt": "2026-12-13T04:33:40.539Z"
+  },
+  {
+    "_id": "b7eda2233e679cd9d6c7d3d2",
+    "property": "90626e52820c9c4e7c2c67fd",
+    "user": "seed_reviewer_5_0",
+    "userName": "Priya Nair",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Priya%20Nair&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Thoughtfully designed space with everything we needed for a relaxing weekend getaway. Highly recommended!",
+    "createdAt": "2026-12-11T04:33:40.539Z"
+  },
+  {
+    "_id": "e5286bc547d5b5235ef48613",
+    "property": "90626e52820c9c4e7c2c67fd",
+    "user": "seed_reviewer_5_1",
+    "userName": "Ananya Verma",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Ananya%20Verma&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Spotless interiors, fast Wi-Fi, and such a peaceful atmosphere. The check-in was effortless and the views looked even better than the photos!",
+    "createdAt": "2026-12-16T04:33:40.539Z"
+  },
+  {
+    "_id": "9f93b38f497ccd414fd6b322",
+    "property": "83eb66981883caf995493a7b",
+    "user": "seed_extra_0_0",
+    "userName": "Ananya Verma",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Ananya%20Verma&backgroundColor=e11d48",
+    "rating": 4,
+    "comment": "Spotless interiors, fast Wi-Fi, and such a peaceful atmosphere. Check-in was effortless!",
+    "createdAt": "2026-12-30T05:57:27.437Z"
+  },
+  {
+    "_id": "4889bd68f38007e5a8a3ee5e",
+    "property": "83eb66981883caf995493a7b",
+    "user": "seed_extra_0_1",
+    "userName": "Kabir Joshi",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Kabir%20Joshi&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Great location and very responsive host. Would happily stay here again on my next trip.",
+    "createdAt": "2026-12-26T05:57:27.437Z"
+  },
+  {
+    "_id": "a56fbe00d55e8385278293bb",
+    "property": "83eb66981883caf995493a7b",
+    "user": "seed_extra_0_2",
+    "userName": "Sneha Iyer",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Sneha%20Iyer&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Thoughtfully designed space with everything we needed for a relaxing weekend getaway.",
+    "createdAt": "2026-12-22T05:57:27.437Z"
+  },
+  {
+    "_id": "a123326a87b2d94fb53459fa",
+    "property": "458605845e822b35b4c87c19",
+    "user": "seed_extra_1_0",
+    "userName": "Rohan Mehta",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Rohan%20Mehta&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Great location and very responsive host. Would happily stay here again on my next trip.",
+    "createdAt": "2026-12-29T05:57:27.437Z"
+  },
+  {
+    "_id": "ee261ef579798d473121270c",
+    "property": "458605845e822b35b4c87c19",
+    "user": "seed_extra_1_1",
+    "userName": "Meera Kapoor",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Meera%20Kapoor&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Thoughtfully designed space with everything we needed for a relaxing weekend getaway.",
+    "createdAt": "2026-12-25T05:57:27.437Z"
+  },
+  {
+    "_id": "dd77179d01bad5780356950b",
+    "property": "0399f538839de454413fd27f",
+    "user": "seed_extra_2_0",
+    "userName": "Priya Nair",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Priya%20Nair&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Thoughtfully designed space with everything we needed for a relaxing weekend getaway.",
+    "createdAt": "2026-12-28T05:57:27.437Z"
+  },
+  {
+    "_id": "6352def52c3ddb4ad7bda15f",
+    "property": "0399f538839de454413fd27f",
+    "user": "seed_extra_2_1",
+    "userName": "Vikram Rao",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Vikram%20Rao&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Loved the balcony views and quiet neighborhood. Truly felt like a home away from home.",
+    "createdAt": "2026-12-24T05:57:27.437Z"
+  },
+  {
+    "_id": "a783d2737ae0f62d1e4166a2",
+    "property": "4742b57b7157460e1db0dee6",
+    "user": "seed_extra_3_0",
+    "userName": "Kabir Joshi",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Kabir%20Joshi&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Loved the balcony views and quiet neighborhood. Truly felt like a home away from home.",
+    "createdAt": "2026-12-27T05:57:27.437Z"
+  },
+  {
+    "_id": "96aa4c9ffaddf4b01f48b744",
+    "property": "4742b57b7157460e1db0dee6",
+    "user": "seed_extra_3_1",
+    "userName": "Sneha Iyer",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Sneha%20Iyer&backgroundColor=0f766e",
+    "rating": 4,
+    "comment": "Super clean rooms and cozy bedding. Great value for the price!",
+    "createdAt": "2026-12-23T05:57:27.437Z"
+  },
+  {
+    "_id": "394c9bc22a85e8da74effa9d",
+    "property": "4742b57b7157460e1db0dee6",
+    "user": "seed_extra_3_2",
+    "userName": "Rohan Mehta",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Rohan%20Mehta&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Spotless interiors, fast Wi-Fi, and such a peaceful atmosphere. Check-in was effortless!",
+    "createdAt": "2026-12-19T05:57:27.437Z"
+  },
+  {
+    "_id": "5f0d64790d54e7009f0ca3f9",
+    "property": "f2ff29195729ddd5d5e0f513",
+    "user": "seed_extra_4_0",
+    "userName": "Meera Kapoor",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Meera%20Kapoor&backgroundColor=e11d48",
+    "rating": 4,
+    "comment": "Super clean rooms and cozy bedding. Great value for the price!",
+    "createdAt": "2026-12-26T05:57:27.437Z"
+  },
+  {
+    "_id": "38a49e1806d97ceeaf9252ac",
+    "property": "f2ff29195729ddd5d5e0f513",
+    "user": "seed_extra_4_1",
+    "userName": "Arjun Malhotra",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Arjun%20Malhotra&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Spotless interiors, fast Wi-Fi, and such a peaceful atmosphere. Check-in was effortless!",
+    "createdAt": "2026-12-22T05:57:27.437Z"
+  },
+  {
+    "_id": "394dfb321da65d4666a3c57e",
+    "property": "51bfa4b698d98a0a62ae34ba",
+    "user": "seed_extra_5_0",
+    "userName": "Vikram Rao",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Vikram%20Rao&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Spotless interiors, fast Wi-Fi, and such a peaceful atmosphere. Check-in was effortless!",
+    "createdAt": "2026-12-25T05:57:27.437Z"
+  },
+  {
+    "_id": "90ae320fc3149fd4b0c1d3d7",
+    "property": "51bfa4b698d98a0a62ae34ba",
+    "user": "seed_extra_5_1",
+    "userName": "Ananya Verma",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Ananya%20Verma&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Great location and very responsive host. Would happily stay here again on my next trip.",
+    "createdAt": "2026-12-21T05:57:27.437Z"
+  },
+  {
+    "_id": "909b7f58b457a76dedf3e2b5",
+    "property": "6aa1afea11db234d1cbf2346",
+    "user": "seed_extra_6_0",
+    "userName": "Sneha Iyer",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Sneha%20Iyer&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Great location and very responsive host. Would happily stay here again on my next trip.",
+    "createdAt": "2026-12-24T05:57:27.437Z"
+  },
+  {
+    "_id": "6051dfcaf30523925512653b",
+    "property": "6aa1afea11db234d1cbf2346",
+    "user": "seed_extra_6_1",
+    "userName": "Rohan Mehta",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Rohan%20Mehta&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Thoughtfully designed space with everything we needed for a relaxing weekend getaway.",
+    "createdAt": "2026-12-20T05:57:27.437Z"
+  },
+  {
+    "_id": "5d222c425c7d6946f46dbc6b",
+    "property": "6aa1afea11db234d1cbf2346",
+    "user": "seed_extra_6_2",
+    "userName": "Meera Kapoor",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Meera%20Kapoor&backgroundColor=e11d48",
+    "rating": 4,
+    "comment": "Loved the balcony views and quiet neighborhood. Truly felt like a home away from home.",
+    "createdAt": "2026-12-16T05:57:27.437Z"
+  },
+  {
+    "_id": "5f88861a2b7e3183445b878f",
+    "property": "3685f2c0d797c9ff3dc45f20",
+    "user": "seed_extra_7_0",
+    "userName": "Arjun Malhotra",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Arjun%20Malhotra&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Thoughtfully designed space with everything we needed for a relaxing weekend getaway.",
+    "createdAt": "2026-12-23T05:57:27.437Z"
+  },
+  {
+    "_id": "20086b9496f03526a5e32530",
+    "property": "3685f2c0d797c9ff3dc45f20",
+    "user": "seed_extra_7_1",
+    "userName": "Priya Nair",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Priya%20Nair&backgroundColor=0f766e",
+    "rating": 4,
+    "comment": "Loved the balcony views and quiet neighborhood. Truly felt like a home away from home.",
+    "createdAt": "2026-12-19T05:57:27.437Z"
+  },
+  {
+    "_id": "9dc0eef0f262c672fa6d4aa9",
+    "property": "d99dea83df04638e5709b6cd",
+    "user": "seed_extra_8_0",
+    "userName": "Ananya Verma",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Ananya%20Verma&backgroundColor=e11d48",
+    "rating": 4,
+    "comment": "Loved the balcony views and quiet neighborhood. Truly felt like a home away from home.",
+    "createdAt": "2026-12-22T05:57:27.438Z"
+  },
+  {
+    "_id": "aadb38b860ebf02759a783e9",
+    "property": "d99dea83df04638e5709b6cd",
+    "user": "seed_extra_8_1",
+    "userName": "Kabir Joshi",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Kabir%20Joshi&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Super clean rooms and cozy bedding. Great value for the price!",
+    "createdAt": "2026-12-18T05:57:27.438Z"
+  },
+  {
+    "_id": "6bf9777a7fdc27853252b9c7",
+    "property": "7b185c4a6cd859a771407869",
+    "user": "seed_extra_9_0",
+    "userName": "Rohan Mehta",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Rohan%20Mehta&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Super clean rooms and cozy bedding. Great value for the price!",
+    "createdAt": "2026-12-21T05:57:27.438Z"
+  },
+  {
+    "_id": "ab12f855556ce95352969a54",
+    "property": "7b185c4a6cd859a771407869",
+    "user": "seed_extra_9_1",
+    "userName": "Meera Kapoor",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Meera%20Kapoor&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Spotless interiors, fast Wi-Fi, and such a peaceful atmosphere. Check-in was effortless!",
+    "createdAt": "2026-12-17T05:57:27.438Z"
+  },
+  {
+    "_id": "58dea8b997492778045e0b20",
+    "property": "7b185c4a6cd859a771407869",
+    "user": "seed_extra_9_2",
+    "userName": "Arjun Malhotra",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Arjun%20Malhotra&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Great location and very responsive host. Would happily stay here again on my next trip.",
+    "createdAt": "2026-12-13T05:57:27.438Z"
+  },
+  {
+    "_id": "68a3d1068a5c3da760217500",
+    "property": "d325bfc713b8895c9acca6a6",
+    "user": "seed_extra_10_0",
+    "userName": "Priya Nair",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Priya%20Nair&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Spotless interiors, fast Wi-Fi, and such a peaceful atmosphere. Check-in was effortless!",
+    "createdAt": "2026-12-20T05:57:27.438Z"
+  },
+  {
+    "_id": "46318ea820a9378bc324ecf9",
+    "property": "d325bfc713b8895c9acca6a6",
+    "user": "seed_extra_10_1",
+    "userName": "Vikram Rao",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Vikram%20Rao&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Great location and very responsive host. Would happily stay here again on my next trip.",
+    "createdAt": "2026-12-16T05:57:27.438Z"
+  },
+  {
+    "_id": "f83612409246dbb2b0e35b3a",
+    "property": "da03b779f7d5c55681f23331",
+    "user": "seed_extra_11_0",
+    "userName": "Kabir Joshi",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Kabir%20Joshi&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Great location and very responsive host. Would happily stay here again on my next trip.",
+    "createdAt": "2026-12-19T05:57:27.438Z"
+  },
+  {
+    "_id": "12f23a7621d1766a60df5a51",
+    "property": "da03b779f7d5c55681f23331",
+    "user": "seed_extra_11_1",
+    "userName": "Sneha Iyer",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Sneha%20Iyer&backgroundColor=0f766e",
+    "rating": 4,
+    "comment": "Thoughtfully designed space with everything we needed for a relaxing weekend getaway.",
+    "createdAt": "2026-12-15T05:57:27.438Z"
+  },
+  {
+    "_id": "312b3f7d6d79926ee6029ad6",
+    "property": "9c9bf674b2c11832c67e8fe3",
+    "user": "seed_extra_12_0",
+    "userName": "Meera Kapoor",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Meera%20Kapoor&backgroundColor=e11d48",
+    "rating": 4,
+    "comment": "Thoughtfully designed space with everything we needed for a relaxing weekend getaway.",
+    "createdAt": "2026-12-18T05:57:27.438Z"
+  },
+  {
+    "_id": "4a3f2c2cac5afe8ed8fff43b",
+    "property": "9c9bf674b2c11832c67e8fe3",
+    "user": "seed_extra_12_1",
+    "userName": "Arjun Malhotra",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Arjun%20Malhotra&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Loved the balcony views and quiet neighborhood. Truly felt like a home away from home.",
+    "createdAt": "2026-12-14T05:57:27.438Z"
+  },
+  {
+    "_id": "925c7e7b1dc3a3d47e4d5a87",
+    "property": "9c9bf674b2c11832c67e8fe3",
+    "user": "seed_extra_12_2",
+    "userName": "Priya Nair",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Priya%20Nair&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Super clean rooms and cozy bedding. Great value for the price!",
+    "createdAt": "2026-12-10T05:57:27.438Z"
+  },
+  {
+    "_id": "8471955313ddc18260a7ae5a",
+    "property": "aa6b2d8c6b59c5249a7299b2",
+    "user": "seed_extra_13_0",
+    "userName": "Vikram Rao",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Vikram%20Rao&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Loved the balcony views and quiet neighborhood. Truly felt like a home away from home.",
+    "createdAt": "2026-12-17T05:57:27.438Z"
+  },
+  {
+    "_id": "83a09b7e3b56971c2cd810b3",
+    "property": "aa6b2d8c6b59c5249a7299b2",
+    "user": "seed_extra_13_1",
+    "userName": "Ananya Verma",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Ananya%20Verma&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Super clean rooms and cozy bedding. Great value for the price!",
+    "createdAt": "2026-12-13T05:57:27.438Z"
+  },
+  {
+    "_id": "a30c928d8228a592092594e3",
+    "property": "8df99928d67807b056246550",
+    "user": "seed_extra_14_0",
+    "userName": "Sneha Iyer",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Sneha%20Iyer&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Super clean rooms and cozy bedding. Great value for the price!",
+    "createdAt": "2026-12-16T05:57:27.438Z"
+  },
+  {
+    "_id": "4d4d94285073b5c584ec603b",
+    "property": "8df99928d67807b056246550",
+    "user": "seed_extra_14_1",
+    "userName": "Rohan Mehta",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Rohan%20Mehta&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Spotless interiors, fast Wi-Fi, and such a peaceful atmosphere. Check-in was effortless!",
+    "createdAt": "2026-12-12T05:57:27.438Z"
+  },
+  {
+    "_id": "625d4caf78f2764d4d8930bd",
+    "property": "ad6c7e3c59294f427166a202",
+    "user": "seed_extra_15_0",
+    "userName": "Arjun Malhotra",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Arjun%20Malhotra&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Spotless interiors, fast Wi-Fi, and such a peaceful atmosphere. Check-in was effortless!",
+    "createdAt": "2026-12-15T05:57:27.438Z"
+  },
+  {
+    "_id": "a8e976b939044fed22ae833d",
+    "property": "ad6c7e3c59294f427166a202",
+    "user": "seed_extra_15_1",
+    "userName": "Priya Nair",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Priya%20Nair&backgroundColor=0f766e",
+    "rating": 4,
+    "comment": "Great location and very responsive host. Would happily stay here again on my next trip.",
+    "createdAt": "2026-12-11T05:57:27.438Z"
+  },
+  {
+    "_id": "2451c2479c94998caf39d418",
+    "property": "ad6c7e3c59294f427166a202",
+    "user": "seed_extra_15_2",
+    "userName": "Vikram Rao",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Vikram%20Rao&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Thoughtfully designed space with everything we needed for a relaxing weekend getaway.",
+    "createdAt": "2026-12-07T05:57:27.438Z"
+  },
+  {
+    "_id": "4624026c175442b8abd8f4b0",
+    "property": "e5dd43a35576d56bd01dd7c4",
+    "user": "seed_extra_16_0",
+    "userName": "Ananya Verma",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Ananya%20Verma&backgroundColor=e11d48",
+    "rating": 4,
+    "comment": "Great location and very responsive host. Would happily stay here again on my next trip.",
+    "createdAt": "2026-12-14T05:57:27.438Z"
+  },
+  {
+    "_id": "8fe34e3a0c945b5bc1b5c169",
+    "property": "e5dd43a35576d56bd01dd7c4",
+    "user": "seed_extra_16_1",
+    "userName": "Kabir Joshi",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Kabir%20Joshi&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Thoughtfully designed space with everything we needed for a relaxing weekend getaway.",
+    "createdAt": "2026-12-10T05:57:27.438Z"
+  },
+  {
+    "_id": "852064b54f952028696e1484",
+    "property": "f9ba4505f1ef6ad990b58406",
+    "user": "seed_extra_17_0",
+    "userName": "Rohan Mehta",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Rohan%20Mehta&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Thoughtfully designed space with everything we needed for a relaxing weekend getaway.",
+    "createdAt": "2026-12-13T05:57:27.438Z"
+  },
+  {
+    "_id": "0085613eafb98a20eb44b580",
+    "property": "f9ba4505f1ef6ad990b58406",
+    "user": "seed_extra_17_1",
+    "userName": "Meera Kapoor",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Meera%20Kapoor&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Loved the balcony views and quiet neighborhood. Truly felt like a home away from home.",
+    "createdAt": "2026-12-09T05:57:27.438Z"
+  },
+  {
+    "_id": "bd62f1b0fff1c4164e5ea5c8",
+    "property": "027339a9a982d1475b7caade",
+    "user": "seed_extra_18_0",
+    "userName": "Priya Nair",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Priya%20Nair&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Loved the balcony views and quiet neighborhood. Truly felt like a home away from home.",
+    "createdAt": "2026-12-12T05:57:27.438Z"
+  },
+  {
+    "_id": "af33e48e002ac294d386504d",
+    "property": "027339a9a982d1475b7caade",
+    "user": "seed_extra_18_1",
+    "userName": "Vikram Rao",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Vikram%20Rao&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Super clean rooms and cozy bedding. Great value for the price!",
+    "createdAt": "2026-12-08T05:57:27.438Z"
+  },
+  {
+    "_id": "1f5e3c025cd068c754599422",
+    "property": "027339a9a982d1475b7caade",
+    "user": "seed_extra_18_2",
+    "userName": "Ananya Verma",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Ananya%20Verma&backgroundColor=e11d48",
+    "rating": 4,
+    "comment": "Spotless interiors, fast Wi-Fi, and such a peaceful atmosphere. Check-in was effortless!",
+    "createdAt": "2026-12-04T05:57:27.438Z"
+  },
+  {
+    "_id": "642b91797cb9d50491f04849",
+    "property": "7ac15a30925f6186a114ebc6",
+    "user": "seed_extra_19_0",
+    "userName": "Kabir Joshi",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Kabir%20Joshi&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Super clean rooms and cozy bedding. Great value for the price!",
+    "createdAt": "2026-12-11T05:57:27.438Z"
+  },
+  {
+    "_id": "e71b97f94af2616ffd49e7e3",
+    "property": "7ac15a30925f6186a114ebc6",
+    "user": "seed_extra_19_1",
+    "userName": "Sneha Iyer",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Sneha%20Iyer&backgroundColor=0f766e",
+    "rating": 4,
+    "comment": "Spotless interiors, fast Wi-Fi, and such a peaceful atmosphere. Check-in was effortless!",
+    "createdAt": "2026-12-07T05:57:27.438Z"
+  },
+  {
+    "_id": "255f0b64c0c1720e07e60766",
+    "property": "d06f2a338b79be15cb1b29d8",
+    "user": "seed_extra_20_0",
+    "userName": "Meera Kapoor",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Meera%20Kapoor&backgroundColor=e11d48",
+    "rating": 4,
+    "comment": "Spotless interiors, fast Wi-Fi, and such a peaceful atmosphere. Check-in was effortless!",
+    "createdAt": "2026-12-30T05:57:27.438Z"
+  },
+  {
+    "_id": "cc4bf800428b7d6e7957ded0",
+    "property": "d06f2a338b79be15cb1b29d8",
+    "user": "seed_extra_20_1",
+    "userName": "Arjun Malhotra",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Arjun%20Malhotra&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Great location and very responsive host. Would happily stay here again on my next trip.",
+    "createdAt": "2026-12-26T05:57:27.438Z"
+  },
+  {
+    "_id": "a08171b5608943cdf6ba3b47",
+    "property": "d7c412fc58dc6c6bfd857bed",
+    "user": "seed_extra_21_0",
+    "userName": "Vikram Rao",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Vikram%20Rao&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Great location and very responsive host. Would happily stay here again on my next trip.",
+    "createdAt": "2026-12-29T05:57:27.438Z"
+  },
+  {
+    "_id": "cc2b2033a054251ceae51550",
+    "property": "d7c412fc58dc6c6bfd857bed",
+    "user": "seed_extra_21_1",
+    "userName": "Ananya Verma",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Ananya%20Verma&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Thoughtfully designed space with everything we needed for a relaxing weekend getaway.",
+    "createdAt": "2026-12-25T05:57:27.438Z"
+  },
+  {
+    "_id": "bbbc03473897ec4f4b1ebc56",
+    "property": "d7c412fc58dc6c6bfd857bed",
+    "user": "seed_extra_21_2",
+    "userName": "Kabir Joshi",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Kabir%20Joshi&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Loved the balcony views and quiet neighborhood. Truly felt like a home away from home.",
+    "createdAt": "2026-12-21T05:57:27.438Z"
+  },
+  {
+    "_id": "15f5440e0c60b5346e7a8f4b",
+    "property": "c104d75b15b7d29fa0b7e49b",
+    "user": "seed_extra_22_0",
+    "userName": "Sneha Iyer",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Sneha%20Iyer&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Thoughtfully designed space with everything we needed for a relaxing weekend getaway.",
+    "createdAt": "2026-12-28T05:57:27.438Z"
+  },
+  {
+    "_id": "2af1edfbdfaf37b775dffb26",
+    "property": "c104d75b15b7d29fa0b7e49b",
+    "user": "seed_extra_22_1",
+    "userName": "Rohan Mehta",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Rohan%20Mehta&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Loved the balcony views and quiet neighborhood. Truly felt like a home away from home.",
+    "createdAt": "2026-12-24T05:57:27.438Z"
+  },
+  {
+    "_id": "1eb5794d96a748e939150996",
+    "property": "2c2197981c806a6db49726f6",
+    "user": "seed_extra_23_0",
+    "userName": "Arjun Malhotra",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Arjun%20Malhotra&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Loved the balcony views and quiet neighborhood. Truly felt like a home away from home.",
+    "createdAt": "2026-12-27T05:57:27.438Z"
+  },
+  {
+    "_id": "a1869c8a8807d43b2efe7de9",
+    "property": "2c2197981c806a6db49726f6",
+    "user": "seed_extra_23_1",
+    "userName": "Priya Nair",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Priya%20Nair&backgroundColor=0f766e",
+    "rating": 4,
+    "comment": "Super clean rooms and cozy bedding. Great value for the price!",
+    "createdAt": "2026-12-23T05:57:27.438Z"
+  },
+  {
+    "_id": "e0fbe69f4fee9b71f0c7f6ba",
+    "property": "4c16ab06da5d173d9747ca2e",
+    "user": "seed_extra_24_0",
+    "userName": "Ananya Verma",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Ananya%20Verma&backgroundColor=e11d48",
+    "rating": 4,
+    "comment": "Super clean rooms and cozy bedding. Great value for the price!",
+    "createdAt": "2026-12-26T05:57:27.438Z"
+  },
+  {
+    "_id": "1641476bfda375218a1321ca",
+    "property": "4c16ab06da5d173d9747ca2e",
+    "user": "seed_extra_24_1",
+    "userName": "Kabir Joshi",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Kabir%20Joshi&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Spotless interiors, fast Wi-Fi, and such a peaceful atmosphere. Check-in was effortless!",
+    "createdAt": "2026-12-22T05:57:27.438Z"
+  },
+  {
+    "_id": "38fc96acf49fa4a49c92eb31",
+    "property": "4c16ab06da5d173d9747ca2e",
+    "user": "seed_extra_24_2",
+    "userName": "Sneha Iyer",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Sneha%20Iyer&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Great location and very responsive host. Would happily stay here again on my next trip.",
+    "createdAt": "2026-12-18T05:57:27.438Z"
+  },
+  {
+    "_id": "66e0db2efd617d8d0b837aba",
+    "property": "fc0416419aa0a3dc5516caf3",
+    "user": "seed_extra_25_0",
+    "userName": "Rohan Mehta",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Rohan%20Mehta&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Spotless interiors, fast Wi-Fi, and such a peaceful atmosphere. Check-in was effortless!",
+    "createdAt": "2026-12-25T05:57:27.438Z"
+  },
+  {
+    "_id": "71d5c28d477d8b0932af450d",
+    "property": "fc0416419aa0a3dc5516caf3",
+    "user": "seed_extra_25_1",
+    "userName": "Meera Kapoor",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Meera%20Kapoor&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Great location and very responsive host. Would happily stay here again on my next trip.",
+    "createdAt": "2026-12-21T05:57:27.438Z"
+  },
+  {
+    "_id": "cccad3964711554d4cd19882",
+    "property": "62b8ca8d06fbf74e16fada25",
+    "user": "seed_extra_26_0",
+    "userName": "Priya Nair",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Priya%20Nair&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Great location and very responsive host. Would happily stay here again on my next trip.",
+    "createdAt": "2026-12-24T05:57:27.438Z"
+  },
+  {
+    "_id": "be89a3c5d5ca254a98ce5af8",
+    "property": "62b8ca8d06fbf74e16fada25",
+    "user": "seed_extra_26_1",
+    "userName": "Vikram Rao",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Vikram%20Rao&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Thoughtfully designed space with everything we needed for a relaxing weekend getaway.",
+    "createdAt": "2026-12-20T05:57:27.438Z"
+  },
+  {
+    "_id": "7196f1759e16358fc8fcb205",
+    "property": "a86afc1819f935fc296cb5e6",
+    "user": "seed_extra_27_0",
+    "userName": "Kabir Joshi",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Kabir%20Joshi&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Thoughtfully designed space with everything we needed for a relaxing weekend getaway.",
+    "createdAt": "2026-12-23T05:57:27.438Z"
+  },
+  {
+    "_id": "6a4f7830396878962376c3d8",
+    "property": "a86afc1819f935fc296cb5e6",
+    "user": "seed_extra_27_1",
+    "userName": "Sneha Iyer",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Sneha%20Iyer&backgroundColor=0f766e",
+    "rating": 4,
+    "comment": "Loved the balcony views and quiet neighborhood. Truly felt like a home away from home.",
+    "createdAt": "2026-12-19T05:57:27.438Z"
+  },
+  {
+    "_id": "3513b16e082eeec0feaa8350",
+    "property": "a86afc1819f935fc296cb5e6",
+    "user": "seed_extra_27_2",
+    "userName": "Rohan Mehta",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Rohan%20Mehta&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Super clean rooms and cozy bedding. Great value for the price!",
+    "createdAt": "2026-12-15T05:57:27.438Z"
+  },
+  {
+    "_id": "79a6f6815a45e63175010968",
+    "property": "335bec91ef43757d2be8d9da",
+    "user": "seed_extra_28_0",
+    "userName": "Meera Kapoor",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Meera%20Kapoor&backgroundColor=e11d48",
+    "rating": 4,
+    "comment": "Loved the balcony views and quiet neighborhood. Truly felt like a home away from home.",
+    "createdAt": "2026-12-22T05:57:27.438Z"
+  },
+  {
+    "_id": "f6a78ed93dcd8a460277b02b",
+    "property": "335bec91ef43757d2be8d9da",
+    "user": "seed_extra_28_1",
+    "userName": "Arjun Malhotra",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Arjun%20Malhotra&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Super clean rooms and cozy bedding. Great value for the price!",
+    "createdAt": "2026-12-18T05:57:27.438Z"
+  },
+  {
+    "_id": "afcbbe89825b640f5debbbb2",
+    "property": "79c5ac8920b4ddc8b8135214",
+    "user": "seed_extra_29_0",
+    "userName": "Vikram Rao",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Vikram%20Rao&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Super clean rooms and cozy bedding. Great value for the price!",
+    "createdAt": "2026-12-21T05:57:27.438Z"
+  },
+  {
+    "_id": "fc6518f6ca87d7c086df9ab5",
+    "property": "79c5ac8920b4ddc8b8135214",
+    "user": "seed_extra_29_1",
+    "userName": "Ananya Verma",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Ananya%20Verma&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Spotless interiors, fast Wi-Fi, and such a peaceful atmosphere. Check-in was effortless!",
+    "createdAt": "2026-12-17T05:57:27.438Z"
+  },
+  {
+    "_id": "45417a201ad47bdc500af8cc",
+    "property": "d88c22b9aa894803a61b3a89",
+    "user": "seed_extra_30_0",
+    "userName": "Sneha Iyer",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Sneha%20Iyer&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Spotless interiors, fast Wi-Fi, and such a peaceful atmosphere. Check-in was effortless!",
+    "createdAt": "2026-12-20T05:57:27.438Z"
+  },
+  {
+    "_id": "76acc080942789ee77c52f4d",
+    "property": "d88c22b9aa894803a61b3a89",
+    "user": "seed_extra_30_1",
+    "userName": "Rohan Mehta",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Rohan%20Mehta&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Great location and very responsive host. Would happily stay here again on my next trip.",
+    "createdAt": "2026-12-16T05:57:27.438Z"
+  },
+  {
+    "_id": "2b78c6acb9ff3e48ebece837",
+    "property": "d88c22b9aa894803a61b3a89",
+    "user": "seed_extra_30_2",
+    "userName": "Meera Kapoor",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Meera%20Kapoor&backgroundColor=e11d48",
+    "rating": 4,
+    "comment": "Thoughtfully designed space with everything we needed for a relaxing weekend getaway.",
+    "createdAt": "2026-12-12T05:57:27.438Z"
+  },
+  {
+    "_id": "375d606855211af1937fb36d",
+    "property": "e214dffb721119876e981579",
+    "user": "seed_extra_31_0",
+    "userName": "Arjun Malhotra",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Arjun%20Malhotra&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Great location and very responsive host. Would happily stay here again on my next trip.",
+    "createdAt": "2026-12-19T05:57:27.439Z"
+  },
+  {
+    "_id": "bf7cfa39507d677dee55f024",
+    "property": "e214dffb721119876e981579",
+    "user": "seed_extra_31_1",
+    "userName": "Priya Nair",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Priya%20Nair&backgroundColor=0f766e",
+    "rating": 4,
+    "comment": "Thoughtfully designed space with everything we needed for a relaxing weekend getaway.",
+    "createdAt": "2026-12-15T05:57:27.439Z"
+  },
+  {
+    "_id": "36fddb684a87a135b50fc7b0",
+    "property": "b27c7884b6e6d0816e886100",
+    "user": "seed_extra_32_0",
+    "userName": "Ananya Verma",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Ananya%20Verma&backgroundColor=e11d48",
+    "rating": 4,
+    "comment": "Thoughtfully designed space with everything we needed for a relaxing weekend getaway.",
+    "createdAt": "2026-12-18T05:57:27.439Z"
+  },
+  {
+    "_id": "2ced9045d056e4373eb86ec6",
+    "property": "b27c7884b6e6d0816e886100",
+    "user": "seed_extra_32_1",
+    "userName": "Kabir Joshi",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Kabir%20Joshi&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Loved the balcony views and quiet neighborhood. Truly felt like a home away from home.",
+    "createdAt": "2026-12-14T05:57:27.439Z"
+  },
+  {
+    "_id": "148c6eaf00fd3aa870f05774",
+    "property": "ce13b56a3a7499820366702b",
+    "user": "seed_extra_33_0",
+    "userName": "Rohan Mehta",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Rohan%20Mehta&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Loved the balcony views and quiet neighborhood. Truly felt like a home away from home.",
+    "createdAt": "2026-12-17T05:57:27.439Z"
+  },
+  {
+    "_id": "dfc8ef56f08c246869bb3e34",
+    "property": "ce13b56a3a7499820366702b",
+    "user": "seed_extra_33_1",
+    "userName": "Meera Kapoor",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Meera%20Kapoor&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Super clean rooms and cozy bedding. Great value for the price!",
+    "createdAt": "2026-12-13T05:57:27.439Z"
+  },
+  {
+    "_id": "b00c2de1d978df1e54fe6c94",
+    "property": "ce13b56a3a7499820366702b",
+    "user": "seed_extra_33_2",
+    "userName": "Arjun Malhotra",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Arjun%20Malhotra&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Spotless interiors, fast Wi-Fi, and such a peaceful atmosphere. Check-in was effortless!",
+    "createdAt": "2026-12-09T05:57:27.439Z"
+  },
+  {
+    "_id": "9f5e7ae5ef3ea9b317fd9366",
+    "property": "b65303b43b94a4a159bf0bca",
+    "user": "seed_extra_34_0",
+    "userName": "Priya Nair",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Priya%20Nair&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Super clean rooms and cozy bedding. Great value for the price!",
+    "createdAt": "2026-12-16T05:57:27.439Z"
+  },
+  {
+    "_id": "3d3bdd889080523d8f176332",
+    "property": "b65303b43b94a4a159bf0bca",
+    "user": "seed_extra_34_1",
+    "userName": "Vikram Rao",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Vikram%20Rao&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Spotless interiors, fast Wi-Fi, and such a peaceful atmosphere. Check-in was effortless!",
+    "createdAt": "2026-12-12T05:57:27.439Z"
+  },
+  {
+    "_id": "de0fcff61adc918b7fb90265",
+    "property": "d8fe44476df356e9698e76da",
+    "user": "seed_extra_35_0",
+    "userName": "Kabir Joshi",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Kabir%20Joshi&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Spotless interiors, fast Wi-Fi, and such a peaceful atmosphere. Check-in was effortless!",
+    "createdAt": "2026-12-15T05:57:27.439Z"
+  },
+  {
+    "_id": "3b2e02724e168cf8245d348a",
+    "property": "d8fe44476df356e9698e76da",
+    "user": "seed_extra_35_1",
+    "userName": "Sneha Iyer",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Sneha%20Iyer&backgroundColor=0f766e",
+    "rating": 4,
+    "comment": "Great location and very responsive host. Would happily stay here again on my next trip.",
+    "createdAt": "2026-12-11T05:57:27.439Z"
+  },
+  {
+    "_id": "b2672c5c1fc6ea9281f0f1ad",
+    "property": "5f656a16e04be259cfa18f91",
+    "user": "seed_extra_36_0",
+    "userName": "Meera Kapoor",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Meera%20Kapoor&backgroundColor=e11d48",
+    "rating": 4,
+    "comment": "Great location and very responsive host. Would happily stay here again on my next trip.",
+    "createdAt": "2026-12-14T05:57:27.439Z"
+  },
+  {
+    "_id": "03f94a87229cf8151c4a2486",
+    "property": "5f656a16e04be259cfa18f91",
+    "user": "seed_extra_36_1",
+    "userName": "Arjun Malhotra",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Arjun%20Malhotra&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Thoughtfully designed space with everything we needed for a relaxing weekend getaway.",
+    "createdAt": "2026-12-10T05:57:27.439Z"
+  },
+  {
+    "_id": "5eef29f58798a74df864fa76",
+    "property": "5f656a16e04be259cfa18f91",
+    "user": "seed_extra_36_2",
+    "userName": "Priya Nair",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Priya%20Nair&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Loved the balcony views and quiet neighborhood. Truly felt like a home away from home.",
+    "createdAt": "2026-12-06T05:57:27.439Z"
+  },
+  {
+    "_id": "b0e2d4198cf6cbe477e1f0af",
+    "property": "963dd23b7425280954422c7e",
+    "user": "seed_extra_37_0",
+    "userName": "Vikram Rao",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Vikram%20Rao&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Thoughtfully designed space with everything we needed for a relaxing weekend getaway.",
+    "createdAt": "2026-12-13T05:57:27.439Z"
+  },
+  {
+    "_id": "fa7010314c264948a923bed3",
+    "property": "963dd23b7425280954422c7e",
+    "user": "seed_extra_37_1",
+    "userName": "Ananya Verma",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Ananya%20Verma&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Loved the balcony views and quiet neighborhood. Truly felt like a home away from home.",
+    "createdAt": "2026-12-09T05:57:27.439Z"
+  },
+  {
+    "_id": "a626709119f2da6a5d3bb7c9",
+    "property": "cca29a569e9fddda362f55ac",
+    "user": "seed_extra_38_0",
+    "userName": "Sneha Iyer",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Sneha%20Iyer&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Loved the balcony views and quiet neighborhood. Truly felt like a home away from home.",
+    "createdAt": "2026-12-12T05:57:27.439Z"
+  },
+  {
+    "_id": "83036f7337d0a0db130905f6",
+    "property": "cca29a569e9fddda362f55ac",
+    "user": "seed_extra_38_1",
+    "userName": "Rohan Mehta",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Rohan%20Mehta&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Super clean rooms and cozy bedding. Great value for the price!",
+    "createdAt": "2026-12-08T05:57:27.439Z"
+  },
+  {
+    "_id": "9dfd42ebbf057313f9abb385",
+    "property": "e845f9c22cdf15ca99ffdedf",
+    "user": "seed_extra_39_0",
+    "userName": "Arjun Malhotra",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Arjun%20Malhotra&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Super clean rooms and cozy bedding. Great value for the price!",
+    "createdAt": "2026-12-11T05:57:27.439Z"
+  },
+  {
+    "_id": "0f806faebb3298744329476a",
+    "property": "e845f9c22cdf15ca99ffdedf",
+    "user": "seed_extra_39_1",
+    "userName": "Priya Nair",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Priya%20Nair&backgroundColor=0f766e",
+    "rating": 4,
+    "comment": "Spotless interiors, fast Wi-Fi, and such a peaceful atmosphere. Check-in was effortless!",
+    "createdAt": "2026-12-07T05:57:27.439Z"
+  },
+  {
+    "_id": "e111067a18fb0c3f47d477c6",
+    "property": "e845f9c22cdf15ca99ffdedf",
+    "user": "seed_extra_39_2",
+    "userName": "Vikram Rao",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Vikram%20Rao&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Great location and very responsive host. Would happily stay here again on my next trip.",
+    "createdAt": "2026-12-03T05:57:27.439Z"
+  },
+  {
+    "_id": "c743d3b75c1cc7af578053dc",
+    "property": "a631d5ef28d2d333de2da7fe",
+    "user": "seed_extra_40_0",
+    "userName": "Ananya Verma",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Ananya%20Verma&backgroundColor=e11d48",
+    "rating": 4,
+    "comment": "Spotless interiors, fast Wi-Fi, and such a peaceful atmosphere. Check-in was effortless!",
+    "createdAt": "2026-12-30T05:57:27.439Z"
+  },
+  {
+    "_id": "92bf397ae68f64185a6c7e24",
+    "property": "a631d5ef28d2d333de2da7fe",
+    "user": "seed_extra_40_1",
+    "userName": "Kabir Joshi",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Kabir%20Joshi&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Great location and very responsive host. Would happily stay here again on my next trip.",
+    "createdAt": "2026-12-26T05:57:27.439Z"
+  },
+  {
+    "_id": "ec6ebbd1479b12693fb04a93",
+    "property": "6768cfc40d0cc532d55d41d8",
+    "user": "seed_extra_41_0",
+    "userName": "Rohan Mehta",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Rohan%20Mehta&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Great location and very responsive host. Would happily stay here again on my next trip.",
+    "createdAt": "2026-12-29T05:57:27.439Z"
+  },
+  {
+    "_id": "b8e03903f5a274e0d6fd28a7",
+    "property": "6768cfc40d0cc532d55d41d8",
+    "user": "seed_extra_41_1",
+    "userName": "Meera Kapoor",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Meera%20Kapoor&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Thoughtfully designed space with everything we needed for a relaxing weekend getaway.",
+    "createdAt": "2026-12-25T05:57:27.439Z"
+  },
+  {
+    "_id": "8d252bb857ee9c4ebf4e990d",
+    "property": "e988fde560cfd8315bd1079d",
+    "user": "seed_extra_42_0",
+    "userName": "Priya Nair",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Priya%20Nair&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Thoughtfully designed space with everything we needed for a relaxing weekend getaway.",
+    "createdAt": "2026-12-28T05:57:27.439Z"
+  },
+  {
+    "_id": "a88df71dc8f7f76cbf11e2ba",
+    "property": "e988fde560cfd8315bd1079d",
+    "user": "seed_extra_42_1",
+    "userName": "Vikram Rao",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Vikram%20Rao&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Loved the balcony views and quiet neighborhood. Truly felt like a home away from home.",
+    "createdAt": "2026-12-24T05:57:27.439Z"
+  },
+  {
+    "_id": "24b9cee2204efce9cab25485",
+    "property": "e988fde560cfd8315bd1079d",
+    "user": "seed_extra_42_2",
+    "userName": "Ananya Verma",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Ananya%20Verma&backgroundColor=e11d48",
+    "rating": 4,
+    "comment": "Super clean rooms and cozy bedding. Great value for the price!",
+    "createdAt": "2026-12-20T05:57:27.439Z"
+  },
+  {
+    "_id": "0cc30a68b63843a68358162f",
+    "property": "7bff18b5ccebf4dc1e3ea5d2",
+    "user": "seed_extra_43_0",
+    "userName": "Kabir Joshi",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Kabir%20Joshi&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Loved the balcony views and quiet neighborhood. Truly felt like a home away from home.",
+    "createdAt": "2026-12-27T05:57:27.439Z"
+  },
+  {
+    "_id": "300865a53186bdcfad3e8bbc",
+    "property": "7bff18b5ccebf4dc1e3ea5d2",
+    "user": "seed_extra_43_1",
+    "userName": "Sneha Iyer",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Sneha%20Iyer&backgroundColor=0f766e",
+    "rating": 4,
+    "comment": "Super clean rooms and cozy bedding. Great value for the price!",
+    "createdAt": "2026-12-23T05:57:27.439Z"
+  },
+  {
+    "_id": "30278423e5e6188430663bb0",
+    "property": "75e39af244ec700e55332d02",
+    "user": "seed_extra_44_0",
+    "userName": "Meera Kapoor",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Meera%20Kapoor&backgroundColor=e11d48",
+    "rating": 4,
+    "comment": "Super clean rooms and cozy bedding. Great value for the price!",
+    "createdAt": "2026-12-26T05:57:27.439Z"
+  },
+  {
+    "_id": "6eabe98db43275ba50cde2db",
+    "property": "75e39af244ec700e55332d02",
+    "user": "seed_extra_44_1",
+    "userName": "Arjun Malhotra",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Arjun%20Malhotra&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Spotless interiors, fast Wi-Fi, and such a peaceful atmosphere. Check-in was effortless!",
+    "createdAt": "2026-12-22T05:57:27.439Z"
+  },
+  {
+    "_id": "20cfa656487ca851bce21a2d",
+    "property": "cc40c907701e2b5f85052499",
+    "user": "seed_extra_45_0",
+    "userName": "Vikram Rao",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Vikram%20Rao&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Spotless interiors, fast Wi-Fi, and such a peaceful atmosphere. Check-in was effortless!",
+    "createdAt": "2026-12-25T05:57:27.439Z"
+  },
+  {
+    "_id": "0224fff240a5f48fd980e64f",
+    "property": "cc40c907701e2b5f85052499",
+    "user": "seed_extra_45_1",
+    "userName": "Ananya Verma",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Ananya%20Verma&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Great location and very responsive host. Would happily stay here again on my next trip.",
+    "createdAt": "2026-12-21T05:57:27.439Z"
+  },
+  {
+    "_id": "1317943996245d6b82a17e08",
+    "property": "cc40c907701e2b5f85052499",
+    "user": "seed_extra_45_2",
+    "userName": "Kabir Joshi",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Kabir%20Joshi&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Thoughtfully designed space with everything we needed for a relaxing weekend getaway.",
+    "createdAt": "2026-12-17T05:57:27.439Z"
+  },
+  {
+    "_id": "75f1d1e7db419cd3ad9955ec",
+    "property": "25eabac777d5cb61b6249009",
+    "user": "seed_extra_46_0",
+    "userName": "Sneha Iyer",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Sneha%20Iyer&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Great location and very responsive host. Would happily stay here again on my next trip.",
+    "createdAt": "2026-12-24T05:57:27.439Z"
+  },
+  {
+    "_id": "b70d59bc1c993ec7034dfda8",
+    "property": "25eabac777d5cb61b6249009",
+    "user": "seed_extra_46_1",
+    "userName": "Rohan Mehta",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Rohan%20Mehta&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Thoughtfully designed space with everything we needed for a relaxing weekend getaway.",
+    "createdAt": "2026-12-20T05:57:27.439Z"
+  },
+  {
+    "_id": "28ca24d7039965b114950246",
+    "property": "3a6caaa4e41b8e76feb7836e",
+    "user": "seed_extra_47_0",
+    "userName": "Arjun Malhotra",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Arjun%20Malhotra&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Thoughtfully designed space with everything we needed for a relaxing weekend getaway.",
+    "createdAt": "2026-12-23T05:57:27.439Z"
+  },
+  {
+    "_id": "6d643664cf53fcaf620264a7",
+    "property": "3a6caaa4e41b8e76feb7836e",
+    "user": "seed_extra_47_1",
+    "userName": "Priya Nair",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Priya%20Nair&backgroundColor=0f766e",
+    "rating": 4,
+    "comment": "Loved the balcony views and quiet neighborhood. Truly felt like a home away from home.",
+    "createdAt": "2026-12-19T05:57:27.439Z"
+  },
+  {
+    "_id": "74085a3f3eb0db1da3c9c34a",
+    "property": "4d3b17d2d10c06e29fc445b8",
+    "user": "seed_extra_48_0",
+    "userName": "Ananya Verma",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Ananya%20Verma&backgroundColor=e11d48",
+    "rating": 4,
+    "comment": "Loved the balcony views and quiet neighborhood. Truly felt like a home away from home.",
+    "createdAt": "2026-12-22T05:57:27.439Z"
+  },
+  {
+    "_id": "cc005e84be2798a2ff63fd11",
+    "property": "4d3b17d2d10c06e29fc445b8",
+    "user": "seed_extra_48_1",
+    "userName": "Kabir Joshi",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Kabir%20Joshi&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Super clean rooms and cozy bedding. Great value for the price!",
+    "createdAt": "2026-12-18T05:57:27.439Z"
+  },
+  {
+    "_id": "bc4a80546af9a154564df00c",
+    "property": "4d3b17d2d10c06e29fc445b8",
+    "user": "seed_extra_48_2",
+    "userName": "Sneha Iyer",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Sneha%20Iyer&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Spotless interiors, fast Wi-Fi, and such a peaceful atmosphere. Check-in was effortless!",
+    "createdAt": "2026-12-14T05:57:27.439Z"
+  },
+  {
+    "_id": "1ddae98cb752e1bb4e06fbae",
+    "property": "4201fd062ecb9549395631ad",
+    "user": "seed_extra_49_0",
+    "userName": "Rohan Mehta",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Rohan%20Mehta&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Super clean rooms and cozy bedding. Great value for the price!",
+    "createdAt": "2026-12-21T05:57:27.439Z"
+  },
+  {
+    "_id": "b017a42754e8c4654fe3b75b",
+    "property": "4201fd062ecb9549395631ad",
+    "user": "seed_extra_49_1",
+    "userName": "Meera Kapoor",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Meera%20Kapoor&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Spotless interiors, fast Wi-Fi, and such a peaceful atmosphere. Check-in was effortless!",
+    "createdAt": "2026-12-17T05:57:27.439Z"
+  },
+  {
+    "_id": "bc7cb8829402c81b4f7a3782",
+    "property": "47d0a12bba6a66db80e1a40d",
+    "user": "seed_extra_50_0",
+    "userName": "Priya Nair",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Priya%20Nair&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Spotless interiors, fast Wi-Fi, and such a peaceful atmosphere. Check-in was effortless!",
+    "createdAt": "2026-12-20T05:57:27.439Z"
+  },
+  {
+    "_id": "ab35dfd614002eb2b33044ee",
+    "property": "47d0a12bba6a66db80e1a40d",
+    "user": "seed_extra_50_1",
+    "userName": "Vikram Rao",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Vikram%20Rao&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Great location and very responsive host. Would happily stay here again on my next trip.",
+    "createdAt": "2026-12-16T05:57:27.439Z"
+  },
+  {
+    "_id": "665e1e39f6af35822aad0c86",
+    "property": "49fe3c99f6d1cbaffa1b1f14",
+    "user": "seed_extra_51_0",
+    "userName": "Kabir Joshi",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Kabir%20Joshi&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Great location and very responsive host. Would happily stay here again on my next trip.",
+    "createdAt": "2026-12-19T05:57:27.440Z"
+  },
+  {
+    "_id": "1db65be17def9772845132ba",
+    "property": "49fe3c99f6d1cbaffa1b1f14",
+    "user": "seed_extra_51_1",
+    "userName": "Sneha Iyer",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Sneha%20Iyer&backgroundColor=0f766e",
+    "rating": 4,
+    "comment": "Thoughtfully designed space with everything we needed for a relaxing weekend getaway.",
+    "createdAt": "2026-12-15T05:57:27.440Z"
+  },
+  {
+    "_id": "d8efc87f622f999001390234",
+    "property": "49fe3c99f6d1cbaffa1b1f14",
+    "user": "seed_extra_51_2",
+    "userName": "Rohan Mehta",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Rohan%20Mehta&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Loved the balcony views and quiet neighborhood. Truly felt like a home away from home.",
+    "createdAt": "2026-12-11T05:57:27.440Z"
+  },
+  {
+    "_id": "d548fc9e051b3c7eb317bb62",
+    "property": "c74a072a65c828b5d96ce7c6",
+    "user": "seed_extra_52_0",
+    "userName": "Meera Kapoor",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Meera%20Kapoor&backgroundColor=e11d48",
+    "rating": 4,
+    "comment": "Thoughtfully designed space with everything we needed for a relaxing weekend getaway.",
+    "createdAt": "2026-12-18T05:57:27.440Z"
+  },
+  {
+    "_id": "c448322122050742a37c8914",
+    "property": "c74a072a65c828b5d96ce7c6",
+    "user": "seed_extra_52_1",
+    "userName": "Arjun Malhotra",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Arjun%20Malhotra&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Loved the balcony views and quiet neighborhood. Truly felt like a home away from home.",
+    "createdAt": "2026-12-14T05:57:27.440Z"
+  },
+  {
+    "_id": "bc86ebe2f7d13dbf111701b1",
+    "property": "18b75b129869ecc86f08aabf",
+    "user": "seed_extra_53_0",
+    "userName": "Vikram Rao",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Vikram%20Rao&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Loved the balcony views and quiet neighborhood. Truly felt like a home away from home.",
+    "createdAt": "2026-12-17T05:57:27.440Z"
+  },
+  {
+    "_id": "2a52982b2ffbd506c1fd976e",
+    "property": "18b75b129869ecc86f08aabf",
+    "user": "seed_extra_53_1",
+    "userName": "Ananya Verma",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Ananya%20Verma&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Super clean rooms and cozy bedding. Great value for the price!",
+    "createdAt": "2026-12-13T05:57:27.440Z"
+  },
+  {
+    "_id": "b3a45d797021801a27a21392",
+    "property": "7dd4f5afbcf8e0282713ebac",
+    "user": "seed_extra_54_0",
+    "userName": "Sneha Iyer",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Sneha%20Iyer&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Super clean rooms and cozy bedding. Great value for the price!",
+    "createdAt": "2026-12-16T05:57:27.440Z"
+  },
+  {
+    "_id": "1cfff3798cd947a280e36167",
+    "property": "7dd4f5afbcf8e0282713ebac",
+    "user": "seed_extra_54_1",
+    "userName": "Rohan Mehta",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Rohan%20Mehta&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Spotless interiors, fast Wi-Fi, and such a peaceful atmosphere. Check-in was effortless!",
+    "createdAt": "2026-12-12T05:57:27.440Z"
+  },
+  {
+    "_id": "37ef0ebd262c5ed30a798a48",
+    "property": "7dd4f5afbcf8e0282713ebac",
+    "user": "seed_extra_54_2",
+    "userName": "Meera Kapoor",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Meera%20Kapoor&backgroundColor=e11d48",
+    "rating": 4,
+    "comment": "Great location and very responsive host. Would happily stay here again on my next trip.",
+    "createdAt": "2026-12-08T05:57:27.440Z"
+  },
+  {
+    "_id": "a11aee77029dbc198a5843a7",
+    "property": "ba69d72dece2f7a0cae7c038",
+    "user": "seed_extra_55_0",
+    "userName": "Arjun Malhotra",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Arjun%20Malhotra&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Spotless interiors, fast Wi-Fi, and such a peaceful atmosphere. Check-in was effortless!",
+    "createdAt": "2026-12-15T05:57:27.440Z"
+  },
+  {
+    "_id": "4fc19d08a3957b3484074721",
+    "property": "ba69d72dece2f7a0cae7c038",
+    "user": "seed_extra_55_1",
+    "userName": "Priya Nair",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Priya%20Nair&backgroundColor=0f766e",
+    "rating": 4,
+    "comment": "Great location and very responsive host. Would happily stay here again on my next trip.",
+    "createdAt": "2026-12-11T05:57:27.440Z"
+  },
+  {
+    "_id": "9b570fcd8a1be318953ce82f",
+    "property": "f01bdd1a9ec4b83251bccb2a",
+    "user": "seed_extra_56_0",
+    "userName": "Ananya Verma",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Ananya%20Verma&backgroundColor=e11d48",
+    "rating": 4,
+    "comment": "Great location and very responsive host. Would happily stay here again on my next trip.",
+    "createdAt": "2026-12-14T05:57:27.440Z"
+  },
+  {
+    "_id": "94ea5dc693aee512e14d850c",
+    "property": "f01bdd1a9ec4b83251bccb2a",
+    "user": "seed_extra_56_1",
+    "userName": "Kabir Joshi",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Kabir%20Joshi&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Thoughtfully designed space with everything we needed for a relaxing weekend getaway.",
+    "createdAt": "2026-12-10T05:57:27.440Z"
+  },
+  {
+    "_id": "276a9e2c39d3d192690f3608",
+    "property": "93870515dda8dedfdb4e52bc",
+    "user": "seed_extra_57_0",
+    "userName": "Rohan Mehta",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Rohan%20Mehta&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Thoughtfully designed space with everything we needed for a relaxing weekend getaway.",
+    "createdAt": "2026-12-13T05:57:27.440Z"
+  },
+  {
+    "_id": "bc0e7a3a3c417c735a1c5333",
+    "property": "93870515dda8dedfdb4e52bc",
+    "user": "seed_extra_57_1",
+    "userName": "Meera Kapoor",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Meera%20Kapoor&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Loved the balcony views and quiet neighborhood. Truly felt like a home away from home.",
+    "createdAt": "2026-12-09T05:57:27.440Z"
+  },
+  {
+    "_id": "26bb629019204a784f1063ff",
+    "property": "93870515dda8dedfdb4e52bc",
+    "user": "seed_extra_57_2",
+    "userName": "Arjun Malhotra",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Arjun%20Malhotra&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Super clean rooms and cozy bedding. Great value for the price!",
+    "createdAt": "2026-12-05T05:57:27.440Z"
+  },
+  {
+    "_id": "2cf64f286f49162aa75c7433",
+    "property": "de8406b19463e475c01078d1",
+    "user": "seed_extra_58_0",
+    "userName": "Priya Nair",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Priya%20Nair&backgroundColor=e11d48",
+    "rating": 5,
+    "comment": "Loved the balcony views and quiet neighborhood. Truly felt like a home away from home.",
+    "createdAt": "2026-12-12T05:57:27.440Z"
+  },
+  {
+    "_id": "dc2b51acd4f81bcb6c1f42bd",
+    "property": "de8406b19463e475c01078d1",
+    "user": "seed_extra_58_1",
+    "userName": "Vikram Rao",
+    "userAvatar": "https://api.dicebear.com/9.x/initials/svg?seed=Vikram%20Rao&backgroundColor=0f766e",
+    "rating": 5,
+    "comment": "Super clean rooms and cozy bedding. Great value for the price!",
+    "createdAt": "2026-12-08T05:57:27.440Z"
+  }
+]

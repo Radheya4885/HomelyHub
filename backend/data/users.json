@@ -1,0 +1,16 @@
+[
+  {
+    "_id": "660000000000000000000001",
+    "id": "660000000000000000000001",
+    "name": "Demo Host",
+    "email": "demo@homelyhub.com",
+    "phoneNumber": "9876543210",
+    "password": "$2a$10$ZuTRcZAu5REG4g4RCgVtRu8/marpt2RPU3rDWipbhBrqYgzAlUjPW",
+    "avatar": {
+      "url": "https://api.dicebear.com/9.x/initials/svg?seed=Demo%20Host&backgroundColor=e11d48"
+    },
+    "role": "user",
+    "createdAt": "2027-01-01T04:07:30.458Z",
+    "wishlist": []
+  }
+]
