@@ -140,8 +140,22 @@ const createProperty = async (req, res) => {
       checkOutTime,
       maximumGuest,
       price,
-      images,
+      images = [],
     } = req.body;
+
+    if (!String(propertyName || "").trim()) {
+      return res.status(400).json({
+        status: "fail",
+        message: "Please provide a property title.",
+      });
+    }
+    if (!Number(price) || Number(price) <= 0) {
+      return res.status(400).json({
+        status: "fail",
+        message: "Please provide a valid nightly price greater than ₹0.",
+      });
+    }
+
     // an empty list, we will fill it as each photo goes up
     const uploadedImages = [];
 
@@ -149,7 +163,8 @@ const createProperty = async (req, res) => {
     // ImageKit, which stores the file and hands back a url and
     // an id. The photo itself never enters our database.
     // await inside the loop = wait for this photo, then next.
-    for (const image of images) {
+    for (const image of Array.isArray(images) ? images : []) {
+      if (!image?.url) continue;
       const result = await imagekit.upload({
         file: image.url,
         fileName: `property_${Date.now()}.jpg`,

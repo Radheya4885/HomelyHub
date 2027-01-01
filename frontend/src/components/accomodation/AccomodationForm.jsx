@@ -51,13 +51,30 @@ const AccomodationForm = () => {
   state: "",
   pincode: "",
 },
-      checkIn: undefined,
-      checkOut: undefined,
-      maximumGuest: 0,
+      checkIn: "14:00",
+      checkOut: "11:00",
+      maximumGuest: 2,
       price: "",
     },
 onSubmit: async ({ value }) => {
   try {
+    if (!String(value.name || "").trim()) {
+      toast.error("Please enter a property title.");
+      return;
+    }
+    if (!Number(value.price) || Number(value.price) <= 0) {
+      toast.error("Please enter a valid price per night.");
+      return;
+    }
+    if (!Number(value.maximumGuest) || Number(value.maximumGuest) < 1) {
+      toast.error("Maximum guests must be at least 1.");
+      return;
+    }
+    if (!value.propertyType || !value.roomType) {
+      toast.error("Please select both property type and room type.");
+      return;
+    }
+
     const payload = {
       propertyName: value.name,
       description: value.description,
