@@ -1,6 +1,7 @@
 import { Review } from "../Models/reviewModel.js";
 import { Property } from "../Models/propertyModel.js";
 import { Booking } from "../Models/bookingModel.js";
+import { invalidateResponseCache } from "../utils/responseCache.js";
 
 const buildSummary = (reviews) => {
   const count = reviews.length;
@@ -94,6 +95,8 @@ export const createReview = async (req, res) => {
       comment: cleanComment,
     });
 
+    invalidateResponseCache("listings:");
+    invalidateResponseCache("host:");
     res.status(201).json({
       status: "success",
       data: review,
@@ -148,6 +151,8 @@ export const updateReview = async (req, res) => {
     }
 
     const updated = await Review.updateById(req.params.reviewId, updates);
+    invalidateResponseCache("listings:");
+    invalidateResponseCache("host:");
     res.status(200).json({
       status: "success",
       data: updated,
@@ -179,6 +184,8 @@ export const deleteReview = async (req, res) => {
     }
 
     await Review.deleteById(req.params.reviewId);
+    invalidateResponseCache("listings:");
+    invalidateResponseCache("host:");
     res.status(200).json({
       status: "success",
       message: "Review deleted.",

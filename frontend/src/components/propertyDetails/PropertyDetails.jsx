@@ -1,10 +1,12 @@
 import React, { useEffect, useState, useCallback } from "react";
+import { createPortal } from "react-dom";
 import { useDispatch, useSelector } from "react-redux";
 import { useParams, Link } from "react-router-dom";
 import { Star } from "lucide-react";
 import { getPropertyDetails } from "../../store/PropertyDetails/propertyDetails-action";
 import DetailsSkeleton from "./DetailsSkeleton";
 import PaymentForm from "./PaymentForm";
+import PropertyMap from "./PropertyMap";
 import ReviewsSection from "./ReviewsSection";
 
 const PropertyDetails = () => {
@@ -25,6 +27,8 @@ const PropertyDetails = () => {
   }, []);
 
   useEffect(() => {
+    setReviewSummary({ count: 0, averageRating: 0, loaded: false });
+    setShowAllPhotos(false);
     dispatch(getPropertyDetails(id));
   }, [dispatch, id]);
 
@@ -61,7 +65,7 @@ const PropertyDetails = () => {
   } = propertyDetails;
 
   if (showAllPhotos) {
-    return (
+    return createPortal(
       <div className="hh-photo-modal">
         <div className="hh-photo-modal-head">
           <h2>{propertyName}</h2>
@@ -79,7 +83,8 @@ const PropertyDetails = () => {
             <img key={idx} src={img.url} alt={`${propertyName} ${idx + 1}`} />
           ))}
         </div>
-      </div>
+      </div>,
+      document.body
     );
   }
 
@@ -196,6 +201,8 @@ const PropertyDetails = () => {
           />
         </aside>
       </div>
+
+      <PropertyMap propertyName={propertyName} address={address} />
 
       <ReviewsSection propertyId={id} onSummaryChange={handleSummaryChange} />
     </main>

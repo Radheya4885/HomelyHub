@@ -1,1 +1,51 @@
-[]
+[
+  {
+    "_id": "a099514f7fcab8c081f0474a",
+    "property": "479f5a9bbd648f932dee7b41",
+    "user": "660000000000000000000001",
+    "price": 4200,
+    "fromDate": "2027-01-02",
+    "toDate": "2027-01-03",
+    "guests": 1,
+    "numberOfnights": 1,
+    "orderId": "order_26d938c8edbc",
+    "paymentMethod": "LinkPe UPI",
+    "utrNumber": "",
+    "upiId": "homelyhub@upi",
+    "paymentStatus": "pending_verification",
+    "paid": true,
+    "propertySnapshot": {
+      "propertyName": "Himalayan Cedar Cabin",
+      "address": {
+        "area": "Old Manali",
+        "city": "Manali",
+        "state": "Himachal Pradesh",
+        "pincode": 175131
+      },
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=1200&q=80",
+          "public_id": "seed_2_1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1542718610-a1d656d1884c?auto=format&fit=crop&w=1200&q=80",
+          "public_id": "seed_2_2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1200&q=80",
+          "public_id": "seed_2_3"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=1200&q=80",
+          "public_id": "seed_2_4"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+          "public_id": "seed_2_5"
+        }
+      ],
+      "price": 4200
+    },
+    "createdAt": "2027-01-01T13:48:02.645Z"
+  }
+]

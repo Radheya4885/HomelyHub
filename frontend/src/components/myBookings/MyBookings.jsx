@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 import ProgressSteps from "../ProgressSteps";
 import LoadingSpinner from "../LoadingSpinner";
 import { fetchUserBookings } from "../../store/Booking/booking-action";
+import { formatDMY } from "../../utils/formatDate";
 
 const MyBookings = () => {
   const dispatch = useDispatch();
@@ -75,7 +76,7 @@ const MyBookings = () => {
                       <span className="material-symbols-outlined">
                         calendar_month
                       </span>
-                      {booking.fromDate} → {booking.toDate}
+                      {formatDMY(booking.fromDate)} → {formatDMY(booking.toDate)}
                     </span>
                     <span>
                       <span className="material-symbols-outlined">nights_stay</span>

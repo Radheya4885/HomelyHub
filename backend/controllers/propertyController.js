@@ -6,12 +6,29 @@ import { Property } from "../Models/propertyModel.js";
 import { Review } from "../Models/reviewModel.js";
 import { APIFeatures } from "../utils/APIFeatures.js";
 import imagekit from "../utils/ImagekitIO.js";
+import {
+  getCachedEntry,
+  invalidateResponseCache,
+  sendCachedJson,
+  setCachedEntry,
+} from "../utils/responseCache.js";
 
 
 // get all properties
 
 const getProperties = async(req,res)=>{
     try{
+      const cacheKey = `listings:${req.originalUrl}`;
+      const cached = getCachedEntry(cacheKey);
+      if (cached) {
+        return sendCachedJson(
+          req,
+          res,
+          cached,
+          "public, max-age=15, stale-while-revalidate=60"
+        );
+      }
+
       const countFeatures = new APIFeatures(Property.find(), req.query)
         .filter()
         .search();
@@ -27,8 +44,10 @@ const getProperties = async(req,res)=>{
       .search()
       .paginate();
 
-      const docs = await features.query;
-      const ratingMap = await Review.getSummaryMap();
+      const [docs, ratingMap] = await Promise.all([
+        features.query,
+        Review.getSummaryMap(),
+      ]);
 
       const data = docs.map((item) => {
         const plain = typeof item.toObject === "function" ? item.toObject() : { ...item };
@@ -36,7 +55,7 @@ const getProperties = async(req,res)=>{
         return { ...plain, ...summary };
       });
 
-      res.status(200).json({
+      const payload = {
         status:"success",
         no_of_responses: data.length,
         totalCount,
@@ -44,7 +63,15 @@ const getProperties = async(req,res)=>{
         limit,
         totalPages,
         data
-      })
+      };
+
+      const entry = setCachedEntry(cacheKey, payload);
+      return sendCachedJson(
+        req,
+        res,
+        entry,
+        "public, max-age=15, stale-while-revalidate=60"
+      );
     }catch(error){
         console.error("Error searching properties: ", error)
             res.status(500).json({error:"Internal server Error"})
@@ -58,12 +85,30 @@ const getProperties = async(req,res)=>{
 
 const getProperty = async(req,res)=>{
     try{
-       const property = await Property.findById(req.params.id);
+       const cacheKey = `detail:${req.params.id}`;
+       const cached = getCachedEntry(cacheKey);
+       if (cached) {
+         return sendCachedJson(
+           req,
+           res,
+           cached,
+           "public, max-age=15, stale-while-revalidate=60"
+         );
+       }
 
-       res.status(200).json({
+       const property = await Property.findById(req.params.id);
+       const payload = {
         status:"success",
         data: property,
-       })
+       };
+
+       const entry = setCachedEntry(cacheKey, payload);
+       return sendCachedJson(
+         req,
+         res,
+         entry,
+         "public, max-age=15, stale-while-revalidate=60"
+       );
 
     }catch(error){
       res.status(404).json({
@@ -134,6 +179,8 @@ const createProperty = async (req, res) => {
       userId: req.user.id,
     });
 
+    invalidateResponseCache("listings:");
+    invalidateResponseCache("host:");
     res.status(200).json({ status: "success", data: { data: property } });
   } catch (error) {
     console.error("Error searching properties", error);
@@ -221,6 +268,9 @@ const updateProperty = async (req, res) => {
     }
 
     const updated = await Property.updateById(req.params.id, updates);
+    invalidateResponseCache("listings:");
+    invalidateResponseCache(`detail:${req.params.id}`);
+    invalidateResponseCache("host:");
     res.status(200).json({ status: "success", data: updated });
   } catch (error) {
     res.status(400).json({ status: "fail", message: error.message });
@@ -243,6 +293,9 @@ const deleteProperty = async (req, res) => {
     }
 
     await Property.deleteById(req.params.id);
+    invalidateResponseCache("listings:");
+    invalidateResponseCache(`detail:${req.params.id}`);
+    invalidateResponseCache("host:");
     res.status(200).json({ status: "success", message: "Property deleted" });
   } catch (error) {
     res.status(400).json({ status: "fail", message: error.message });

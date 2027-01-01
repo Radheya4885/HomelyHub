@@ -24,6 +24,11 @@ const bookingSchema = new mongoose.Schema(
     utrNumber: { type: String, default: "" },
     upiId: { type: String, default: "" },
     paymentStatus: { type: String, default: "pending_verification" },
+    checkinStatus: {
+      type: String,
+      enum: ["expected", "checked_in", "checked_out"],
+      default: "expected",
+    },
     paid: { type: Boolean, default: true },
     propertySnapshot: {
       propertyName: String,
@@ -175,6 +180,26 @@ export const Booking = {
       ...items[idx],
       paymentStatus,
       paid: paymentStatus !== "rejected",
+      updatedAt: new Date().toISOString(),
+    };
+    saveLocalBookings(items);
+    return items[idx];
+  },
+
+  async updateCheckinStatus(bookingId, checkinStatus) {
+    if (isUsingMongo()) {
+      return MongooseBooking.findByIdAndUpdate(
+        bookingId,
+        { checkinStatus },
+        { new: true }
+      );
+    }
+    const items = getLocalBookings();
+    const idx = items.findIndex((b) => String(b._id) === String(bookingId));
+    if (idx === -1) return null;
+    items[idx] = {
+      ...items[idx],
+      checkinStatus,
       updatedAt: new Date().toISOString(),
     };
     saveLocalBookings(items);

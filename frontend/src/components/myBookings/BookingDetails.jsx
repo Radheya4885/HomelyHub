@@ -16,6 +16,7 @@ import {
   cancelBooking,
   fetchBookingDetails,
 } from "../../store/Booking/booking-action";
+import { formatDMY } from "../../utils/formatDate";
 
 const BookingDetails = () => {
   const { bookingId } = useParams();
@@ -137,7 +138,8 @@ const BookingDetails = () => {
               <div>
                 <span>Dates</span>
                 <strong>
-                  {bookingDetails.fromDate} → {bookingDetails.toDate}
+                  {formatDMY(bookingDetails.fromDate)} →{" "}
+                  {formatDMY(bookingDetails.toDate)}
                 </strong>
               </div>
             </div>

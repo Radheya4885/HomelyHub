@@ -94,7 +94,12 @@ const getSeedReviews = () => {
 };
 
 const getLocalReviews = () => readCollection("reviews", getSeedReviews);
-const saveLocalReviews = (items) => writeCollection("reviews", items);
+const saveLocalReviews = (items) => {
+  cachedSummaryMap = null;
+  writeCollection("reviews", items);
+};
+
+let cachedSummaryMap = null;
 
 export const Review = {
   async findByProperty(propertyId) {
@@ -168,6 +173,9 @@ export const Review = {
   },
 
   async getSummaryMap() {
+    if (!isUsingMongo() && cachedSummaryMap) {
+      return cachedSummaryMap;
+    }
     const all = isUsingMongo() ? await MongooseReview.find() : getLocalReviews();
     const totals = {};
     for (const r of all) {
@@ -182,6 +190,9 @@ export const Review = {
         averageRating: count > 0 ? Number((sum / count).toFixed(1)) : 0,
         reviewCount: count,
       };
+    }
+    if (!isUsingMongo()) {
+      cachedSummaryMap = map;
     }
     return map;
   },

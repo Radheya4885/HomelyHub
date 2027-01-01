@@ -442,3 +442,50 @@
 .myaccom-action-btn.danger:hover:not(:disabled) {
   background: #fee2e2;
 }
+
+/* Dark mode overrides for Accommodations */
+[data-theme="dark"] .myaccomodation-container,
+[data-theme="dark"] .accf-card,
+[data-theme="dark"] .myaccom-action-btn:not(.danger) {
+  background: #1c1917;
+  border-color: #2e2a27;
+  color: #f5f5f4;
+}
+
+[data-theme="dark"] .myaccomodation-hotel-name,
+[data-theme="dark"] .accf-field label,
+[data-theme="dark"] .form-labels {
+  color: #f5f5f4;
+}
+
+[data-theme="dark"] .myaccomodation-city,
+[data-theme="dark"] .myaccomodation-guest,
+[data-theme="dark"] .stay-information {
+  color: #d6d3d1;
+}
+
+[data-theme="dark"] .accf-input,
+[data-theme="dark"] .address-fields input,
+[data-theme="dark"] .image-link,
+[data-theme="dark"] .checkbox-container,
+[data-theme="dark"] .upload {
+  background: #141210;
+  border-color: #2e2a27;
+  color: #f5f5f4;
+}
+
+[data-theme="dark"] .myaccom-action-btn:not(.danger):hover {
+  background: #292524;
+}
+
+[data-theme="dark"] .myaccom-action-btn.danger {
+  background: rgba(220, 38, 38, 0.16);
+  border-color: rgba(248, 113, 113, 0.35);
+  color: #fca5a5;
+}
+
+[data-theme="dark"] .accf-ai {
+  background: rgba(255, 77, 109, 0.14);
+  border-color: rgba(255, 77, 109, 0.35);
+  color: #fda4af;
+}

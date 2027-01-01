@@ -1,10 +1,12 @@
 import React, { useState } from "react";
 import { useForm } from "@tanstack/react-form";
-import { DatePicker, Space } from "antd";
 import { useDispatch, useSelector } from "react-redux";
 import { useNavigate } from "react-router-dom";
-import moment from "moment";
+import toast from "react-hot-toast";
+import "../../css/Payment.css";
 import { setPaymentDetails } from "../../store/Payment/payment-slice";
+import { diffNights } from "../../utils/formatDate";
+import StayCalendar from "./StayCalendar";
 
 const PaymentForm = ({
   price,
@@ -12,60 +14,67 @@ const PaymentForm = ({
   address,
   maximumGuest,
   propertyId,
-  currentBookings,
+  currentBookings = [],
 }) => {
   const [calculatedPrice, setCalulatedPrice] = useState(0);
+  const [selectedNights, setSelectedNights] = useState(0);
   const dispatch = useDispatch();
   const navigate = useNavigate();
-  const { RangePicker } = DatePicker;
-  const { isAuthenticated } = useSelector((state) => state.user);
+  const { isAuthenticated, user } = useSelector((state) => state.user);
 
-  const isDateDisabled = (current) => {
-    const today = moment().startOf("day");
-    if (current.isBefore(today)) {
-      return true;
-    }
-
-    return currentBookings.some((booking) => {
-      const startDate = moment(booking.fromDate).startOf("day");
-      const endDate = moment(booking.toDate).startOf("day");
-      const currentMoment = moment(current.toDate()).startOf("day");
-
-      return (
-        currentMoment.isSameOrAfter(startDate) &&
-        currentMoment.isSameOrBefore(endDate)
-      );
-    });
-  };
   const form = useForm({
     defaultValues: {
-      dateRange: [],
-      guests: "",
-      name: "",
-      phoneNumber: "",
+      dateRange: ["", ""],
+      guests: "1",
+      name: user?.name || "",
+      phoneNumber: user?.phoneNumber || "",
     },
     onSubmit: async ({ value }) => {
-      const [checkinDate, checkoutDate] = value.dateRange;
-      const nights = moment(checkoutDate).diff(moment(checkinDate), "days");
-      const { name, guests, phoneNumber } = value;
-      if (name && guests && phoneNumber && checkinDate && checkoutDate) {
-        await dispatch(
-          setPaymentDetails({
-            checkinDate: checkinDate,
-            checkoutDate: checkoutDate,
-            nights,
-            totalPrice: calculatedPrice,
-            propertyName,
-            address,
-            guests: Number(guests),
-            name,
-            phoneNumber,
-          })
-        );
-        navigate(`/payment/${propertyId}`);
-      } else {
-        alert("Please fill all fields correctly before proceeding.");
+      if (!isAuthenticated) {
+        toast.error("Please log in to book this stay.");
+        navigate("/login");
+        return;
       }
+
+      const [checkinDate, checkoutDate] = value.dateRange || [];
+      if (!checkinDate || !checkoutDate) {
+        toast.error("Please select check-in and check-out dates.");
+        return;
+      }
+
+      const nights = diffNights(checkinDate, checkoutDate);
+      if (nights < 1) {
+        toast.error("Check-out date must be after check-in date.");
+        return;
+      }
+
+      const guestNum = Number(value.guests);
+      if (!guestNum || guestNum < 1 || guestNum > Number(maximumGuest || 20)) {
+        toast.error(`Please enter between 1 and ${maximumGuest} guests.`);
+        return;
+      }
+
+      const cleanName = String(value.name || "").trim();
+      const cleanPhone = String(value.phoneNumber || "").trim();
+      if (!cleanName || cleanPhone.length < 7) {
+        toast.error("Please enter your full name and a valid phone number.");
+        return;
+      }
+
+      await dispatch(
+        setPaymentDetails({
+          checkinDate,
+          checkoutDate,
+          nights,
+          totalPrice: Number(price) * nights,
+          propertyName,
+          address,
+          guests: guestNum,
+          name: cleanName,
+          phoneNumber: cleanPhone,
+        })
+      );
+      navigate(`/payment/${propertyId}`);
     },
   });
 
@@ -79,107 +88,135 @@ const PaymentForm = ({
         }}
       >
         <div className="price-pernight">
-          Price: <b>&#8377;{price}</b>
-          <span> / Per night</span>
+          <strong>&#8377;{Number(price).toLocaleString("en-IN")}</strong>
+          <span> / night</span>
         </div>
+
         <div className="payment-field">
           <form.Field name="dateRange">
             {(field) => (
-              <div className="date">
-                <Space direction="vertical" size={12}>
-                  <RangePicker
-                    format="YYYY-MM-DD"
-                    picker="date"
-                    disabledDate={isDateDisabled}
-                    onChange={(value, dateString) => {
-                      field.handleChange(dateString);
-                      const [checkin, checkout] = dateString;
-                      if (checkin && checkout) {
-                        const nights = moment(checkout, "YYYY-MM-DD").diff(
-                          moment(checkin, "YYYY-MM-DD"),
-                          "days"
-                        );
-                        const total = price * nights;
-                        setCalulatedPrice(total);
-                      } else {
-                        setCalulatedPrice(0);
-                      }
-                    }}
-                  />
-                </Space>
+              <div className="pf-group">
+                <label className="payment-labels">
+                  Check-in &amp; Check-out
+                  <span className="pf-label-hint"> (dd/m/y)</span>
+                </label>
+                <StayCalendar
+                  checkin={field.state.value?.[0] || ""}
+                  checkout={field.state.value?.[1] || ""}
+                  pricePerNight={price}
+                  bookedRanges={currentBookings}
+                  onChange={(range) => {
+                    field.handleChange(range);
+                    const [ci, co] = range;
+                    if (ci && co) {
+                      const nights = diffNights(ci, co);
+                      setSelectedNights(nights > 0 ? nights : 0);
+                      setCalulatedPrice(nights > 0 ? Number(price) * nights : 0);
+                    } else {
+                      setSelectedNights(0);
+                      setCalulatedPrice(0);
+                    }
+                  }}
+                />
               </div>
             )}
           </form.Field>
+
           <form.Field
             name="guests"
             validators={{
-              onChange: ({ value }) =>
-                value > 0 && value <= maximumGuest
+              onChange: ({ value }) => {
+                const n = Number(value);
+                return n > 0 && n <= Number(maximumGuest)
                   ? undefined
-                  : `Guests must be 1 - ${maximumGuest}`,
+                  : `Guests must be 1 – ${maximumGuest}`;
+              },
             }}
           >
             {(field) => (
-              <div className="guest">
-                <label className="payment-labels">Number of guests:</label>
-                <br></br>
+              <div className="pf-group">
+                <label className="payment-labels">
+                  Number of guests
+                  <span className="pf-label-hint"> (max {maximumGuest})</span>
+                </label>
                 <input
                   type="number"
+                  min="1"
+                  max={maximumGuest}
                   className="no-of-guest"
-                  placeholder="Guest"
+                  placeholder={`1 – ${maximumGuest}`}
                   value={field.state.value}
                   onChange={(e) => field.handleChange(e.target.value)}
-                ></input>
-                {field.state.meta.errors && (
-                  <p style={{ color: "red" }}>{field.state.meta.errors}</p>
+                />
+                {field.state.meta.errors?.length > 0 && (
+                  <p className="hh-field-error">
+                    {field.state.meta.errors.join(", ")}
+                  </p>
                 )}
               </div>
             )}
           </form.Field>
-          <div className="name-phoneno">
+
+          <div className="pf-row-2">
             <form.Field name="name">
               {(field) => (
-                <>
-                  <label className="payment-labels">Your full name:</label>{" "}
-                  <br></br>
+                <div className="pf-group">
+                  <label className="payment-labels">Your full name</label>
                   <input
                     type="text"
                     className="full-name"
-                    placeholder="Name"
+                    placeholder="Full name"
                     value={field.state.value}
                     onChange={(e) => field.handleChange(e.target.value)}
-                  ></input>
-                </>
+                  />
+                </div>
               )}
             </form.Field>
-            <br></br>
+
             <form.Field name="phoneNumber">
               {(field) => (
-                <>
-                  <label className="payment-labels">Phone Number:</label>{" "}
-                  <br></br>
+                <div className="pf-group">
+                  <label className="payment-labels">Phone number</label>
                   <input
-                    type="number"
+                    type="tel"
                     className="phone-number"
-                    placeholder="Number"
+                    placeholder="10-digit mobile"
                     value={field.state.value}
                     onChange={(e) => field.handleChange(e.target.value)}
-                  ></input>
-                </>
+                  />
+                </div>
               )}
             </form.Field>
           </div>
         </div>
+
+        {selectedNights > 0 && (
+          <div className="hh-calc-preview">
+            <span>
+              &#8377;{Number(price).toLocaleString("en-IN")} &times;{" "}
+              {selectedNights} {selectedNights === 1 ? "night" : "nights"}
+            </span>
+            <strong>&#8377;{calculatedPrice.toLocaleString("en-IN")}</strong>
+          </div>
+        )}
+
         <div className="book-place">
           {!isAuthenticated ? (
-
             <button type="button" onClick={() => navigate("/login")}>
-              Login to Book
+              Log in to book
             </button>
           ) : (
-            <button>Book this place &#8377; {calculatedPrice}</button>
+            <button type="submit">
+              {calculatedPrice > 0
+                ? `Reserve · ₹${calculatedPrice.toLocaleString("en-IN")}`
+                : "Select dates to book"}
+            </button>
           )}
         </div>
+
+        <p className="pf-trust-note">
+          0% gateway fee · Pay directly via LinkPe UPI
+        </p>
       </form>
     </div>
   );

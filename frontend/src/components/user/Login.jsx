@@ -14,7 +14,7 @@ const Login = () => {
 
   useEffect(() => {
     if (isAuthenticated) {
-      navigate("/");
+      navigate("/stays");
     }
   }, [isAuthenticated, navigate]);
 
@@ -23,7 +23,7 @@ const Login = () => {
     try {
       await dispatch(getLogin({ email, password }));
       toast.success("Welcome back!");
-      navigate("/");
+      navigate("/stays");
     } catch (error) {
       toast.error(error.message || "Invalid email or password");
     }

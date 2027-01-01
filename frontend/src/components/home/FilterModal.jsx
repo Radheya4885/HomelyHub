@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from "react";
+import { createPortal } from "react-dom";
 import { X, SlidersHorizontal } from "lucide-react";
 
 const ROOM_TYPES = [
@@ -32,6 +33,19 @@ const FilterModal = ({ isOpen, onClose, initialFilters, onApply, onReset }) => {
     }
   }, [isOpen, initialFilters]);
 
+  useEffect(() => {
+    if (!isOpen) return;
+    const onKey = (e) => {
+      if (e.key === "Escape") onClose();
+    };
+    document.addEventListener("keydown", onKey);
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.body.style.overflow = "";
+    };
+  }, [isOpen, onClose]);
+
   if (!isOpen) return null;
 
   const toggleAmenity = (name) => {
@@ -59,7 +73,7 @@ const FilterModal = ({ isOpen, onClose, initialFilters, onApply, onReset }) => {
     onClose();
   };
 
-  return (
+  return createPortal(
     <div className="hh-modal-overlay" onClick={onClose}>
       <div
         className="hh-filter-modal"
@@ -176,7 +190,8 @@ const FilterModal = ({ isOpen, onClose, initialFilters, onApply, onReset }) => {
           </button>
         </div>
       </div>
-    </div>
+    </div>,
+    document.body
   );
 };
 

@@ -1,12 +1,31 @@
 import crypto from "crypto";
 import { Booking } from "../Models/bookingModel.js";
 import { Property } from "../Models/propertyModel.js";
+import { invalidateResponseCache } from "../utils/responseCache.js";
+
+const parseIsoDay = (str) => {
+  if (!str) return null;
+  const d = new Date(`${str}T00:00:00Z`);
+  return Number.isNaN(d.getTime()) ? null : d;
+};
 
 const calcNights = (fromDate, toDate) => {
-  const start = new Date(fromDate);
-  const end = new Date(toDate);
+  const start = parseIsoDay(fromDate) || new Date(fromDate);
+  const end = parseIsoDay(toDate) || new Date(toDate);
   const diff = Math.round((end - start) / (1000 * 60 * 60 * 24));
-  return diff > 0 ? diff : 1;
+  return diff;
+};
+
+const hasDateOverlap = (existingBookings = [], fromDate, toDate) => {
+  const start = parseIsoDay(fromDate);
+  const end = parseIsoDay(toDate);
+  if (!start || !end) return false;
+  return existingBookings.some((b) => {
+    const bStart = parseIsoDay(b.fromDate);
+    const bEnd = parseIsoDay(b.toDate);
+    if (!bStart || !bEnd) return false;
+    return start < bEnd && end > bStart;
+  });
 };
 
 const buildLinkPePayload = ({ amount, orderId, propertyName }) => {
@@ -45,33 +64,66 @@ const buildLinkPePayload = ({ amount, orderId, propertyName }) => {
 
 export const createOrder = async (req, res) => {
   try {
-    const { amount, propertyId, fromDate, toDate, guests } = req.body;
+    const { propertyId, fromDate, toDate, guests } = req.body;
 
-    if (!amount || !propertyId || !fromDate || !toDate) {
+    if (!propertyId || !fromDate || !toDate) {
       return res.status(400).json({
         status: "fail",
         message: "Missing required booking details.",
       });
     }
 
+    const nights = calcNights(fromDate, toDate);
+    if (!Number.isFinite(nights) || nights < 1) {
+      return res.status(400).json({
+        status: "fail",
+        message: "Check-out date must be after check-in date.",
+      });
+    }
+
     const property = await Property.findById(propertyId);
+    if (!property) {
+      return res.status(404).json({
+        status: "fail",
+        message: "Property not found.",
+      });
+    }
+
+    const guestCount = Number(guests) || 1;
+    if (guestCount < 1 || guestCount > Number(property.maximumGuest || 20)) {
+      return res.status(400).json({
+        status: "fail",
+        message: `Guests must be between 1 and ${property.maximumGuest}.`,
+      });
+    }
+
+    if (hasDateOverlap(property.currentBookings, fromDate, toDate)) {
+      return res.status(409).json({
+        status: "fail",
+        message: "Selected dates overlap an existing booking. Please pick different dates.",
+      });
+    }
+
+    // Authoritative server-side total price calculation (prevents client price tampering)
+    const serverAmount = Number(property.price) * nights;
     const orderId = `order_${crypto.randomBytes(6).toString("hex")}`;
     const linkpe = buildLinkPePayload({
-      amount,
+      amount: serverAmount,
       orderId,
-      propertyName: property?.propertyName,
+      propertyName: property.propertyName,
     });
 
     res.status(200).json({
       status: "success",
       provider: "LinkPe UPI",
       orderId,
-      amount: Number(amount),
+      amount: serverAmount,
+      nights,
       currency: "INR",
       propertyId,
       fromDate,
       toDate,
-      guests: Number(guests) || 1,
+      guests: guestCount,
       ...linkpe,
     });
   } catch (error) {
@@ -86,7 +138,7 @@ export const verifyPayment = async (req, res) => {
   try {
     const { orderId, bookingDetails, forceStatus, utrNumber, upiId } = req.body;
 
-    if (!bookingDetails?.propertyId) {
+    if (!bookingDetails?.propertyId || !bookingDetails?.fromDate || !bookingDetails?.toDate) {
       return res.status(400).json({
         status: "fail",
         message: "Booking details are missing.",
@@ -108,6 +160,14 @@ export const verifyPayment = async (req, res) => {
       });
     }
 
+    const numberOfnights = calcNights(bookingDetails.fromDate, bookingDetails.toDate);
+    if (!Number.isFinite(numberOfnights) || numberOfnights < 1) {
+      return res.status(400).json({
+        status: "fail",
+        message: "Check-out date must be after check-in date.",
+      });
+    }
+
     const property = await Property.findById(bookingDetails.propertyId);
     if (!property) {
       return res.status(404).json({
@@ -116,17 +176,33 @@ export const verifyPayment = async (req, res) => {
       });
     }
 
-    const numberOfnights = calcNights(bookingDetails.fromDate, bookingDetails.toDate);
+    if (
+      hasDateOverlap(
+        property.currentBookings,
+        bookingDetails.fromDate,
+        bookingDetails.toDate
+      )
+    ) {
+      return res.status(409).json({
+        status: "fail",
+        message: "These dates were just booked. Please select different dates.",
+      });
+    }
+
+    const serverPrice = Number(property.price) * numberOfnights;
     const userId = req.user._id || req.user.id;
     const merchantUpi = upiId || process.env.MERCHANT_UPI_ID || "homelyhub@upi";
 
     const booking = await Booking.create({
       property: property._id,
       user: userId,
-      price: Number(bookingDetails.price) || property.price * numberOfnights,
+      price: serverPrice,
       fromDate: bookingDetails.fromDate,
       toDate: bookingDetails.toDate,
-      guests: Number(bookingDetails.guests) || 1,
+      guests: Math.min(
+        Number(property.maximumGuest || 20),
+        Math.max(1, Number(bookingDetails.guests) || 1)
+      ),
       numberOfnights,
       orderId: orderId || `order_${crypto.randomBytes(6).toString("hex")}`,
       paymentMethod: "LinkPe UPI",
@@ -148,6 +224,9 @@ export const verifyPayment = async (req, res) => {
       toDate: booking.toDate,
       userId,
     });
+
+    invalidateResponseCache(`detail:${property._id}`);
+    invalidateResponseCache("host:");
 
     res.status(200).json({
       status: "success",
@@ -228,7 +307,9 @@ export const cancelBooking = async (req, res) => {
     await Booking.deleteById(booking._id);
     if (propertyId) {
       await Property.removeBooking(propertyId, booking._id);
+      invalidateResponseCache(`detail:${propertyId}`);
     }
+    invalidateResponseCache("host:");
 
     res.status(200).json({
       status: "success",

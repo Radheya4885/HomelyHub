@@ -22,7 +22,7 @@ const ResetPassword = () => {
       setLoading(true);
       await dispatch(resetPassword(token, { password, passwordConfirm }));
       toast.success("Password updated! You are now logged in.");
-      navigate("/");
+      navigate("/stays");
     } catch (error) {
       toast.error(error.message || "Reset token is invalid or expired");
     } finally {

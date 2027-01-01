@@ -122,7 +122,14 @@
       }
     ],
     "userId": "660000000000000000000001",
-    "currentBookings": [],
+    "currentBookings": [
+      {
+        "bookingId": "a099514f7fcab8c081f0474a",
+        "fromDate": "2027-01-02",
+        "toDate": "2027-01-03",
+        "userId": "660000000000000000000001"
+      }
+    ],
     "createdAt": "2027-01-01T04:07:30.040Z"
   },
   {

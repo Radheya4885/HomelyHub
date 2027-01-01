@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import ImagesUploading from "./ImagesUploading";
 import { getAiDescription } from "../../ai/aiDescription";
 import { useForm } from "@tanstack/react-form";
@@ -13,6 +13,7 @@ import { axiosInstance } from "../../utils/axios";
 import { useDispatch, useSelector } from "react-redux";
 import { useNavigate, useParams } from "react-router-dom";
 import toast from "react-hot-toast";
+import "../../css/Accomodation.css";
 
 const Section = ({ icon, title, hint, children }) => (
   <section className="accf-card">
@@ -33,6 +34,7 @@ const AccomodationForm = () => {
   const { loading } = useSelector((state) => state.accomodation);
   const [aiLoading, setAiLoading] = useState(false);
   const [loadingExisting, setLoadingExisting] = useState(isEditing);
+  const loadedIdRef = useRef(null);
 
   const form = useForm({
     defaultValues: {
@@ -95,7 +97,8 @@ onSubmit: async ({ value }) => {
   });
 
   useEffect(() => {
-    if (!id) return;
+    if (!id || loadedIdRef.current === id) return;
+    loadedIdRef.current = id;
     let active = true;
     const loadExisting = async () => {
       try {
@@ -120,7 +123,7 @@ onSubmit: async ({ value }) => {
         form.setFieldValue("checkOut", p.checkOutTime || "");
         form.setFieldValue("maximumGuest", p.maximumGuest || 1);
         form.setFieldValue("price", p.price || "");
-      } catch (err) {
+      } catch {
         toast.error("Could not load listing details");
         navigate("/accomodation");
       } finally {
@@ -131,7 +134,8 @@ onSubmit: async ({ value }) => {
     return () => {
       active = false;
     };
-  }, [id, form, navigate]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [id, navigate]);
 
   const handleAiDescription = async (field) => {
     const values = form.state.values;

@@ -10,18 +10,11 @@ import {
 } from "lucide-react";
 import toast from "react-hot-toast";
 import { getAllProperties } from "../../store/Property/property-action";
+import { getPropertyDetails } from "../../store/PropertyDetails/propertyDetails-action";
 import { propertyAction } from "../../store/Property/property-slice";
 import { toggleWishlist } from "../../store/User/user-action";
 import FilterModal from "./FilterModal";
 import PropertyCardSkeleton from "./PropertyCardSkeleton";
-
-const PROPERTY_TYPES = [
-  { label: "All", value: "", icon: "apps" },
-  { label: "House", value: "House", icon: "home" },
-  { label: "Flat", value: "Flat", icon: "apartment" },
-  { label: "Guest House", value: "Guest House", icon: "cottage" },
-  { label: "Hotel", value: "Hotel", icon: "hotel" },
-];
 
 const PropertyList = () => {
   const dispatch = useDispatch();
@@ -40,11 +33,6 @@ const PropertyList = () => {
   useEffect(() => {
     dispatch(getAllProperties());
   }, [dispatch]);
-
-  const handleTypeFilter = (value) => {
-    dispatch(propertyAction.updateSearchParams({ propertyType: value }));
-    dispatch(getAllProperties());
-  };
 
   const handleApplyFilters = (filters) => {
     dispatch(propertyAction.updateSearchParams(filters));
@@ -74,6 +62,11 @@ const PropertyList = () => {
     }
   };
 
+  const handlePrefetch = (propertyId) => {
+    import("../propertyDetails/PropertyDetails");
+    dispatch(getPropertyDetails(propertyId));
+  };
+
   const advancedCount =
     (searchParams.minPrice ? 1 : 0) +
     (searchParams.maxPrice ? 1 : 0) +
@@ -90,21 +83,14 @@ const PropertyList = () => {
   return (
     <main className="hh-page" id="stays">
       <div className="hh-filter-bar">
-        <div className="hh-type-pills">
-          {PROPERTY_TYPES.map((type) => {
-            const active = (searchParams.propertyType || "") === type.value;
-            return (
-              <button
-                key={type.label}
-                type="button"
-                className={`hh-type-pill${active ? " active" : ""}`}
-                onClick={() => handleTypeFilter(type.value)}
-              >
-                <span className="material-symbols-outlined">{type.icon}</span>
-                <span>{type.label}</span>
-              </button>
-            );
-          })}
+        <div className="hh-results-meta" style={{ marginBottom: 0 }}>
+          <span>
+            <strong>{totalCount}</strong>{" "}
+            {totalCount === 1 ? "stay" : "stays"} available
+            {searchParams.propertyType ? ` in ${searchParams.propertyType}` : ""}
+            {searchParams.city ? ` · “${searchParams.city}”` : ""}
+            {totalPages > 1 ? ` · Page ${page} of ${totalPages}` : ""}
+          </span>
         </div>
 
         <div className="hh-filter-actions">
@@ -156,14 +142,6 @@ const PropertyList = () => {
         </div>
       ) : (
         <>
-          <div className="hh-results-meta">
-            <span>
-              <strong>{totalCount}</strong>{" "}
-              {totalCount === 1 ? "stay" : "stays"} available
-              {totalPages > 1 ? ` · Page ${page} of ${totalPages}` : ""}
-            </span>
-          </div>
-
           <section className="hh-grid">
             {properties.map((property, idx) => {
               const isSaved = wishlist.includes(String(property._id));
@@ -173,6 +151,7 @@ const PropertyList = () => {
                   key={property._id}
                   className="hh-card hh-card-animate"
                   style={{ animationDelay: `${Math.min(idx * 25, 350)}ms` }}
+                  onMouseEnter={() => handlePrefetch(property._id)}
                 >
                   <div className="hh-card-media">
                     <img

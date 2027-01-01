@@ -1,27 +1,32 @@
 import React, { useState, useRef, useEffect } from "react";
 import { Link, useNavigate, useLocation } from "react-router-dom";
 import { useDispatch, useSelector } from "react-redux";
+import { Moon, Sun, Menu, User as UserIcon } from "lucide-react";
 import toast from "react-hot-toast";
 import { propertyAction } from "../../store/Property/property-slice";
 import { getAllProperties } from "../../store/Property/property-action";
 import { Logout } from "../../store/User/user-action";
+import { useTheme } from "../../context/ThemeContext";
+import SearchNotch from "./SearchNotch";
+
+const TOP_TABS = [
+  { key: "", label: "All", emoji: "🌍" },
+  { key: "House", label: "Homes", emoji: "🏡" },
+  { key: "Flat", label: "Flats", emoji: "🏢" },
+  { key: "Guest House", label: "Guest Houses", emoji: "🎈" },
+  { key: "Hotel", label: "Hotels", emoji: "🛎️" },
+];
 
 const Header = () => {
   const dispatch = useDispatch();
   const navigate = useNavigate();
   const location = useLocation();
+  const { theme, toggleTheme } = useTheme();
   const { isAuthenticated, user } = useSelector((state) => state.user);
   const { searchParams } = useSelector((state) => state.properties);
 
-  const [city, setCity] = useState(searchParams.city || "");
-  const [guests, setGuests] = useState(searchParams.guests || "");
   const [menuOpen, setMenuOpen] = useState(false);
   const menuRef = useRef(null);
-
-  useEffect(() => {
-    setCity(searchParams.city || "");
-    setGuests(searchParams.guests || "");
-  }, [searchParams.city, searchParams.guests]);
 
   useEffect(() => {
     const handleClickOutside = (e) => {
@@ -33,17 +38,16 @@ const Header = () => {
     return () => document.removeEventListener("mousedown", handleClickOutside);
   }, []);
 
-  const handleSearch = (e) => {
-    e.preventDefault();
-    dispatch(propertyAction.updateSearchParams({ city: city.trim(), guests }));
-    dispatch(getAllProperties());
-    if (location.pathname !== "/stays") navigate("/stays");
+  const handleBrandClick = () => {
+    dispatch(propertyAction.resetSearchParams());
   };
 
-  const handleBrandClick = () => {
-    setCity("");
-    setGuests("");
-    dispatch(propertyAction.resetSearchParams());
+  const handleTabClick = (propertyType) => {
+    dispatch(propertyAction.updateSearchParams({ propertyType, page: 1 }));
+    dispatch(getAllProperties());
+    if (location.pathname !== "/stays") {
+      navigate("/stays");
+    }
   };
 
   const handleLogout = async () => {
@@ -53,9 +57,12 @@ const Header = () => {
     navigate("/");
   };
 
+  const activeType = location.pathname === "/stays" ? searchParams.propertyType || "" : null;
+
   return (
-    <header className="hh-header">
-      <div className="hh-header-inner">
+    <header className="hh-header hh-header-airbnb">
+      {/* Row 1: Brand · Center Category Tabs · Host / Theme / User / Menu */}
+      <div className="hh-topbar-row">
         <Link to="/" className="hh-brand" onClick={handleBrandClick}>
           <span className="material-symbols-outlined hh-brand-icon">
             home_pin
@@ -63,81 +70,131 @@ const Header = () => {
           <span className="hh-brand-text">HomelyHub</span>
         </Link>
 
-        <form className="hh-search" onSubmit={handleSearch}>
-          <div className="hh-search-segment">
-            <span className="material-symbols-outlined">location_on</span>
-            <input
-              type="text"
-              placeholder="Where are you going?"
-              value={city}
-              onChange={(e) => setCity(e.target.value)}
-            />
-          </div>
-          <span className="hh-search-divider" />
-          <div className="hh-search-segment guests">
-            <span className="material-symbols-outlined">group</span>
-            <input
-              type="number"
-              min="1"
-              max="20"
-              placeholder="Guests"
-              value={guests}
-              onChange={(e) => setGuests(e.target.value)}
-            />
-          </div>
-          <button type="submit" className="hh-search-btn" aria-label="Search">
-            <span className="material-symbols-outlined">search</span>
-          </button>
-        </form>
+        <nav className="hh-center-tabs" aria-label="Browse categories">
+          {TOP_TABS.map((tab) => {
+            const isActive =
+              activeType !== null
+                ? activeType === tab.key
+                : tab.key === "" && location.pathname === "/";
+            return (
+              <button
+                key={tab.label}
+                type="button"
+                className={`hh-center-tab${isActive ? " active" : ""}`}
+                onClick={() => handleTabClick(tab.key)}
+              >
+                <span className="hh-tab-emoji" aria-hidden="true">
+                  {tab.emoji}
+                </span>
+                <span className="hh-tab-label">{tab.label}</span>
+              </button>
+            );
+          })}
+        </nav>
 
         <div className="hh-nav-right" ref={menuRef}>
-          <Link to="/stays" className="hh-host-link">
-            Explore stays
-          </Link>
           <Link
-            to={isAuthenticated ? "/accomodationform" : "/login"}
+            to={isAuthenticated ? "/host/dashboard" : "/accomodationform"}
             className="hh-host-link"
           >
-            List your place
+            {isAuthenticated ? "Host Hub" : "Become a host"}
           </Link>
 
-          {!isAuthenticated ? (
-            <div className="hh-auth-links">
-              <Link to="/login" className="hh-btn-ghost">
-                Log in
-              </Link>
-              <Link to="/signup" className="hh-btn-primary">
-                Sign up
-              </Link>
-            </div>
-          ) : (
-            <div className="hh-user-menu">
-              <button
-                type="button"
-                className="hh-user-trigger"
-                onClick={() => setMenuOpen((prev) => !prev)}
-                aria-expanded={menuOpen}
-              >
-                <span className="material-symbols-outlined">menu</span>
-                {user?.avatar?.url ? (
-                  <img
-                    src={user.avatar.url}
-                    alt={user.name}
-                    className="hh-user-avatar"
-                  />
-                ) : (
-                  <span className="hh-user-initials">
-                    {(user?.name || "U")[0].toUpperCase()}
-                  </span>
-                )}
-              </button>
+          <button
+            type="button"
+            className="hh-circle-btn"
+            onClick={toggleTheme}
+            aria-label={
+              theme === "dark" ? "Switch to light mode" : "Switch to dark mode"
+            }
+            title={theme === "dark" ? "Light mode" : "Dark mode"}
+          >
+            {theme === "dark" ? <Sun size={17} /> : <Moon size={17} />}
+          </button>
 
-              {menuOpen && (
-                <div className="hh-dropdown">
+          <Link
+            to={isAuthenticated ? "/profile" : "/login"}
+            className="hh-circle-btn profile"
+            aria-label={isAuthenticated ? "My profile" : "Log in"}
+            title={isAuthenticated ? user?.name || "Profile" : "Log in"}
+          >
+            {isAuthenticated && user?.avatar?.url ? (
+              <img
+                src={user.avatar.url}
+                alt={user.name}
+                className="hh-circle-avatar"
+              />
+            ) : isAuthenticated ? (
+              <span className="hh-circle-initials">
+                {(user?.name || "U")[0].toUpperCase()}
+              </span>
+            ) : (
+              <UserIcon size={17} />
+            )}
+          </Link>
+
+          <button
+            type="button"
+            className="hh-circle-btn"
+            onClick={() => setMenuOpen((prev) => !prev)}
+            aria-expanded={menuOpen}
+            aria-label="Open menu"
+          >
+            <Menu size={17} />
+          </button>
+
+          {menuOpen && (
+            <div className="hh-dropdown">
+              {!isAuthenticated ? (
+                <>
+                  <Link
+                    to="/stays"
+                    className="hh-dropdown-item"
+                    onClick={() => setMenuOpen(false)}
+                  >
+                    <span className="material-symbols-outlined">explore</span>
+                    Explore Stays
+                  </Link>
+                  <Link
+                    to="/wishlist"
+                    className="hh-dropdown-item"
+                    onClick={() => setMenuOpen(false)}
+                  >
+                    <span className="material-symbols-outlined">favorite</span>
+                    Saved Stays
+                  </Link>
+                  <hr className="hh-dropdown-sep" />
+                  <Link
+                    to="/login"
+                    className="hh-dropdown-item"
+                    onClick={() => setMenuOpen(false)}
+                  >
+                    <span className="material-symbols-outlined">login</span>
+                    <strong>Log in</strong>
+                  </Link>
+                  <Link
+                    to="/signup"
+                    className="hh-dropdown-item"
+                    onClick={() => setMenuOpen(false)}
+                  >
+                    <span className="material-symbols-outlined">person_add</span>
+                    Sign up
+                  </Link>
+                </>
+              ) : (
+                <>
                   <div className="hh-dropdown-head">
                     <strong>{user?.name}</strong>
                     <span>{user?.email}</span>
                   </div>
+                  <Link
+                    to="/stays"
+                    className="hh-dropdown-item"
+                    onClick={() => setMenuOpen(false)}
+                  >
+                    <span className="material-symbols-outlined">explore</span>
+                    Explore Stays
+                  </Link>
                   <Link
                     to="/profile"
                     className="hh-dropdown-item"
@@ -187,11 +244,16 @@ const Header = () => {
                     <span className="material-symbols-outlined">logout</span>
                     Log out
                   </button>
-                </div>
+                </>
               )}
             </div>
           )}
         </div>
+      </div>
+
+      {/* Row 2: Centered Elevated Search Notch */}
+      <div className="hh-search-row">
+        <SearchNotch />
       </div>
     </header>
   );
