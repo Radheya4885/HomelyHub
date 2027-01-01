@@ -19,7 +19,7 @@ const Signup = () => {
 
   useEffect(() => {
     if (isAuthenticated) {
-      navigate("/stays");
+      navigate("/");
     }
   }, [isAuthenticated, navigate]);
 
@@ -36,7 +36,7 @@ const Signup = () => {
     try {
       await dispatch(getSignup(formData));
       toast.success("Account created! Welcome to HomelyHub.");
-      navigate("/stays");
+      navigate("/");
     } catch (error) {
       toast.error(error.message || "Could not create account");
     }

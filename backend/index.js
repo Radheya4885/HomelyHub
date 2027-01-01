@@ -55,7 +55,7 @@ app.use((req, res, next) => {
   const origJson = res.json.bind(res);
   res.json = (body) => {
     const jsonStr = JSON.stringify(body);
-    if (jsonStr.length < 1024) {
+    if (!jsonStr || jsonStr.length < 1024) {
       return origJson(body);
     }
     const compressed = zlib.gzipSync(Buffer.from(jsonStr));

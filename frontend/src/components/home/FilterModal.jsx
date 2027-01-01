@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { createPortal } from "react-dom";
 import { X, SlidersHorizontal } from "lucide-react";
+import toast from "react-hot-toast";
 
 const ROOM_TYPES = [
   { label: "Any room type", value: "" },
@@ -55,6 +56,12 @@ const FilterModal = ({ isOpen, onClose, initialFilters, onApply, onReset }) => {
   };
 
   const handleApply = () => {
+    const min = minPrice === "" ? null : Number(minPrice);
+    const max = maxPrice === "" ? null : Number(maxPrice);
+    if (min !== null && max !== null && min > max) {
+      toast.error("Minimum price cannot be higher than maximum price.");
+      return;
+    }
     onApply({
       minPrice,
       maxPrice,

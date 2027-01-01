@@ -71,7 +71,7 @@ const PropertyMap = ({ propertyName, address }) => {
           <a
             href={directionsUrl}
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
             className="hh-btn-ghost hh-map-btn"
           >
             <Navigation size={15} />
@@ -80,7 +80,7 @@ const PropertyMap = ({ propertyName, address }) => {
           <a
             href={openMapUrl}
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
             className="hh-btn-primary hh-map-btn"
           >
             <ExternalLink size={15} />
@@ -155,7 +155,7 @@ const PropertyMap = ({ propertyName, address }) => {
         </strong>
         . Exact doorstep coordinates are shared after booking confirmation. If
         the embedded map is blocked by a browser extension, use{" "}
-        <a href={openMapUrl} target="_blank" rel="noreferrer">
+        <a href={openMapUrl} target="_blank" rel="noopener noreferrer">
           Open in Maps
         </a>
         .

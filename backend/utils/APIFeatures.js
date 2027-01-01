@@ -16,12 +16,17 @@ class APIFeatures {
     }
 
     if (this.queryString.minPrice || this.queryString.maxPrice) {
-      queryObj.price = {};
-      if (this.queryString.minPrice) {
-        queryObj.price.$gte = Number(this.queryString.minPrice);
+      const minP = Number(this.queryString.minPrice);
+      const maxP = Number(this.queryString.maxPrice);
+      const priceFilter = {};
+      if (this.queryString.minPrice !== undefined && this.queryString.minPrice !== "" && Number.isFinite(minP) && minP >= 0) {
+        priceFilter.$gte = minP;
       }
-      if (this.queryString.maxPrice) {
-        queryObj.price.$lte = Number(this.queryString.maxPrice);
+      if (this.queryString.maxPrice !== undefined && this.queryString.maxPrice !== "" && Number.isFinite(maxP) && maxP >= 0) {
+        priceFilter.$lte = maxP;
+      }
+      if (Object.keys(priceFilter).length > 0) {
+        queryObj.price = priceFilter;
       }
     }
 
@@ -45,19 +50,23 @@ class APIFeatures {
     const searchQuery = {};
 
     if (this.queryString.city) {
-      const city = String(this.queryString.city).trim();
-      if (city) {
+      const rawCity = String(this.queryString.city).trim();
+      if (rawCity) {
+        const safeCity = rawCity.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
         searchQuery.$or = [
-          { "address.city": { $regex: city, $options: "i" } },
-          { "address.state": { $regex: city, $options: "i" } },
-          { "address.area": { $regex: city, $options: "i" } },
-          { propertyName: { $regex: city, $options: "i" } },
+          { "address.city": { $regex: safeCity, $options: "i" } },
+          { "address.state": { $regex: safeCity, $options: "i" } },
+          { "address.area": { $regex: safeCity, $options: "i" } },
+          { propertyName: { $regex: safeCity, $options: "i" } },
         ];
       }
     }
 
     if (this.queryString.guests) {
-      searchQuery.maximumGuest = { $gte: Number(this.queryString.guests) };
+      const g = Number(this.queryString.guests);
+      if (Number.isFinite(g) && g > 0) {
+        searchQuery.maximumGuest = { $gte: g };
+      }
     }
 
     if (Object.keys(searchQuery).length > 0) {
@@ -68,8 +77,8 @@ class APIFeatures {
   }
 
   paginate() {
-    const page = Number(this.queryString.page) || 1;
-    const limit = Number(this.queryString.limit) || 30;
+    const page = Math.max(1, Number(this.queryString.page) || 1);
+    const limit = Math.min(100, Math.max(1, Number(this.queryString.limit) || 30));
     const skip = (page - 1) * limit;
     this.query = this.query.skip(skip).limit(limit);
     return this;

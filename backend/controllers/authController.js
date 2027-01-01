@@ -31,18 +31,38 @@ const createSendToken = (user, statusCode, res) => {
   });
 };
 
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const isSafeHttpUrl = (val) => {
+  if (!val) return true;
+  try {
+    const parsed = new URL(String(val));
+    return parsed.protocol === "https:" || parsed.protocol === "http:";
+  } catch {
+    return false;
+  }
+};
+
 export const signup = async (req, res) => {
   try {
     const { name, email, password, passwordConfirm, phoneNumber } = req.body;
+    const cleanName = String(name || "").trim();
+    const cleanEmail = String(email || "").trim().toLowerCase();
 
-    if (!name || !email || !password) {
+    if (!cleanName || !cleanEmail || !password) {
       return res.status(400).json({
         status: "fail",
         message: "Please provide name, email, and password.",
       });
     }
 
-    if (passwordConfirm && password !== passwordConfirm) {
+    if (!EMAIL_RE.test(cleanEmail)) {
+      return res.status(400).json({
+        status: "fail",
+        message: "Please provide a valid email address.",
+      });
+    }
+
+    if (passwordConfirm !== undefined && password !== passwordConfirm) {
       return res.status(400).json({
         status: "fail",
         message: "Passwords do not match.",
@@ -56,7 +76,7 @@ export const signup = async (req, res) => {
       });
     }
 
-    const existing = await User.findOneByEmail(email);
+    const existing = await User.findOneByEmail(cleanEmail);
     if (existing) {
       return res.status(409).json({
         status: "fail",
@@ -65,10 +85,10 @@ export const signup = async (req, res) => {
     }
 
     const newUser = await User.create({
-      name,
-      email,
+      name: cleanName,
+      email: cleanEmail,
       password,
-      phoneNumber: phoneNumber || "",
+      phoneNumber: String(phoneNumber || "").trim(),
     });
 
     createSendToken(newUser, 201, res);
@@ -113,6 +133,7 @@ export const logout = (req, res) => {
     expires: new Date(Date.now() + 10 * 1000),
     httpOnly: true,
     sameSite: "lax",
+    secure: process.env.NODE_ENV === "production",
   });
   res.status(200).json({ status: "success", message: "Logged out successfully." });
 };
@@ -214,13 +235,34 @@ export const toggleWishlist = async (req, res) => {
 export const updateMe = async (req, res) => {
   try {
     const allowed = {};
-    if (req.body.name !== undefined) allowed.name = req.body.name;
-    if (req.body.phoneNumber !== undefined) allowed.phoneNumber = req.body.phoneNumber;
+    if (req.body.name !== undefined) {
+      const cleanName = String(req.body.name).trim();
+      if (!cleanName) {
+        return res.status(400).json({
+          status: "fail",
+          message: "Name cannot be empty.",
+        });
+      }
+      allowed.name = cleanName;
+    }
+    if (req.body.phoneNumber !== undefined) {
+      allowed.phoneNumber = String(req.body.phoneNumber).trim();
+    }
     if (req.body.avatar) {
+      const avatarUrl =
+        typeof req.body.avatar === "string"
+          ? req.body.avatar.trim()
+          : String(req.body.avatar?.url || "").trim();
+      if (!isSafeHttpUrl(avatarUrl)) {
+        return res.status(400).json({
+          status: "fail",
+          message: "Avatar URL must use http:// or https://.",
+        });
+      }
       allowed.avatar =
         typeof req.body.avatar === "string"
-          ? { url: req.body.avatar }
-          : req.body.avatar;
+          ? { url: avatarUrl }
+          : { ...req.body.avatar, url: avatarUrl };
     }
 
     const updated = await User.updateById(req.user._id || req.user.id, allowed);
@@ -248,14 +290,14 @@ export const updatePassword = async (req, res) => {
       });
     }
 
-    if (!password || password.length < 6) {
+    if (!password || String(password).length < 6) {
       return res.status(400).json({
         status: "fail",
         message: "New password must be at least 6 characters.",
       });
     }
 
-    if (passwordConfirm && password !== passwordConfirm) {
+    if (passwordConfirm !== undefined && password !== passwordConfirm) {
       return res.status(400).json({
         status: "fail",
         message: "New passwords do not match.",
@@ -317,7 +359,13 @@ export const resetPassword = async (req, res) => {
     }
 
     const { password, passwordConfirm } = req.body;
-    if (!password || (passwordConfirm && password !== passwordConfirm)) {
+    if (!password || String(password).length < 6) {
+      return res.status(400).json({
+        status: "fail",
+        message: "Password must be at least 6 characters long.",
+      });
+    }
+    if (passwordConfirm !== undefined && password !== passwordConfirm) {
       return res.status(400).json({
         status: "fail",
         message: "Passwords do not match.",

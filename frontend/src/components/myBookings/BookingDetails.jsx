@@ -17,6 +17,8 @@ import {
   fetchBookingDetails,
 } from "../../store/Booking/booking-action";
 import { formatDMY } from "../../utils/formatDate";
+import { invalidatePropertiesCache } from "../../store/Property/property-action";
+import { invalidatePropertyDetailCache } from "../../store/PropertyDetails/propertyDetails-action";
 
 const BookingDetails = () => {
   const { bookingId } = useParams();
@@ -79,6 +81,8 @@ const BookingDetails = () => {
     try {
       setCancelling(true);
       await dispatch(cancelBooking(bookingDetails._id));
+      if (propertyId) invalidatePropertyDetailCache(propertyId);
+      invalidatePropertiesCache();
       toast.success("Booking cancelled.");
       navigate("/user/mybookings");
     } catch (err) {

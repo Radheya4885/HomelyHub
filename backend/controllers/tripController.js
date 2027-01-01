@@ -15,7 +15,7 @@ export const writeDescription = async (req, res) => {
     const city = address?.city || "a convenient neighborhood";
     const area = address?.area ? `${address.area}, ` : "";
     const state = address?.state ? `, ${address.state}` : "";
-    const amenityList = amenities
+    const amenityList = (Array.isArray(amenities) ? amenities : [])
       .map((a) => (typeof a === "string" ? a : a?.name))
       .filter(Boolean);
 

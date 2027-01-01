@@ -67,6 +67,7 @@ function App() {
                 path="/accomodationform/:id"
                 element={<AccomodationForm />}
               />
+              <Route path="*" element={<Navigate to="/" replace />} />
             </Routes>
           </Suspense>
         </div>

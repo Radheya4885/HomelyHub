@@ -125,16 +125,23 @@ const createLocalQuery = (initialFilter = {}) => {
     exec() {
       let items = getLocalProperties().filter((doc) =>
         filters.every((f) => {
-          if (f.$or) {
-            return f.$or.some((clause) => matchesFilter(doc, clause));
+          if (f.$or && !f.$or.some((clause) => matchesFilter(doc, clause))) {
+            return false;
           }
           if (f["amenities.name"]?.$all) {
             const names = (doc.amenities || []).map((a) => String(a.name).toLowerCase());
-            return f["amenities.name"].$all.every((wanted) =>
+            const allMatch = f["amenities.name"].$all.every((wanted) =>
               names.includes(String(wanted).toLowerCase())
             );
+            if (!allMatch) return false;
           }
-          return matchesFilter(doc, f);
+          const remaining = {};
+          for (const [k, v] of Object.entries(f)) {
+            if (k !== "$or" && k !== "amenities.name") {
+              remaining[k] = v;
+            }
+          }
+          return Object.keys(remaining).length === 0 || matchesFilter(doc, remaining);
         })
       );
 

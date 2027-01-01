@@ -32,6 +32,19 @@ const PropertyDetails = () => {
     dispatch(getPropertyDetails(id));
   }, [dispatch, id]);
 
+  useEffect(() => {
+    if (!showAllPhotos) return;
+    document.body.style.overflow = "hidden";
+    const onEsc = (e) => {
+      if (e.key === "Escape") setShowAllPhotos(false);
+    };
+    document.addEventListener("keydown", onEsc);
+    return () => {
+      document.body.style.overflow = "";
+      document.removeEventListener("keydown", onEsc);
+    };
+  }, [showAllPhotos]);
+
   if (loading || !propertyDetails) {
     if (error) {
       return (
@@ -64,37 +77,13 @@ const PropertyDetails = () => {
     roomType,
   } = propertyDetails;
 
-  if (showAllPhotos) {
-    return createPortal(
-      <div className="hh-photo-modal">
-        <div className="hh-photo-modal-head">
-          <h2>{propertyName}</h2>
-          <button
-            type="button"
-            className="hh-btn-ghost"
-            onClick={() => setShowAllPhotos(false)}
-          >
-            <span className="material-symbols-outlined">close</span>
-            Close photos
-          </button>
-        </div>
-        <div className="hh-photo-modal-grid">
-          {images.map((img, idx) => (
-            <img key={idx} src={img.url} alt={`${propertyName} ${idx + 1}`} />
-          ))}
-        </div>
-      </div>,
-      document.body
-    );
-  }
-
   const mainImage =
     images[0]?.url ||
     "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1200&q=80";
 
   return (
     <main className="hh-page hh-details-page">
-      <Link to="/stays" className="hh-back-link">
+      <Link to="/" className="hh-back-link">
         <span className="material-symbols-outlined">arrow_back</span>
         All stays
       </Link>
@@ -205,6 +194,29 @@ const PropertyDetails = () => {
       <PropertyMap propertyName={propertyName} address={address} />
 
       <ReviewsSection propertyId={id} onSummaryChange={handleSummaryChange} />
+
+      {showAllPhotos &&
+        createPortal(
+          <div className="hh-photo-modal" role="dialog" aria-modal="true" aria-label={`${propertyName} photos`}>
+            <div className="hh-photo-modal-head">
+              <h2>{propertyName}</h2>
+              <button
+                type="button"
+                className="hh-btn-ghost"
+                onClick={() => setShowAllPhotos(false)}
+              >
+                <span className="material-symbols-outlined">close</span>
+                Close photos
+              </button>
+            </div>
+            <div className="hh-photo-modal-grid">
+              {images.map((img, idx) => (
+                <img key={idx} src={img.url} alt={`${propertyName} ${idx + 1}`} />
+              ))}
+            </div>
+          </div>,
+          document.body
+        )}
     </main>
   );
 };

@@ -112,6 +112,15 @@ export const Review = {
       .sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
   },
 
+  async findByPropertyIds(propertyIds = []) {
+    const idSet = new Set(propertyIds.map(String));
+    if (idSet.size === 0) return [];
+    if (isUsingMongo()) {
+      return MongooseReview.find({ property: { $in: [...idSet] } });
+    }
+    return getLocalReviews().filter((r) => idSet.has(String(r.property)));
+  },
+
   async findById(reviewId) {
     if (isUsingMongo()) {
       return MongooseReview.findById(reviewId);

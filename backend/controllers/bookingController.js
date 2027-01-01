@@ -3,17 +3,27 @@ import { Booking } from "../Models/bookingModel.js";
 import { Property } from "../Models/propertyModel.js";
 import { invalidateResponseCache } from "../utils/responseCache.js";
 
-const parseIsoDay = (str) => {
+const normalizeIsoDay = (str) => {
   if (!str) return null;
-  const d = new Date(`${str}T00:00:00Z`);
+  const iso = String(str).trim().slice(0, 10);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(iso)) return null;
+  return iso;
+};
+
+const parseIsoDay = (str) => {
+  const iso = normalizeIsoDay(str);
+  if (!iso) return null;
+  const d = new Date(`${iso}T00:00:00Z`);
   return Number.isNaN(d.getTime()) ? null : d;
 };
 
+const getTodayIsoUtc = () => new Date().toISOString().slice(0, 10);
+
 const calcNights = (fromDate, toDate) => {
-  const start = parseIsoDay(fromDate) || new Date(fromDate);
-  const end = parseIsoDay(toDate) || new Date(toDate);
-  const diff = Math.round((end - start) / (1000 * 60 * 60 * 24));
-  return diff;
+  const start = parseIsoDay(fromDate);
+  const end = parseIsoDay(toDate);
+  if (!start || !end) return 0;
+  return Math.round((end - start) / (1000 * 60 * 60 * 24));
 };
 
 const hasDateOverlap = (existingBookings = [], fromDate, toDate) => {
@@ -66,14 +76,23 @@ export const createOrder = async (req, res) => {
   try {
     const { propertyId, fromDate, toDate, guests } = req.body;
 
-    if (!propertyId || !fromDate || !toDate) {
+    const cleanFrom = normalizeIsoDay(fromDate);
+    const cleanTo = normalizeIsoDay(toDate);
+    if (!propertyId || !cleanFrom || !cleanTo) {
       return res.status(400).json({
         status: "fail",
-        message: "Missing required booking details.",
+        message: "Please provide valid check-in and check-out dates (YYYY-MM-DD).",
       });
     }
 
-    const nights = calcNights(fromDate, toDate);
+    if (cleanFrom < getTodayIsoUtc()) {
+      return res.status(400).json({
+        status: "fail",
+        message: "Check-in date cannot be in the past.",
+      });
+    }
+
+    const nights = calcNights(cleanFrom, cleanTo);
     if (!Number.isFinite(nights) || nights < 1) {
       return res.status(400).json({
         status: "fail",
@@ -97,7 +116,7 @@ export const createOrder = async (req, res) => {
       });
     }
 
-    if (hasDateOverlap(property.currentBookings, fromDate, toDate)) {
+    if (hasDateOverlap(property.currentBookings, cleanFrom, cleanTo)) {
       return res.status(409).json({
         status: "fail",
         message: "Selected dates overlap an existing booking. Please pick different dates.",
@@ -121,8 +140,8 @@ export const createOrder = async (req, res) => {
       nights,
       currency: "INR",
       propertyId,
-      fromDate,
-      toDate,
+      fromDate: cleanFrom,
+      toDate: cleanTo,
       guests: guestCount,
       ...linkpe,
     });
@@ -136,12 +155,21 @@ export const createOrder = async (req, res) => {
 
 export const verifyPayment = async (req, res) => {
   try {
-    const { orderId, bookingDetails, forceStatus, utrNumber, upiId } = req.body;
+    const { orderId, bookingDetails, forceStatus, utrNumber } = req.body;
 
-    if (!bookingDetails?.propertyId || !bookingDetails?.fromDate || !bookingDetails?.toDate) {
+    const cleanFrom = normalizeIsoDay(bookingDetails?.fromDate);
+    const cleanTo = normalizeIsoDay(bookingDetails?.toDate);
+    if (!bookingDetails?.propertyId || !cleanFrom || !cleanTo) {
       return res.status(400).json({
         status: "fail",
-        message: "Booking details are missing.",
+        message: "Valid booking details are missing.",
+      });
+    }
+
+    if (cleanFrom < getTodayIsoUtc()) {
+      return res.status(400).json({
+        status: "fail",
+        message: "Check-in date cannot be in the past.",
       });
     }
 
@@ -160,7 +188,7 @@ export const verifyPayment = async (req, res) => {
       });
     }
 
-    const numberOfnights = calcNights(bookingDetails.fromDate, bookingDetails.toDate);
+    const numberOfnights = calcNights(cleanFrom, cleanTo);
     if (!Number.isFinite(numberOfnights) || numberOfnights < 1) {
       return res.status(400).json({
         status: "fail",
@@ -176,13 +204,15 @@ export const verifyPayment = async (req, res) => {
       });
     }
 
-    if (
-      hasDateOverlap(
-        property.currentBookings,
-        bookingDetails.fromDate,
-        bookingDetails.toDate
-      )
-    ) {
+    const guestCount = Number(bookingDetails.guests) || 1;
+    if (guestCount < 1 || guestCount > Number(property.maximumGuest || 20)) {
+      return res.status(400).json({
+        status: "fail",
+        message: `Guests must be between 1 and ${property.maximumGuest}.`,
+      });
+    }
+
+    if (hasDateOverlap(property.currentBookings, cleanFrom, cleanTo)) {
       return res.status(409).json({
         status: "fail",
         message: "These dates were just booked. Please select different dates.",
@@ -191,18 +221,15 @@ export const verifyPayment = async (req, res) => {
 
     const serverPrice = Number(property.price) * numberOfnights;
     const userId = req.user._id || req.user.id;
-    const merchantUpi = upiId || process.env.MERCHANT_UPI_ID || "homelyhub@upi";
+    const merchantUpi = (process.env.MERCHANT_UPI_ID || "homelyhub@upi").trim();
 
     const booking = await Booking.create({
       property: property._id,
       user: userId,
       price: serverPrice,
-      fromDate: bookingDetails.fromDate,
-      toDate: bookingDetails.toDate,
-      guests: Math.min(
-        Number(property.maximumGuest || 20),
-        Math.max(1, Number(bookingDetails.guests) || 1)
-      ),
+      fromDate: cleanFrom,
+      toDate: cleanTo,
+      guests: guestCount,
       numberOfnights,
       orderId: orderId || `order_${crypto.randomBytes(6).toString("hex")}`,
       paymentMethod: "LinkPe UPI",

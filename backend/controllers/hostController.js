@@ -1,7 +1,6 @@
 import { Property } from "../Models/propertyModel.js";
 import { Booking } from "../Models/bookingModel.js";
 import { Review } from "../Models/reviewModel.js";
-import { readCollection } from "../utils/localStore.js";
 import {
   getCachedEntry,
   invalidateResponseCache,
@@ -12,8 +11,10 @@ import {
 const toDayString = (d = new Date()) => d.toISOString().slice(0, 10);
 
 const daysBetween = (a, b) => {
-  const ms = new Date(b).getTime() - new Date(a).getTime();
-  return Math.round(ms / (1000 * 60 * 60 * 24));
+  const ta = new Date(a).getTime();
+  const tb = new Date(b).getTime();
+  if (!Number.isFinite(ta) || !Number.isFinite(tb)) return 0;
+  return Math.round((tb - ta) / (1000 * 60 * 60 * 24));
 };
 
 const classifyStayStage = (booking, today) => {
@@ -97,10 +98,8 @@ const buildPricingSuggestion = (property, allProperties, ratingInfo, bookingsCou
 };
 
 // Build ML-ready per-guest behavioral features for future churn prediction model
-const buildGuestFeatureVectors = (incomingBookings, myPropertyIds) => {
-  const idSet = new Set(myPropertyIds.map(String));
-  const allReviews = readCollection("reviews", () => []);
-  const hostReviews = allReviews.filter((r) => idSet.has(String(r.property)));
+const buildGuestFeatureVectors = async (incomingBookings, myPropertyIds) => {
+  const hostReviews = await Review.findByPropertyIds(myPropertyIds);
 
   const guestMap = new Map();
 
@@ -308,7 +307,7 @@ export const getHostDashboard = async (req, res) => {
       };
     });
 
-    const guestFeatures = buildGuestFeatureVectors(rawBookings, myPropertyIds);
+    const guestFeatures = await buildGuestFeatureVectors(rawBookings, myPropertyIds);
     const repeatGuests = guestFeatures.filter((g) => g.is_repeat_guest).length;
     const repeatGuestRate =
       guestFeatures.length > 0
@@ -361,7 +360,7 @@ export const exportChurnCsv = async (req, res) => {
   try {
     const hostId = String(req.user._id || req.user.id);
     const { myPropertyIds, rawBookings } = await loadHostContext(hostId);
-    const features = buildGuestFeatureVectors(rawBookings, myPropertyIds);
+    const features = await buildGuestFeatureVectors(rawBookings, myPropertyIds);
 
     const headers = [
       "guest_id",
@@ -380,8 +379,12 @@ export const exportChurnCsv = async (req, res) => {
     ];
 
     const escape = (val) => {
-      const s = val === null || val === undefined ? "" : String(val);
-      return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+      let s = val === null || val === undefined ? "" : String(val);
+      // Prevent CSV formula injection in spreadsheet apps (Excel / Sheets)
+      if (/^[=+\-@\t\r]/.test(s)) {
+        s = `'${s}`;
+      }
+      return /[",\n\r]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
     };
 
     const lines = [
@@ -421,8 +424,13 @@ export const verifyHostBookingPayment = async (req, res) => {
     }
 
     const allowedStatuses = ["verified_by_host", "confirmed_utr", "pending_verification"];
-    const nextStatus = allowedStatuses.includes(status) ? status : "verified_by_host";
-    const updated = await Booking.updatePaymentStatus(bookingId, nextStatus);
+    if (!allowedStatuses.includes(status)) {
+      return res.status(400).json({
+        status: "fail",
+        message: `Invalid payment status. Allowed: ${allowedStatuses.join(", ")}.`,
+      });
+    }
+    const updated = await Booking.updatePaymentStatus(bookingId, status);
     invalidateResponseCache("host:");
 
     res.status(200).json({ status: "success", data: updated });

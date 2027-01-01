@@ -58,7 +58,7 @@ const Wishlist = () => {
             Properties you&apos;ve hearted for future trips.
           </p>
         </div>
-        <Link to="/stays" className="hh-btn-ghost">
+        <Link to="/" className="hh-btn-ghost">
           Explore more
         </Link>
       </div>
@@ -70,7 +70,7 @@ const Wishlist = () => {
           <Heart size={44} color="#a8a29e" />
           <h3>No saved stays yet</h3>
           <p>Tap the heart icon on any listing to save it here.</p>
-          <Link to="/stays" className="hh-btn-primary">
+          <Link to="/" className="hh-btn-primary">
             Browse stays
           </Link>
         </div>

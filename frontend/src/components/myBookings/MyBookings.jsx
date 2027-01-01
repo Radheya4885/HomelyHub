@@ -41,7 +41,7 @@ const MyBookings = () => {
           <span className="material-symbols-outlined">luggage</span>
           <h3>No bookings yet</h3>
           <p>When you book a stay, your trip details will appear here.</p>
-          <Link to="/stays" className="hh-btn-primary">
+          <Link to="/" className="hh-btn-primary">
             Explore stays
           </Link>
         </div>

@@ -97,6 +97,12 @@ const getProperty = async(req,res)=>{
        }
 
        const property = await Property.findById(req.params.id);
+       if (!property) {
+         return res.status(404).json({
+           status: "fail",
+           message: "Property not found.",
+         });
+       }
        const payload = {
         status:"success",
         data: property,
@@ -149,10 +155,18 @@ const createProperty = async (req, res) => {
         message: "Please provide a property title.",
       });
     }
-    if (!Number(price) || Number(price) <= 0) {
+    const numericPrice = Number(price);
+    if (!Number.isFinite(numericPrice) || numericPrice <= 0) {
       return res.status(400).json({
         status: "fail",
         message: "Please provide a valid nightly price greater than ₹0.",
+      });
+    }
+    const numericGuests = Number(maximumGuest);
+    if (maximumGuest !== undefined && (!Number.isFinite(numericGuests) || numericGuests < 1)) {
+      return res.status(400).json({
+        status: "fail",
+        message: "Maximum guests must be at least 1.",
       });
     }
 
@@ -185,21 +199,21 @@ const createProperty = async (req, res) => {
       amenities,
       checkInTime,
       checkOutTime,
-      maximumGuest,
-      price,
+      maximumGuest: Number.isFinite(numericGuests) && numericGuests >= 1 ? numericGuests : 1,
+      price: numericPrice,
       images: uploadedImages,
       // The owner comes from the token, NOT from req.body.
       // If we trusted the body, anyone could add a house under
       // someone else's name.
-      userId: req.user.id,
+      userId: req.user._id || req.user.id,
     });
 
     invalidateResponseCache("listings:");
     invalidateResponseCache("host:");
     res.status(200).json({ status: "success", data: { data: property } });
   } catch (error) {
-    console.error("Error searching properties", error);
-    res.status(404).json({ status: "fail", message: error.message });
+    console.error("Error creating property", error);
+    res.status(400).json({ status: "fail", message: error.message });
   }
 };
 
@@ -230,7 +244,7 @@ const updateProperty = async (req, res) => {
     }
     const ownerId = String(existing.userId || "");
     const requesterId = String(req.user._id || req.user.id);
-    if (ownerId && ownerId !== requesterId) {
+    if (!ownerId || ownerId !== requesterId) {
       return res.status(403).json({
         status: "fail",
         message: "You can only edit your own listings",
@@ -253,7 +267,12 @@ const updateProperty = async (req, res) => {
     } = req.body;
 
     const updates = {};
-    if (propertyName !== undefined) updates.propertyName = propertyName;
+    if (propertyName !== undefined) {
+      if (!String(propertyName).trim()) {
+        return res.status(400).json({ status: "fail", message: "Property title cannot be empty." });
+      }
+      updates.propertyName = String(propertyName).trim();
+    }
     if (description !== undefined) updates.description = description;
     if (propertyType !== undefined) updates.propertyType = propertyType;
     if (roomType !== undefined) updates.roomType = roomType;
@@ -262,8 +281,20 @@ const updateProperty = async (req, res) => {
     if (amenities !== undefined) updates.amenities = amenities;
     if (checkInTime !== undefined) updates.checkInTime = checkInTime;
     if (checkOutTime !== undefined) updates.checkOutTime = checkOutTime;
-    if (maximumGuest !== undefined) updates.maximumGuest = maximumGuest;
-    if (price !== undefined) updates.price = price;
+    if (maximumGuest !== undefined) {
+      const g = Number(maximumGuest);
+      if (!Number.isFinite(g) || g < 1) {
+        return res.status(400).json({ status: "fail", message: "Maximum guests must be at least 1." });
+      }
+      updates.maximumGuest = g;
+    }
+    if (price !== undefined) {
+      const p = Number(price);
+      if (!Number.isFinite(p) || p <= 0) {
+        return res.status(400).json({ status: "fail", message: "Price must be greater than ₹0." });
+      }
+      updates.price = p;
+    }
 
     if (Array.isArray(images)) {
       const uploadedImages = [];
@@ -300,7 +331,7 @@ const deleteProperty = async (req, res) => {
     }
     const ownerId = String(existing.userId || "");
     const requesterId = String(req.user._id || req.user.id);
-    if (ownerId && ownerId !== requesterId) {
+    if (!ownerId || ownerId !== requesterId) {
       return res.status(403).json({
         status: "fail",
         message: "You can only delete your own listings",

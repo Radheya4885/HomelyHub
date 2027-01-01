@@ -110,7 +110,10 @@ const Payment = () => {
     }, 1000);
     document.body.style.overflow = "hidden";
     const onEsc = (e) => {
-      if (e.key === "Escape") setShowPaymentGateaway(false);
+      if (e.key === "Escape") {
+        dispatch(paymentActions.resetPayment());
+        setShowPaymentGateaway(false);
+      }
     };
     document.addEventListener("keydown", onEsc);
     return () => {
@@ -118,7 +121,7 @@ const Payment = () => {
       document.body.style.overflow = "";
       document.removeEventListener("keydown", onEsc);
     };
-  }, [showPaymentGateaway]);
+  }, [showPaymentGateaway, dispatch]);
 
   useEffect(() => {
     if (showPaymentGateaway && orderData?.upiUrl && qrCanvasRef.current) {
@@ -458,7 +461,7 @@ const Payment = () => {
                   <a
                     href={orderData.linkpeUrl}
                     target="_blank"
-                    rel="noreferrer"
+                    rel="noopener noreferrer"
                     className="linkpe-ext-btn"
                   >
                     <ExternalLink size={15} />
@@ -477,7 +480,7 @@ const Payment = () => {
                   <a
                     href={orderData.whatsappUrl}
                     target="_blank"
-                    rel="noreferrer"
+                    rel="noopener noreferrer"
                     className="linkpe-ext-btn"
                   >
                     <Share2 size={15} />
@@ -564,7 +567,7 @@ const Payment = () => {
                     <a
                       href="https://github.com/PtPrashantTripathi/linkpe"
                       target="_blank"
-                      rel="noreferrer"
+                      rel="noopener noreferrer"
                     >
                       LinkPe
                     </a>{" "}
