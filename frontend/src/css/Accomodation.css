@@ -489,3 +489,66 @@
   border-color: rgba(255, 77, 109, 0.35);
   color: #fda4af;
 }
+
+@media (max-width: 560px) {
+  .accom-container {
+    padding: 0 14px 40px;
+  }
+
+  .myaccomodation-information {
+    padding: 16px;
+  }
+
+  .myaccom-actions {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .myaccom-action-btn {
+    flex: 1;
+    justify-content: center;
+  }
+
+  .accf-page {
+    padding: 20px 14px 48px;
+  }
+
+  .accf-hero h1 {
+    font-size: 22px;
+  }
+
+  .accf-card {
+    padding: 18px 16px;
+    border-radius: 14px;
+  }
+
+  .accf-sec {
+    flex-wrap: wrap;
+  }
+
+  .accf-hint {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .accf-desc-row {
+    flex-wrap: wrap;
+  }
+
+  .image-link-container {
+    flex-direction: column;
+  }
+
+  .add-button {
+    padding: 11px 16px;
+    width: 100%;
+  }
+
+  .perks {
+    grid-template-columns: repeat(auto-fill, minmax(135px, 1fr));
+  }
+
+  .image-list-container {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  }
+}

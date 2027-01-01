@@ -1208,3 +1208,61 @@
     position: static;
   }
 }
+
+/* Multi-device responsive polish for Calendar, Booking Form & Checkout */
+@media (max-width: 680px) {
+  .hh-cal-popover {
+    position: fixed;
+    left: 12px;
+    right: 12px;
+    top: 50%;
+    translate: 0 -50%;
+    width: auto;
+    max-width: none;
+    max-height: 88vh;
+    overflow-y: auto;
+    z-index: 9999;
+    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.28);
+  }
+
+  .hh-checkout-page {
+    padding: 20px 14px 52px;
+  }
+
+  .hh-checkout-card {
+    padding: 18px 16px;
+    border-radius: 16px;
+  }
+
+  .form-container {
+    padding: 20px 16px;
+  }
+
+  .linkpe-content {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 440px) {
+  .linkpe-quick-links {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .linkpe-pay-app-btn {
+    grid-column: span 2;
+  }
+
+  .gateway-actions {
+    flex-direction: column-reverse;
+  }
+
+  .hh-cal-foot {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+  }
+
+  .hh-cal-done-btn {
+    width: 100%;
+  }
+}
