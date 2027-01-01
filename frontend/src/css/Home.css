@@ -4644,3 +4644,505 @@ a {
     width: 310px;
   }
 }
+
+/* =========================================================
+   Modern Luminous Split Hero (Mesh Aura + Glass Bento Cards)
+   ========================================================= */
+.hh-hero-modern {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, #fffdfb 0%, #faf6f3 100%);
+  border-bottom: 1px solid #efeae4;
+  isolation: isolate;
+}
+
+.hh-hero-aura {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(72px);
+  pointer-events: none;
+  z-index: -2;
+  opacity: 0.72;
+}
+
+.hh-hero-aura.orb-1 {
+  width: 520px;
+  height: 520px;
+  top: -160px;
+  right: -80px;
+  background: radial-gradient(circle, #fecdd3 0%, rgba(254, 205, 211, 0) 70%);
+}
+
+.hh-hero-aura.orb-2 {
+  width: 440px;
+  height: 440px;
+  bottom: -140px;
+  left: -100px;
+  background: radial-gradient(circle, #fed7aa 0%, rgba(254, 215, 170, 0) 70%);
+}
+
+.hh-hero-aura.orb-3 {
+  width: 360px;
+  height: 360px;
+  top: 20%;
+  left: 44%;
+  background: radial-gradient(circle, #e0f2fe 0%, rgba(224, 242, 254, 0) 70%);
+}
+
+.hh-hero-grid-pattern {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image: radial-gradient(rgba(28, 25, 23, 0.06) 1px, transparent 1px);
+  background-size: 28px 28px;
+  mask-image: radial-gradient(ellipse 75% 75% at 62% 50%, #000 30%, transparent 100%);
+  pointer-events: none;
+}
+
+.hh-hero-modern-inner {
+  max-width: 1260px;
+  margin: 0 auto;
+  padding: 68px 32px 76px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  gap: 56px;
+  align-items: center;
+}
+
+.hh-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 15px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid #f2dce0;
+  box-shadow: 0 4px 14px rgba(255, 56, 92, 0.08);
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #be123c;
+  margin-bottom: 22px;
+}
+
+.hh-hero-badge-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #ff385c;
+  box-shadow: 0 0 0 4px rgba(255, 56, 92, 0.2);
+}
+
+.hh-hero-modern-title {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: clamp(40px, 4.8vw, 66px);
+  font-weight: 500;
+  line-height: 1.07;
+  letter-spacing: -0.03em;
+  color: #1c1917;
+  margin: 0 0 22px;
+  text-wrap: balance;
+}
+
+.hh-hero-modern-title em {
+  font-style: italic;
+  background: linear-gradient(120deg, #ff385c 0%, #e11d48 55%, #f97316 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hh-hero-modern-sub {
+  margin: 0 0 32px;
+  font-size: clamp(15.5px, 1.25vw, 18px);
+  line-height: 1.7;
+  color: #57534e;
+  max-width: 520px;
+}
+
+.hh-hero-light-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 26px;
+  border-radius: 999px;
+  background: #fff;
+  border: 1px solid #d6d3d1;
+  color: #1c1917;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14.5px;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(28, 25, 23, 0.05);
+  transition: border-color 0.16s ease, transform 0.16s ease, background 0.16s ease;
+}
+
+.hh-hero-light-btn:hover {
+  border-color: #1c1917;
+  transform: translateY(-2px);
+}
+
+.hh-hero-modern-trust {
+  margin-top: 38px;
+  padding-top: 24px;
+  border-top: 1px solid #e7e1da;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 28px;
+}
+
+.hh-trust-metric {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.hh-trust-metric strong {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: #1c1917;
+}
+
+.hh-trust-metric span {
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #78716c;
+}
+
+.hh-trust-sep {
+  width: 1px;
+  height: 30px;
+  background: #e2dcd5;
+}
+
+/* Right Floating Glass Bento Showcase */
+.hh-hero-showcase {
+  position: relative;
+  min-height: 410px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+}
+
+.hh-bento-main {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  border-radius: 26px;
+  padding: 26px;
+  box-shadow:
+    0 24px 60px rgba(28, 25, 23, 0.1),
+    0 2px 6px rgba(28, 25, 23, 0.04);
+  animation: hh-fade-up 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hh-bento-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.hh-bento-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #1c1917;
+}
+
+.hh-bento-brand svg {
+  color: #ff385c;
+}
+
+.hh-bento-live {
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.hh-bento-metric-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.hh-bento-metric-row small {
+  display: block;
+  font-size: 12px;
+  color: #78716c;
+  margin-bottom: 3px;
+}
+
+.hh-bento-metric-row strong {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 28px;
+  font-weight: 600;
+  color: #1c1917;
+  letter-spacing: -0.02em;
+}
+
+.hh-bento-delta {
+  font-size: 12px;
+  font-weight: 700;
+  color: #0369a1;
+  background: #e0f2fe;
+  padding: 5px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.hh-bento-bars {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  align-items: flex-end;
+  gap: 10px;
+  height: 112px;
+  padding: 10px 8px 0;
+  border-radius: 14px;
+  background: #fafaf9;
+  border: 1px solid #f0ece7;
+  margin-bottom: 18px;
+}
+
+.hh-bento-bar {
+  border-radius: 8px 8px 3px 3px;
+  background: linear-gradient(180deg, #fda4af 0%, #ffe4e6 100%);
+  transition: transform 0.25s ease;
+}
+
+.hh-bento-bar.peak {
+  background: linear-gradient(180deg, #ff385c 0%, #f97316 100%);
+  box-shadow: 0 6px 16px rgba(255, 56, 92, 0.28);
+}
+
+.hh-bento-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.hh-bento-chips span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: #f5f5f4;
+  color: #44403c;
+}
+
+.hh-bento-chips svg {
+  color: #ff385c;
+}
+
+.hh-bento-upi {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  border-radius: 18px;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  box-shadow: 0 18px 44px rgba(28, 25, 23, 0.09);
+  max-width: 390px;
+  margin-left: auto;
+  animation: hh-fade-up 0.65s 0.08s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hh-upi-icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #ff385c 0%, #f97316 100%);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.hh-bento-upi > div:nth-child(2) {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.hh-bento-upi strong {
+  font-size: 14px;
+  color: #1c1917;
+}
+
+.hh-bento-upi small {
+  font-size: 12px;
+  color: #78716c;
+}
+
+.hh-upi-check {
+  margin-left: auto;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #dcfce7;
+  color: #15803d;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.hh-float-pill {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 15px;
+  border-radius: 999px;
+  background: #fff;
+  border: 1px solid #ede8e2;
+  box-shadow: 0 12px 30px rgba(28, 25, 23, 0.1);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #1c1917;
+  white-space: nowrap;
+  z-index: 2;
+  animation: hh-float 5.5s ease-in-out infinite;
+}
+
+.hh-float-pill svg {
+  color: #ff385c;
+}
+
+.hh-float-pill.pill-rating {
+  top: -6px;
+  right: 12px;
+}
+
+.hh-float-pill.pill-map {
+  bottom: 14px;
+  left: -18px;
+  animation-delay: 1.4s;
+}
+
+.hh-float-pill.pill-cal {
+  bottom: -14px;
+  right: 20px;
+  animation-delay: 2.6s;
+}
+
+@keyframes hh-float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+/* Dark Mode support for Luminous Split Hero */
+[data-theme="dark"] .hh-hero-modern {
+  background: linear-gradient(180deg, #131110 0%, #171412 100%);
+  border-bottom-color: var(--hh-border);
+}
+
+[data-theme="dark"] .hh-hero-aura.orb-1 {
+  background: radial-gradient(circle, rgba(255, 56, 92, 0.28) 0%, transparent 70%);
+}
+
+[data-theme="dark"] .hh-hero-aura.orb-2 {
+  background: radial-gradient(circle, rgba(249, 115, 22, 0.22) 0%, transparent 70%);
+}
+
+[data-theme="dark"] .hh-hero-aura.orb-3 {
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.16) 0%, transparent 70%);
+}
+
+[data-theme="dark"] .hh-hero-grid-pattern {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+}
+
+[data-theme="dark"] .hh-hero-modern-title,
+[data-theme="dark"] .hh-trust-metric strong,
+[data-theme="dark"] .hh-bento-brand,
+[data-theme="dark"] .hh-bento-metric-row strong,
+[data-theme="dark"] .hh-bento-upi strong,
+[data-theme="dark"] .hh-float-pill {
+  color: #f5f5f4;
+}
+
+[data-theme="dark"] .hh-hero-modern-sub,
+[data-theme="dark"] .hh-trust-metric span,
+[data-theme="dark"] .hh-bento-metric-row small,
+[data-theme="dark"] .hh-bento-upi small {
+  color: #a8a29e;
+}
+
+[data-theme="dark"] .hh-hero-badge,
+[data-theme="dark"] .hh-hero-light-btn,
+[data-theme="dark"] .hh-bento-main,
+[data-theme="dark"] .hh-bento-upi,
+[data-theme="dark"] .hh-float-pill {
+  background: rgba(28, 25, 23, 0.88);
+  border-color: #2e2a27;
+  color: #f5f5f4;
+}
+
+[data-theme="dark"] .hh-hero-badge {
+  color: #fda4af;
+}
+
+[data-theme="dark"] .hh-bento-bars {
+  background: #141210;
+  border-color: #262320;
+}
+
+[data-theme="dark"] .hh-bento-chips span {
+  background: #24201e;
+  color: #d6d3d1;
+}
+
+[data-theme="dark"] .hh-hero-modern-trust {
+  border-top-color: #2e2a27;
+}
+
+[data-theme="dark"] .hh-trust-sep {
+  background: #2e2a27;
+}
+
+@media (max-width: 980px) {
+  .hh-hero-modern-inner {
+    grid-template-columns: 1fr;
+    gap: 44px;
+    padding: 48px 22px 64px;
+  }
+
+  .hh-float-pill {
+    position: static;
+    width: fit-content;
+    animation: none;
+  }
+
+  .hh-bento-upi {
+    margin-left: 0;
+    max-width: 100%;
+  }
+
+  .hh-trust-sep {
+    display: none;
+  }
+}

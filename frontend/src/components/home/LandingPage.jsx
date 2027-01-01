@@ -12,10 +12,11 @@ import {
   Check,
   Compass,
   Building2,
+  MapPin,
+  Star,
+  Sparkles,
+  CheckCircle2,
 } from "lucide-react";
-
-const HERO_IMAGE =
-  "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1800&q=85";
 
 const SERVICES = [
   {
@@ -73,30 +74,29 @@ const LandingPage = () => {
 
   return (
     <div className="hh-landing">
-      {/* Editorial Full-Bleed Hero */}
-      <section className="hh-hero" aria-label="Welcome to HomelyHub">
-        <img
-          src={HERO_IMAGE}
-          alt="Sunlit coastal villa overlooking calm water"
-          className="hh-hero-bg"
-          decoding="async"
-        />
-        <div className="hh-hero-scrim" />
+      {/* Modern Airy Split Hero (No Dark Photo, No Black Overlay) */}
+      <section className="hh-hero-modern" aria-label="Welcome to HomelyHub">
+        <div className="hh-hero-aura orb-1" aria-hidden="true" />
+        <div className="hh-hero-aura orb-2" aria-hidden="true" />
+        <div className="hh-hero-aura orb-3" aria-hidden="true" />
+        <div className="hh-hero-grid-pattern" aria-hidden="true" />
 
-        <div className="hh-hero-inner">
-          <div className="hh-hero-copy">
-            <span className="hh-hero-eyebrow">Hospitality, reimagined</span>
+        <div className="hh-hero-modern-inner">
+          {/* Left: Editorial Copy & CTAs */}
+          <div className="hh-hero-modern-copy">
+            <span className="hh-hero-badge">
+              <span className="hh-hero-badge-dot" />
+              Hospitality, reimagined for India
+            </span>
 
-            <h1 className="hh-hero-title">
-              Homes worth traveling for,
-              <br />
-              booked <em>directly.</em>
+            <h1 className="hh-hero-modern-title">
+              Homes worth traveling for, booked <em>directly.</em>
             </h1>
 
-            <p className="hh-hero-subtitle">
-              HomelyHub brings travelers and independent hosts together —
-              combining thoughtful stays, zero-fee UPI payments, verified
-              reviews, and calm tools made for modern hosting.
+            <p className="hh-hero-modern-sub">
+              HomelyHub connects travelers with independent hosts — combining
+              thoughtful stays, zero-fee LinkPe UPI checkout, verified reviews,
+              and smart tools designed for modern hosting.
             </p>
 
             <div className="hh-landing-hero-actions">
@@ -106,29 +106,104 @@ const LandingPage = () => {
               </Link>
               <Link
                 to={isAuthenticated ? "/host/dashboard" : "/signup"}
-                className="hh-hero-ghost-btn"
+                className="hh-hero-light-btn"
               >
                 {isAuthenticated ? "Open Host Hub" : "Become a host"}
               </Link>
             </div>
+
+            <div className="hh-hero-modern-trust">
+              <div className="hh-trust-metric">
+                <strong>0%</strong>
+                <span>UPI gateway fee</span>
+              </div>
+              <span className="hh-trust-sep" />
+              <div className="hh-trust-metric">
+                <strong>Verified</strong>
+                <span>Real-stay reviews</span>
+              </div>
+              <span className="hh-trust-sep" />
+              <div className="hh-trust-metric">
+                <strong>All-in-One</strong>
+                <span>Guest &amp; Host suite</span>
+              </div>
+            </div>
           </div>
 
-          <div className="hh-hero-footer">
-            <div className="hh-hero-stats">
-              <div className="hh-hero-stat">
-                <strong>0%</strong>
-                <span>UPI gateway fees</span>
+          {/* Right: Interactive Floating Bento Showcase */}
+          <div className="hh-hero-showcase" aria-hidden="true">
+            {/* Floating Rating Pill */}
+            <div className="hh-float-pill pill-rating">
+              <Star size={16} fill="#f59e0b" color="#f59e0b" />
+              <span>
+                <strong>4.8</strong> · Verified stays only
+              </span>
+            </div>
+
+            {/* Primary Showcase Card: Host Business Suite */}
+            <div className="hh-bento-main">
+              <div className="hh-bento-top">
+                <div className="hh-bento-brand">
+                  <Sparkles size={15} />
+                  <span>Host Business Suite</span>
+                </div>
+                <span className="hh-bento-live">Live insights</span>
               </div>
-              <span className="hh-hero-stat-sep" />
-              <div className="hh-hero-stat">
-                <strong>Verified</strong>
-                <span>Real-stay guest reviews</span>
+
+              <div className="hh-bento-metric-row">
+                <div>
+                  <small>Direct Earnings</small>
+                  <strong>0% commission</strong>
+                </div>
+                <span className="hh-bento-delta">+18% smarter rates</span>
               </div>
-              <span className="hh-hero-stat-sep" />
-              <div className="hh-hero-stat">
-                <strong>Direct</strong>
-                <span>Guest-to-host platform</span>
+
+              <div className="hh-bento-bars">
+                {[38, 52, 46, 68, 60, 82, 94].map((h, idx) => (
+                  <span
+                    key={idx}
+                    className={`hh-bento-bar${idx === 6 ? " peak" : ""}`}
+                    style={{ height: `${h}%` }}
+                  />
+                ))}
               </div>
+
+              <div className="hh-bento-chips">
+                <span>
+                  <CheckCircle2 size={13} /> UPI verified
+                </span>
+                <span>
+                  <TrendingUp size={13} /> Pricing AI
+                </span>
+                <span>
+                  <ShieldCheck size={13} /> Churn CSV ready
+                </span>
+              </div>
+            </div>
+
+            {/* Secondary Card: LinkPe Zero-Fee UPI */}
+            <div className="hh-bento-upi">
+              <div className="hh-upi-icon-box">
+                <QrCode size={22} />
+              </div>
+              <div>
+                <strong>LinkPe Direct UPI</strong>
+                <small>GPay · PhonePe · Paytm · ₹0 fee</small>
+              </div>
+              <span className="hh-upi-check">
+                <Check size={14} strokeWidth={3} />
+              </span>
+            </div>
+
+            {/* Bottom Floating Pills */}
+            <div className="hh-float-pill pill-map">
+              <MapPin size={15} />
+              <span>Exact Google Maps &amp; Directions</span>
+            </div>
+
+            <div className="hh-float-pill pill-cal">
+              <CalendarCheck size={15} />
+              <span>Fast dd/m/y calendar</span>
             </div>
           </div>
         </div>
