@@ -4,7 +4,7 @@
 
 ## 🌐 Live Demo
 
-- **Production / Vercel:** https://homelyhub-radheya310305-1211s-projects.vercel.app
+- **Production / Vercel:** https://homelyhub-two-iota.vercel.app
 - **GitHub Repository:** https://github.com/Radheya4885/HomelyHub
 
 ### Demo Account (Seeded)
